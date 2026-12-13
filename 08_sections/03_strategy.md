@@ -53,7 +53,7 @@ Data is also a growing advantage: the more venues use Forkcast, the better the m
 
 ### 3.4 Strategic objectives
 
-Objectives are written in the SMART form — specific, measurable, assignable, realistic and time-related (Doran, 1981):
+Following Obłój's model, the strategic goals turn the mission and the competitive advantage into concrete results. Each goal has a time horizon and a measure, so that we can check whether it has been reached:
 
 | Horizon | Objective | Measure |
 |---|---|---|
@@ -118,7 +118,6 @@ The course lists the elements that a strategy has to contain (Koźmiński et al.
 | Information system supporting the strategy | Shared CRM and knowledge base; weekly numbers — paying locations, churn and kilograms of food saved; monthly report to investors (6.3) |
 
 ### Sources
-- Doran, G. T. (1981). There's a S.M.A.R.T. way to write management's goals and objectives. *Management Review, 70*(11), 35–36.
 - GUS. (2026). *Obwieszczenie Prezesa Głównego Urzędu Statystycznego w sprawie przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku w pierwszym kwartale 2026 r.* Główny Urząd Statystyczny. https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-prezesa-gus-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-bez-wyplat-nagrod-z-zysku-w-pierwszym-kwartale-2026-r-,301,2.html
 - Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
 - Obłój, K. (2014). *Strategia organizacji* (3rd ed.). Polskie Wydawnictwo Ekonomiczne.
@@ -139,7 +138,7 @@ The course lists the elements that a strategy has to contain (Koźmiński et al.
 | Continuous / discontinuous changes, weak signals; 3 причины провала стратегий (3.7) | L_MAN_4, слайды «Change» и «Common reasons of strategy failure» |
 | 7 элементов, которые должна содержать стратегия, включая информационную систему (3.8) | L_MAN_4, «Strategy has to contain» |
 
-**За рамками материалов (оставили как дополнение):** форма целей SMART (Doran, 1981) — в слайдах есть только «strategic goals», SMART помогает их измерять.
+**За рамками материалов:** убрано (форма целей SMART, Doran, 1981). Цели описаны по модели Obłój: strategic goals с горизонтом и показателем.
 
 ## Что изменено в версии 2 (сверка цифр)
 - **Пример ресторана:** закупки 40 000 → 50 000 PLN. При 40 000 и нижней границе цели (−10%) экономия была 320 PLN, меньше цены Pro (349). Теперь экономия 400–600 PLN покрывает подписку на всём диапазоне 10–15% из Introduction, и есть ссылка на пилот 14,8%.

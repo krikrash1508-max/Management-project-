@@ -8,22 +8,22 @@ Following the course, we analyse two levels of Forkcast's environment: the **mac
 
 ### 4.1 Stakeholder analysis
 
-Stakeholders are all groups that can affect the company or are affected by it (Freeman, 1984). The course divides the network of stakeholders into customers, suppliers, unions, partners, competitors and special interests, and stresses that it is different for every organisation; the column "Group" uses this division. Forkcast has no trade unions at the start, so employees are listed directly. We also place every group on a power–interest grid (Mendelow, 1981), which tells us how to manage it.
+Stakeholders form the competitive and task environment of the company: the groups Forkcast is linked with and that influence its results (Koźmiński et al., 2026). The course divides this network into customers, suppliers, unions, partners, competitors and special interests, and stresses that it is different for every organisation; the column "Group" uses this division. Forkcast has no trade unions at the start, so employees are listed directly.
 
-| Stakeholder | Group (course) | What they expect from Forkcast | Power | Interest | How we manage them |
-|---|---|---|---|---|---|
-| **Clients** — independent restaurants, cafés, bakeries, shops of 250–1,000 m² | Customers | Less waste, savings in złoty, a simple tool | High | High | **Manage closely:** free pilot, monthly savings report, support in Polish |
-| **Investors** — accelerator, business angels | Special interests (financing) | Growth and return on the ~PLN 2.5 million pre-seed | High | High | **Manage closely:** monthly KPI report (locations, churn, food saved) |
-| **POS system providers** (e.g., UpMenu, POSbistro) | Suppliers and partners | New features for their clients, revenue share | High | Medium | **Keep satisfied:** integration partnerships and joint offers |
-| **Founders and employees** | Employees (no unions yet) | Meaningful work, fair pay, development | Medium | High | **Keep informed:** open goals, incentive system (section 7) |
-| **Food banks and NGOs** (Polish Food Banks Federation) | Partners | More food donated, in good time and well documented | Medium | High | **Keep informed:** donation agreements, automatic notices about surplus |
-| **Food-rescue apps** (Too Good To Go, Foodsi) | Partners and competitors | More surplus offered through their apps | Medium | Medium | **Keep informed:** surplus routing from restaurants (4.4) |
-| **Forecasting competitors** (Winnow, Delicious Data, Prognolite and others) | Competitors | Our clients and market share | Medium | Low | **Monitor:** competitor analysis (4.4) |
-| **Regulators** — Ministry of Climate and Environment, environmental inspectorates, Personal Data Protection Office (UODO) | Special interests (state) | Correct reports and fees under the Act; GDPR compliance | High | Low | **Keep satisfied:** reports in the legal format, data protection by design |
-| **Guests and shoppers** | Special interests (consumers) | Fresh food, no empty shelves, less waste | Low | Medium | **Keep informed:** "we fight food waste" label for client venues |
-| **Restaurant and retail associations**, media | Special interests | Innovation and good news for the sector | Low | Medium | **Monitor:** events, case studies |
+| Stakeholder | Group (course) | What they expect from Forkcast | How we work with them |
+|---|---|---|---|
+| **Clients** — independent restaurants, cafés, bakeries, shops of 250–1,000 m² | Customers | Less waste, savings in złoty, a simple tool | Free pilot, monthly savings report, support in Polish |
+| **Investors** — accelerator, business angels | Special interests (financing) | Growth and return on the ~PLN 2.5 million pre-seed | Monthly KPI report (locations, churn, food saved) |
+| **POS system providers** (e.g., UpMenu, POSbistro) | Suppliers and partners | New features for their clients, revenue share | Integration partnerships and joint offers |
+| **Founders and employees** | Employees (no unions yet) | Meaningful work, fair pay, development | Open goals, incentive system (section 7) |
+| **Food banks and NGOs** (Polish Food Banks Federation) | Partners | More food donated, in good time and well documented | Donation agreements, automatic notices about surplus |
+| **Food-rescue apps** (Too Good To Go, Foodsi) | Partners and competitors | More surplus offered through their apps | Surplus routing from restaurants (4.4) |
+| **Forecasting competitors** (Winnow, Delicious Data, Prognolite and others) | Competitors | Our clients and market share | Competitor analysis (4.4) |
+| **Regulators** — Ministry of Climate and Environment, environmental inspectorates, Personal Data Protection Office (UODO) | Special interests (state) | Correct reports and fees under the Act; GDPR compliance | Reports in the legal format, data protection by design |
+| **Guests and shoppers** | Special interests (consumers) | Fresh food, no empty shelves, less waste | "we fight food waste" label for client venues |
+| **Restaurant and retail associations**, media | Special interests | Innovation and good news for the sector | Events, case studies |
 
-The grid shows that our future depends on three groups with high power: clients, investors and POS providers. The CEO (Barbara Łuć) is responsible for clients and investors, and the Head of Partnerships & Compliance (Krzysztof Oles) for POS providers, food banks and regulators.
+The table shows that our future depends most on three groups: clients, who pay for the product; investors, who finance the first years; and POS providers, who give us access to sales data. The CEO (Barbara Łuć) is responsible for clients and investors, and the Head of Partnerships & Compliance (Krzysztof Oles) for POS providers, food banks and regulators.
 
 ### 4.2 PESTEL analysis
 
@@ -97,9 +97,7 @@ We analyse the industry of food-waste and demand-forecasting software for small 
 - European Commission. (2025b). *Poland 2025 Digital Decade country report.* https://digital-strategy.ec.europa.eu/en/factpages/poland-2025-digital-decade-country-report
 - European Parliament. (2026). *Digital omnibus on AI.* Legislative Train Schedule. https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai
 - Federacja Polskich Banków Żywności. (2025). *Sprawozdanie merytoryczne za rok 2024.* https://bankizywnosci.pl/wp-content/uploads/2025/10/Sprawozdanie-merytoryczne-za-rok-2024.pdf
-- Freeman, R. E. (1984). *Strategic management: A stakeholder approach.* Pitman.
 - Hospitality Net. (2026). *Winnow announces Winnow Foresight, a mobile-first AI-powered forecasting tool designed to predict kitchen demand and prevent food waste, developed with Hilton chefs.* https://www.hospitalitynet.org/news/4134632/winnow-announces-winnow-foresight-a-mobile-first-ai-powered-forecasting-tool-designed-to-predict-kitchen-demand-and-prevent-food-waste-developed-with-hilton-chefs
-- Mendelow, A. L. (1981). Environmental scanning: The impact of the stakeholder concept. In *Proceedings of the Second International Conference on Information Systems* (pp. 407–418).
 - Ministerstwo Finansów. (n.d.). *KSeF — szkolenia dla branży: usługi gastronomiczne* [Presentation, IAS Szczecin]. https://ksef.podatki.gov.pl/media/zulhc35z/ksef-szkolenia-dla-branzy-uslugi-gastronomiczne-ias-szczecin.pdf
 - Pacific Coast Food Waste Commitment. (2022). *Using artificial intelligence to reduce food waste in grocery retail* [Case study]. https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf
 - Porter, M. E. (1979). How competitive forces shape strategy. *Harvard Business Review, 57*(2), 137–145.
@@ -127,7 +125,7 @@ We analyse the industry of food-waste and demand-forecasting software for small 
 | Названия детерминант в каждой силе (product differences, capital requirements, access to distribution, buyer switching costs и т. д.) (4.3) | L_MAN_3, слайды «Entry barriers», «Rivalry», «Supplier power», «Buyer power», «Substitution threats» |
 | Анализ конкурентов (4.4) | PoM_project_description: «including a detailed competition analysis» |
 
-**За рамками материалов (оставили как дополнение):** матрица power / interest (Mendelow, 1981) и определение стейкхолдеров Freeman (1984). В слайдах есть только список групп; матрица показывает, как с каждой группой работать. Колонка «Group» теперь привязывает таблицу к списку из курса.
+**За рамками материалов:** убрано (матрица power / interest Mendelow и определение Freeman). Стейкхолдеры описаны только по списку групп из L_MAN_3.
 
 ## Что проверить перед сдачей
 - **Too Good To Go, 8 200 партнёров:** цифра из их пресс-релиза 2026 г., но точная дата и ссылка на конкретный релиз не подтверждены (сайт не открылся из этой сессии). Найти релиз на toogoodtogo.com/pl/press и заменить ссылку.

@@ -25,11 +25,11 @@ Mintzberg's (1973) model divides managerial roles into interpersonal, informatio
 | **Skills** | B2B sales and negotiation | Revenue comes from convincing many small owners, one by one | Role-play: 10-minute sales pitch to a sceptical restaurant owner (played by a team member) |
 | | Planning and prioritising with limited resources | Start-up budget is small | Case study: allocate a fixed budget between development, sales and pilots, and justify the choice |
 | | Decision making under uncertainty | Market and technology change quickly | Case study discussed with the panel; we observe the decision process, not only the answer |
-| **Social competences** | Communication and empathy | Clients are often not digital; staff are experts | Behavioural interview (STAR method: Situation, Task, Action, Result) |
+| **Social competences** | Communication and empathy | Clients are often not digital; staff are experts | Behavioural interview: questions about real situations from the candidate's past work |
 | | Building and motivating a small team | In the first year Forkcast will have about ten people — four founders and six employees — so every person counts | Reference checks with former team members; questions about past conflicts |
 | | Ethics and honesty | We handle client data and donations to food banks | Questions on ethical dilemmas, e.g., "a client asks you to hide wasted food in the annual report" |
 
-We use several methods together because no single method predicts job performance well on its own; structured interviews and work samples are among the more reliable tools (Schmidt & Hunter, 1998).
+We use several methods together, so that each competence is checked in more than one way.
 
 ### 2.3 Leadership style
 
@@ -52,7 +52,6 @@ The first six months are a trial period with clear goals: at least 10 paying cli
 - Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
 - McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.
 - Mintzberg, H. (1973). *The nature of managerial work.* Harper & Row.
-- Schmidt, F. L., & Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings. *Psychological Bulletin, 124*(2), 262–274. https://doi.org/10.1037/0033-2909.124.2.262
 - Vroom, V. H., & Yetton, P. W. (1973). *Leadership and decision-making.* University of Pittsburgh Press.
 
 ## Связь с материалами курса (для нас, в рапорт не идёт)
@@ -67,6 +66,6 @@ The first six months are a trial period with clear goals: at least 10 paying cli
 | Theory Y (2.3) | L_MAN_2, PC_MAN_5 |
 | Vroom–Yetton A1–G2; «quality important, subordinates possess crucial information → A1 и A2 inappropriate» (2.3) | PC_MAN_3, слайды Vroom-Yetton |
 
-**За рамками материалов (оставили как дополнение):** метод STAR и исследование Schmidt & Hunter (1998) о надёжности методов отбора — их нет в слайдах, но они подкрепляют «как проверяем» из задания PC_MAN_2. Модель CHARISMA (PC_MAN_3) не используем: она про личность лидера, а не про проверку компетенций.
+**За рамками материалов:** убрано (метод STAR, Schmidt & Hunter). Модель CHARISMA (PC_MAN_3) не используем: она про личность лидера, а не про проверку компетенций.
 
 **Связи с другими разделами:** 4 основателя, CEO выбран из основателей; ~10 человек в первый год; цели испытательного срока = цели первых 6 месяцев в 3.4.
