@@ -22,7 +22,7 @@ Of the four basic types of structure from the course — functional, process (ta
 ```mermaid
 flowchart TB
     AB["Advisory board<br/>restaurant owner, retail manager, accelerator mentor<br/>(staff unit, advises only)"]
-    FB["Founders' board<br/>4 founders, CEO has the final say"]
+    FB["Founders' board<br/>4 founders, majority of 3 of 4;<br/>CEO decides only in a 2:2 tie"]
     CEO["CEO<br/>Barbara Łuć<br/>sales & marketing, investors, people"]
     CTO["CTO<br/>Aleksander Miłachowski<br/>product & technology"]
     COO["COO<br/>Kristina Kogay<br/>customer success & finance"]
@@ -67,10 +67,10 @@ Fayol's five functions of management are divided as follows: the founders' board
 
 | Role | Main tasks | Decides alone | Responsible for (measure) |
 |---|---|---|---|
-| **CEO** — Barbara Łuć | Sales and marketing, investors, hiring, running the founders' board | Discounts for clients up to 20%; marketing spending within budget; final say if the founders' board is split | New paying locations; funding; team satisfaction |
+| **CEO** — Barbara Łuć | Sales and marketing, investors, hiring, running the founders' board | Discounts for clients up to 20%; marketing spending within budget; casting vote only in a 2:2 tie on the founders' board | New paying locations; funding; team satisfaction |
 | **CTO** — Aleksander Miłachowski | Forecasting model, POS integrations, Compliance Autopilot, data security | Technology choices; order of work in the product plan; release dates | Forecast accuracy; system working 99.5% of the time; releases on time |
 | **COO** — Kristina Kogay | Onboarding and support, savings reports, budget, cash, accounting | Payments within budget; onboarding and support procedures | Onboarding in under one week; client churn below 3% per month; 12 months of cash |
-| **Head of Partnerships & Compliance** — Krzysztof Oles | Food banks, food-rescue apps, POS partners; food-waste law; GDPR | Partnership terms within limits agreed by the board; **can stop a release** that breaks the law or GDPR | Number of active partnerships; correct and on-time legal reports for clients; no data incidents |
+| **Head of Partnerships & Compliance** — Krzysztof Oles | Food banks, food-rescue apps, POS partners; food-waste law; GDPR | Partnership terms within limits agreed by the board; **can stop a release** that breaks the law or GDPR; this stop cannot be overruled by the CEO or by a board vote | Number of active partnerships; correct and on-time legal reports for clients; no data incidents |
 | **Employees** | Coding, data models, sales meetings, client support | How to do their own tasks | Goals agreed every quarter with their boss |
 
 Some decisions are too important for one person. They are made by the **founders' board**, which meets every week:
@@ -81,7 +81,7 @@ Some decisions are too important for one person. They are made by the **founders
 | Spending of PLN 5,000–20,000; new hires; price changes | Founders' board |
 | Spending above PLN 20,000; entering a new city or country; raising funding | Founders' board after consulting the advisory board (section 5.2, WT) |
 
-The CEO's final say is used only when the board cannot agree, so that decisions are not blocked. The rules for this, and for the founders' shares, are written in a **founders' agreement** signed at the start.
+**How the founders' board votes.** Each founder has one vote, and a decision needs a **majority of three out of four**. Only if the votes are split **2:2** does the CEO's vote decide, so that the company is not blocked; the CEO is then personally responsible for the result, in line with Weber's rule above. There is one exception: when the Head of Partnerships & Compliance stops a release because it breaks the food-waste law or GDPR, neither the CEO nor a board vote can overrule this stop. The release goes ahead only after the problem is fixed and the Head of Partnerships & Compliance confirms it. Client data and the law are our high-rigor areas (6.5), and a legal error would destroy our main advantage, Compliance Autopilot (S1). These rules, and the founders' shares, are written in a **founders' agreement** signed at the start.
 
 **Information flow.** Every Monday the whole team meets for 30 minutes and sees the main numbers: paying locations, churn and kilograms of food saved. Client information is kept in one shared CRM, and procedures and technical knowledge are kept in a shared knowledge base, so that the company does not depend on one person (weakness W4). Investors receive a short monthly report, and the advisory board meets every quarter.
 
@@ -192,8 +192,10 @@ The main risk of a simple structure is that it depends on a few people: as Mintz
 ## Решения команды
 - ✅ Разделение «sales / customer success» из 3.5 на продавца (подчиняется CEO) и специалиста поддержки (подчиняется COO) — согласовано.
 - ✅ 7 советов по формализации добавлены в 6.5.
+- ✅ Лимиты решений в 6.3 остаются: до 5 000 PLN — основатель сам, 5 000–20 000 PLN — совет, больше 20 000 PLN — совет после консультативного совета; скидка до 20% — CEO.
+- ✅ Совет основателей решает большинством 3 из 4; голос CEO решающий только при 2:2.
+- ✅ Остановку релиза по закону или GDPR (Head of Partnerships & Compliance) не может отменить ни CEO, ни голосование совета.
 
 ## Решить командой
-- Лимиты в 6.3 (скидка до 20%, расходы до 5 000 / 20 000 PLN) и решающий голос CEO — наши допущения, их можно поменять.
 - В 6.5 упомянуты опционы и развитие сотрудников: их нужно включить в систему мотивации в разделе 7.
 - Объём: раздел вырос примерно до 3,5 страниц. На этапе сборки рапорта (лимит 15 страниц) таблицы 6.4, «4 обязательные области» и «7 советов» можно перенести в Appendices.
