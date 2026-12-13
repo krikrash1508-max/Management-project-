@@ -42,7 +42,7 @@ The textbook calls the conditions in which a person plays their role the **profe
 | **Health and work–life balance** | Private medical care and a sports card; no messages after working hours except planned peaks; extra days off after the March reporting peak | Physiological, safety / existence |
 | **Good relations with the boss and the team** | Short one-to-one talk with the boss every two weeks; team lunch every month | Social / relatedness |
 
-These factors cost about **PLN 4,500 per month** for ten people (medical care and sports cards about PLN 2,500, team events about PLN 500, development budget from 7.4 about PLN 1,500). This is about 3% of our monthly costs (section 3.6).
+These factors cost about **PLN 4,500 per month** for ten people (medical care and sports cards about PLN 2,500, team events about PLN 500, development budget from 7.4 about PLN 1,500). This is about 3% of our monthly costs and is included in the cost table in section 3.6.
 
 ### 7.4 Motivators
 
@@ -123,9 +123,11 @@ The course asks whether remote and hybrid work can motivate. Our answer: it depe
 
 **Связи с другими разделами:** люди и зарплаты — из 3.5 и 3.6; опционы и низкая формализация — из 6.5; наказания — совет 4 в 6.5; карьерный путь — из 6.6; совет — из 5.2; Theory Y и transformational leadership — из раздела 2.
 
-## Решить командой
-- **Стоимость.** Гигиенические факторы и развитие стоят около 4 500 PLN в месяц. В таблице расходов 3.6 их нет: итог стал бы около 156 500 PLN, безубыточность около 460 точек вместо 450. Обновить 3.6 или сократить пакет?
-- **Опционный пул 10%**, вестинг 4 года, первая часть через год — подходит?
-- **Комиссия продавцу** 150 PLN за точку, которая платит 3 месяца, — подходит?
-- **Командные дни** — вторник и четверг в офисе. Подходит?
+## Решения команды
+- ✅ Пакет (≈ 4 500 PLN/мес) добавлен в таблицу расходов 3.6: итог ≈ 157 000 PLN/мес, безубыточность ≈ 460 точек, убытки двух лет ≈ 2,5 млн PLN.
+- ✅ Опционный пул 10%, вестинг 4 года, первая часть через год.
+- ✅ Комиссия продавцу 150 PLN за точку, которая платит 3 месяца.
+- ✅ Командные дни — вторник и четверг.
+
+## Заметки
 - Объём около 3 страниц. При сборке таблицу 7.5 можно перенести в Appendices.

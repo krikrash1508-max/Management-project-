@@ -25,7 +25,7 @@ SWOT puts together the internal factors of Forkcast — strengths and weaknesses
 |---|---|---|
 | W1 | **Unknown brand, no references yet** — clients and partners do not know us | Sales and customer service |
 | W2 | **Little data at the start** (*cold start*) — first forecasts are less accurate | Technology |
-| W3 | **Limited funds** — break-even only at about 450 locations in year 3; we need about PLN 2.5 million of pre-seed funding (3.6) | Finance and growth capacity |
+| W3 | **Limited funds** — break-even only at about 460 locations in year 3; we need about PLN 2.5 million of pre-seed funding (3.6) | Finance and growth capacity |
 | W4 | **Small team** — the company depends on a few key people | Knowledge and human resources |
 | W5 | **Dependence on POS providers** for access to sales data | Technology, logistics |
 | W6 | **No management or industry experience in the team** — Forkcast is the first company for all four founders; none of us has run a restaurant or a shop, led a team or sold software to businesses. This affects every function: sales, hiring and decisions under pressure | Management; knowledge and human resources |
@@ -153,7 +153,7 @@ This combination is in line with the niche differentiation strategy and the obje
 
 **За рамками материалов:** убрано (веса, оценки и итоги факторов; ссылка на Weihrich). Выбор SO обоснован так, как в курсе: какие силы отвечают на какие возможности.
 
-**Связи с другими разделами:** все O и T из раздела 4 (коды PESTEL и силы Портера), S и W согласованы с разделами 1 и 3; цифры (450 точек, 2,5 млн PLN, 600 точек) — из 3.6; консультативный совет — в структуре (6.2).
+**Связи с другими разделами:** все O и T из раздела 4 (коды PESTEL и силы Портера), S и W согласованы с разделами 1 и 3; цифры (460 точек, 2,5 млн PLN, 600 точек) — из 3.6; консультативный совет — в структуре (6.2).
 
 ## Решить командой
 - ~~W6~~ → решено: делаем заметнее (развёрнутое описание, одна из двух главных слабостей, отдельные действия в WO и WT). Веса и оценки убраны по решению команды (только материалы курса).

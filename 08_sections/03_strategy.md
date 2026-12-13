@@ -89,9 +89,10 @@ The following example shows why a client would pay and when Forkcast could cover
 | Cloud services and data | Servers, weather and event data | 6,000 |
 | Marketing and events | Food-industry fairs, online ads, pilots | 10,000 |
 | Office and other | Coworking in Warsaw, legal and accounting tools, travel | 10,000 |
-| **Total** | | **about 152,000** |
+| Benefits and development | Private medical care, sports cards, team events, training budget (section 7) | 4,500 |
+| **Total** | | **about 157,000** |
 
-With an average price of PLN 340, Forkcast needs about **450 paying locations** to break even (152,000 / 340). At the end of year 2, with 250 locations, revenue of about PLN 85,000 covers half of the costs. With 600 locations at the end of year 3, revenue of about PLN 204,000 is higher than costs, even if the team grows by a few people. The losses of the first two years, about PLN 2.4 million in total, are financed by pre-seed funding (section 3.5).
+With an average price of PLN 340, Forkcast needs about **460 paying locations** to break even (157,000 / 340). At the end of year 2, with 250 locations, revenue of about PLN 85,000 covers about half of the costs. With 600 locations at the end of year 3, revenue of about PLN 204,000 is higher than costs, even if the team grows by a few people. The losses of the first two years, about PLN 2.5 million in total, are financed by pre-seed funding (section 3.5).
 
 The example also shows the main limitation: if the reduction in waste is smaller than expected, clients will cancel and break-even moves further away. This is why we measure savings in every pilot before the client starts paying.
 
@@ -143,8 +144,8 @@ The course lists the elements that a strategy has to contain (Koźmiński et al.
 ## Что изменено в версии 2 (сверка цифр)
 - **Пример ресторана:** закупки 40 000 → 50 000 PLN. При 40 000 и нижней границе цели (−10%) экономия была 320 PLN, меньше цены Pro (349). Теперь экономия 400–600 PLN покрывает подписку на всём диапазоне 10–15% из Introduction, и есть ссылка на пилот 14,8%.
 - **Средняя цена 340 PLN** теперь объяснена структурой клиентов: 30% Start, 45% Pro, 25% Retail (≈ 341 PLN).
-- **Расходы:** старые 85 000 PLN/мес на 10 человек были нереальны (≈ 7 000 PLN на человека со всеми расходами при средней зарплате 9 278 PLN брутто по GUS). Новая разбивка ≈ 152 000 PLN/мес.
-- **Точка безубыточности:** ≈ 450 точек, а не 250. Поэтому цели изменены: конец 2-го года — 250 точек покрывают половину расходов; конец 3-го года — 600 точек и выход в плюс. Нужен pre-seed ≈ 2,5 млн PLN (убытки двух лет ≈ 2,4 млн).
+- **Расходы:** старые 85 000 PLN/мес на 10 человек были нереальны (≈ 7 000 PLN на человека со всеми расходами при средней зарплате 9 278 PLN брутто по GUS). Новая разбивка ≈ 152 000 PLN/мес; с пакетом мотивации из раздела 7 (+4 500) ≈ 157 000 PLN/мес.
+- **Точка безубыточности:** ≈ 460 точек (с пакетом из раздела 7; раньше ≈ 450), а не 250. Поэтому цели изменены: конец 2-го года — 250 точек покрывают половину расходов; конец 3-го года — 600 точек и выход в плюс. Нужен pre-seed ≈ 2,5 млн PLN (убытки двух лет ≈ 2,5 млн с пакетом из раздела 7; раньше ≈ 2,4 млн).
 - Цены 199 / 349 / 499 PLN не менялись.
 
 ## Решено командой
