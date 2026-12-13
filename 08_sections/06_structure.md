@@ -91,7 +91,7 @@ The course task asks whether the company can allocate the resources it needs and
 
 | Resource | Type | Responsible |
 |---|---|---|
-| Cash from pre-seed funding (about PLN 2.5 million, section 3.6) | Tangible | COO |
+| Cash from pre-seed funding (about PLN 2.7 million, section 3.6) | Tangible | COO |
 | Cloud servers and software | Tangible (rented) | CTO |
 | Forecasting model, code and client sales data | Intangible — knowledge, information | CTO |
 | Client relationships and contracts | Intangible — contacts | CEO (sales), COO (after onboarding) |

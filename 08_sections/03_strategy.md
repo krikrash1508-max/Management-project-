@@ -71,7 +71,7 @@ Following Obłój's model, the strategic goals turn the mission and the competit
 | **Operations and customer success** | Onboarding in under one week; monthly savings report for each client; fast support in Polish | COO (Kristina Kogay) |
 | **Partnerships and compliance** | Agreements with food banks, food-rescue apps and POS providers; monitoring of Polish and EU food-waste law; GDPR | Head of Partnerships & Compliance (Krzysztof Oles) |
 | **People** | Hire six people in year 1 (data scientist, two developers, two sales/customer success, one part-time accountant); incentive system described in section 7 | CEO with COO (Barbara Łuć, Kristina Kogay) |
-| **Finance** | Pre-seed funding of about PLN 2.5 million from an accelerator, business angels or an innovation grant; monthly tracking of revenue, costs and churn | COO (Kristina Kogay) |
+| **Finance** | Pre-seed funding of about PLN 2.7 million from an accelerator, business angels or an innovation grant; monthly tracking of revenue, costs and churn | COO (Kristina Kogay) |
 
 ### 3.6 Is it profitable? A simple example
 
@@ -92,7 +92,7 @@ The following example shows why a client would pay and when Forkcast could cover
 | Benefits and development | Private medical care, sports cards, team events, training budget (section 7) | 4,500 |
 | **Total** | | **about 157,000** |
 
-With an average price of PLN 340, Forkcast needs about **460 paying locations** to break even (157,000 / 340). At the end of year 2, with 250 locations, revenue of about PLN 85,000 covers about half of the costs. With 600 locations at the end of year 3, revenue of about PLN 204,000 is higher than costs, even if the team grows by a few people. The losses of the first two years, about PLN 2.5 million in total, are financed by pre-seed funding (section 3.5).
+With an average price of PLN 340, Forkcast needs about **460 paying locations** to break even (157,000 / 340). At the end of year 2, with 250 locations, revenue of about PLN 85,000 covers about half of the costs. With 600 locations at the end of year 3, revenue of about PLN 204,000 is higher than costs, even if the team grows by a few people. The losses of the first two years, about PLN 2.5 million in total, are financed by pre-seed funding of about PLN 2.7 million (section 3.5); the remaining PLN 0.2 million is a reserve for delays in sales.
 
 The example also shows the main limitation: if the reduction in waste is smaller than expected, clients will cancel and break-even moves further away. This is why we measure savings in every pilot before the client starts paying.
 
@@ -113,7 +113,7 @@ The course lists the elements that a strategy has to contain (Koźmiński et al.
 | Restructuring of the resource portfolio | Hiring six people in year 1 (3.5); critical resources and their owners (6.4) |
 | Diagnosis of the customer base and a system of monitoring and communicating with clients | Domain and client segments (3.2); stakeholders (4.1); monthly savings report for each client |
 | Income projections | Profitability example and break-even (3.6) |
-| System of financing | Pre-seed of about PLN 2.5 million, accelerator and grants (3.6, 5.2) |
+| System of financing | Pre-seed of about PLN 2.7 million, accelerator and grants (3.6, 5.2) |
 | Forecasts of the market and competition, with possible responses | PESTEL, Porter's five forces and competitor analysis (4.2–4.4); TOWS strategies (5.2) |
 | Configuration of internal structures and processes | Structure and formalization (section 6) |
 | Information system supporting the strategy | Shared CRM and knowledge base; weekly numbers — paying locations, churn and kilograms of food saved; monthly report to investors (6.3) |
@@ -145,7 +145,7 @@ The course lists the elements that a strategy has to contain (Koźmiński et al.
 - **Пример ресторана:** закупки 40 000 → 50 000 PLN. При 40 000 и нижней границе цели (−10%) экономия была 320 PLN, меньше цены Pro (349). Теперь экономия 400–600 PLN покрывает подписку на всём диапазоне 10–15% из Introduction, и есть ссылка на пилот 14,8%.
 - **Средняя цена 340 PLN** теперь объяснена структурой клиентов: 30% Start, 45% Pro, 25% Retail (≈ 341 PLN).
 - **Расходы:** старые 85 000 PLN/мес на 10 человек были нереальны (≈ 7 000 PLN на человека со всеми расходами при средней зарплате 9 278 PLN брутто по GUS). Новая разбивка ≈ 152 000 PLN/мес; с пакетом мотивации из раздела 7 (+4 500) ≈ 157 000 PLN/мес.
-- **Точка безубыточности:** ≈ 460 точек (с пакетом из раздела 7; раньше ≈ 450), а не 250. Поэтому цели изменены: конец 2-го года — 250 точек покрывают половину расходов; конец 3-го года — 600 точек и выход в плюс. Нужен pre-seed ≈ 2,5 млн PLN (убытки двух лет ≈ 2,5 млн с пакетом из раздела 7; раньше ≈ 2,4 млн).
+- **Точка безубыточности:** ≈ 460 точек (с пакетом из раздела 7; раньше ≈ 450), а не 250. Поэтому цели изменены: конец 2-го года — 250 точек покрывают половину расходов; конец 3-го года — 600 точек и выход в плюс. Нужен pre-seed ≈ 2,7 млн PLN — поднят с 2,5 млн, чтобы остался резерв ≈ 0,2 млн (убытки двух лет ≈ 2,5 млн с пакетом из раздела 7; раньше ≈ 2,4 млн).
 - Цены 199 / 349 / 499 PLN не менялись.
 
 ## Решено командой

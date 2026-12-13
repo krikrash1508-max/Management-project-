@@ -13,7 +13,7 @@ Stakeholders form the competitive and task environment of the company: the group
 | Stakeholder | Group (course) | What they expect from Forkcast | How we work with them |
 |---|---|---|---|
 | **Clients** — independent restaurants, cafés, bakeries, shops of 250–1,000 m² | Customers | Less waste, savings in złoty, a simple tool | Free pilot, monthly savings report, support in Polish |
-| **Investors** — accelerator, business angels | Special interests (financing) | Growth and return on the ~PLN 2.5 million pre-seed | Monthly KPI report (locations, churn, food saved) |
+| **Investors** — accelerator, business angels | Special interests (financing) | Growth and return on the ~PLN 2.7 million pre-seed | Monthly KPI report (locations, churn, food saved) |
 | **POS system providers** (e.g., UpMenu, POSbistro) | Suppliers and partners | New features for their clients, revenue share | Integration partnerships and joint offers |
 | **Founders and employees** | Employees (no unions yet) | Meaningful work, fair pay, development | Open goals, incentive system (section 7) |
 | **Food banks and NGOs** (Polish Food Banks Federation) | Partners | More food donated, in good time and well documented | Donation agreements, automatic notices about surplus |
