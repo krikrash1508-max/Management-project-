@@ -5,7 +5,7 @@ _Обновлено: 13.12.2026_
 ## Решения
 - **Компания:** Forkcast (Варшава) — ИИ-платформа прогноза спроса для малых и средних ресторанов и магазинов.
 - **Фишка:** Compliance Autopilot (пожертвования и отчёт по польскому закону), без оборудования, бесплатный пилот на 30 дней.
-- **Основатели:** Barbara Łuć (CEO, 57349), Kristina Kogay (57301), Aleksander Miłachowski (57315), Krzysztof Oles (57181). Данные — `03_company/team.md`.
+- **Основатели:** Barbara Łuć (CEO, 57349), Aleksander Miłachowski (CTO, 57315), Kristina Kogay (COO, 57301), Krzysztof Oles (Head of Partnerships & Compliance, 57181). Данные — `03_company/team.md`.
 - **Цены:** 199 / 349 / 499 PLN в месяц за точку (подтверждены). Расходы ≈ 152 000 PLN/мес, безубыточность ≈ 450 точек (3-й год), pre-seed ≈ 2,5 млн PLN.
 
 ## Разделы рапорта
@@ -21,7 +21,7 @@ _Обновлено: 13.12.2026_
 | 8 | Organisational culture | 2 | — | — |
 
 ## Нужно от команды
-1. Распределить роли CTO, COO и Head of Partnerships & Compliance между Kristina, Aleksander и Krzysztof.
+- Пока ничего: роли и данные получены.
 
 ## Дальше
 1. Раздел 4 (+ исследование польских конкурентов).

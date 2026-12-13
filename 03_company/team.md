@@ -2,9 +2,7 @@
 
 | Имя | Номер студенческого | Роль в Forkcast |
 |---|---|---|
-| Barbara Łuć | 57349 | CEO |
-| Kristina Kogay | 57301 | — (CTO / COO / Head of Partnerships & Compliance) |
-| Aleksander Miłachowski | 57315 | — |
-| Krzysztof Oles | 57181 | — |
-
-Роли CTO, COO и Head of Partnerships & Compliance ещё распределяются.
+| Barbara Łuć | 57349 | CEO — продажи и маркетинг, инвесторы, команда |
+| Aleksander Miłachowski | 57315 | CTO — модель прогноза, POS-интеграции, Compliance Autopilot |
+| Kristina Kogay | 57301 | COO — онбординг и поддержка клиентов, финансы |
+| Krzysztof Oles | 57181 | Head of Partnerships & Compliance — банки еды, POS-партнёры, закон, GDPR |

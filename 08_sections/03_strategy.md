@@ -64,12 +64,12 @@ Objectives are written in the SMART form — specific, measurable, assignable, r
 
 | Function | Main actions | Responsible founder |
 |---|---|---|
-| **Product and technology** | Build the forecasting model and Polish data sources; integrate the two most popular POS systems; release Compliance Autopilot before the March reporting deadline | CTO |
+| **Product and technology** | Build the forecasting model and Polish data sources; integrate the two most popular POS systems; release Compliance Autopilot before the March reporting deadline | CTO (Aleksander Miłachowski) |
 | **Sales and marketing** | Direct sales in Warsaw districts; free pilots; case studies with real savings in złoty; presence at food-industry events and in restaurant associations | CEO (Barbara Łuć) |
-| **Operations and customer success** | Onboarding in under one week; monthly savings report for each client; fast support in Polish | COO |
-| **Partnerships and compliance** | Agreements with food banks, food-rescue apps and POS providers; monitoring of Polish and EU food-waste law; GDPR | Head of Partnerships & Compliance |
-| **People** | Hire six people in year 1 (data scientist, two developers, two sales/customer success, one part-time accountant); incentive system described in section 7 | CEO with COO |
-| **Finance** | Pre-seed funding of about PLN 2.5 million from an accelerator, business angels or an innovation grant; monthly tracking of revenue, costs and churn | COO |
+| **Operations and customer success** | Onboarding in under one week; monthly savings report for each client; fast support in Polish | COO (Kristina Kogay) |
+| **Partnerships and compliance** | Agreements with food banks, food-rescue apps and POS providers; monitoring of Polish and EU food-waste law; GDPR | Head of Partnerships & Compliance (Krzysztof Oles) |
+| **People** | Hire six people in year 1 (data scientist, two developers, two sales/customer success, one part-time accountant); incentive system described in section 7 | CEO with COO (Barbara Łuć, Kristina Kogay) |
+| **Finance** | Pre-seed funding of about PLN 2.5 million from an accelerator, business angels or an innovation grant; monthly tracking of revenue, costs and churn | COO (Kristina Kogay) |
 
 ### 3.6 Is it profitable? A simple example
 
@@ -124,5 +124,5 @@ The course lists three common reasons why strategies fail: wrong forecasts of th
 - Цены 199 / 349 / 499 PLN не менялись.
 
 ## Решено командой
-- CEO — Barbara Łuć. Роли CTO, COO и Head of Partnerships & Compliance распределяют Kristina, Aleksander и Krzysztof.
+- CEO — Barbara Łuć; CTO — Aleksander Miłachowski; COO — Kristina Kogay; Head of Partnerships & Compliance — Krzysztof Oles.
 - Цены 199 / 349 / 499 PLN подтверждены.
