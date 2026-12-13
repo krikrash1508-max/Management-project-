@@ -128,7 +128,19 @@ The course names four areas that every organisation must formalize. At Forkcast 
 
 From Weber's ideal bureaucracy we take clear responsibilities and promotion based on skills and results, not on connections, but not its many levels and rules. We also accept that a small team will have an **informal structure** — friendships and lunch groups — which the human relations school sees as a source of motivation (Koźmiński et al., 2026); we do not try to replace it with rules.
 
-The course asks whether people should be punished for mistakes. Our answer: mistakes are treated as a chance to learn — except for breaking the rules on client data and the law, where rigor is high. Each quarter the founders check whether a rule has become *red tape* and remove it if it has.
+**Seven practical tips.** The textbook treats formalization as a "necessary evil", to be used only where it is really needed and with strict moderation, and gives seven practical tips to avoid its pitfalls (Koźmiński et al., 2026, pp. 205–206). This is how Forkcast follows them:
+
+| Tip from the textbook | At Forkcast |
+|---|---|
+| 1. Avoid large, monolithic organisations; prefer small units with autonomy and clear goals | Small launch teams with their own goals (6.1); later each city and country team is a small unit with its own targets (6.6) |
+| 2. Orientation towards efficiency, including compliance with external laws and norms | Every role has measures of results and cost (6.3); the strict rules are kept for the food-waste law and GDPR, which we must follow |
+| 3. Build organisational culture and ethical norms instead of adding rules | General formalization stays low; behaviour is guided mainly by our values and culture (section 8) |
+| 4. Tolerate errors: punish negligence, inaction or repeated errors, not the mistake itself; analyse causes together with the people involved | After every serious mistake (for example, a wrong forecast or a late report) the team looks for the cause together with the people involved and changes the process. Sanctions are only for negligence, for hiding a problem or for repeating the same mistake — including in the high-rigor areas of client data and the law |
+| 5. Hire highly qualified people and help them develop; this allows de-formalization | We hire experienced specialists with a structured interview (section 2) and support their development (section 7), so that they need few rules |
+| 6. Review formal rules continuously and remove unnecessary ones, with the people who apply them and those affected | Each quarter the founders check, together with the employees who use each rule, whether it has become *red tape*, and remove or simplify it |
+| 7. Information systems contain many rules; they should support people, not add formalization | Our CRM, knowledge base and release checks contain only the steps we really need and are reviewed together with the rules in tip 6. The same applies to our product: Compliance Autopilot does the formal reporting for clients, so their staff do not need extra paperwork |
+
+This also answers the course question whether people should be punished for mistakes: no — mistakes are a chance to learn, and only negligence or repeated errors are sanctioned (tip 4).
 
 ### 6.6 How the structure will change
 
@@ -169,15 +181,19 @@ The main risk of a simple structure is that it depends on a few people: as Mintz
 | Формализовать только там, где спонтанность мешает миссии; меньше, если цели совпадают (6.5) | PC_MAN_4, «How can a satisfactory level of formalization be guaranteed?» |
 | Что берём из бюрократии Weber (6.5) | PC_MAN_4, слайды Weber (ideal bureaucracy, promotion based on merits) |
 | Неформальная структура (6.5) | L_MAN_2, Human relations movement |
-| «Наказывать ли за ошибки?» (6.5) | PC_MAN_4, вопрос на слайде |
+| «Наказывать ли за ошибки?» (6.5) | PC_MAN_4, вопрос на слайде; ответ — по совету 4 из учебника |
+| 7 советов по формализации (6.5) | Учебник, гл. 9 «How to make use of Formalisation», с. 205–206; PC_MAN_4 (вопросы к экзамену называют эти 7 советов) |
 | Риск simple structure «one heart attack» (6.6) | PC_MAN_4, описание simple structure |
 
-**Чего нет в наших материалах:** в вопросах к экзамену (PC_MAN_4) упомянуты «seven practical tips for applying formalization» из 9-й главы учебника. Самой главы у нас нет, поэтому я их не использую и не выдумываю. Если у кого-то есть учебник — пришлите эти 7 советов, добавлю в 6.5.
+**7 советов по формализации** взяты из учебника (гл. 9, с. 205–206), который прислала Kristina. Совет 4 изменил прежний ответ про наказания: теперь санкции только за небрежность, сокрытие проблемы и повтор ошибки, а не за саму ошибку, и это касается и строгих областей (данные, закон).
 
 **Связи с другими разделами:** 10 человек и функции — из 3.5; консультативный совет, лимит 20 000 PLN, найм по вехам, W3 / W4 / W6 — из 5.2; профиль и интервью — из раздела 2; опционы сотрудникам — нужно раскрыть в разделе 7.
 
+## Решения команды
+- ✅ Разделение «sales / customer success» из 3.5 на продавца (подчиняется CEO) и специалиста поддержки (подчиняется COO) — согласовано.
+- ✅ 7 советов по формализации добавлены в 6.5.
+
 ## Решить командой
-- В 6.2 я разделил «двух sales / customer success» из 3.5 на одного продавца (подчиняется CEO) и одного специалиста по поддержке (подчиняется COO). Согласны?
 - Лимиты в 6.3 (скидка до 20%, расходы до 5 000 / 20 000 PLN) и решающий голос CEO — наши допущения, их можно поменять.
-- В 6.5 упомянуты опционы для сотрудников: тогда их нужно включить в систему мотивации в разделе 7.
-- Объём: раздел вырос примерно до 3 страниц. На этапе сборки рапорта (лимит 15 страниц) таблицы 6.4 и «4 обязательные области» можно перенести в Appendices.
+- В 6.5 упомянуты опционы и развитие сотрудников: их нужно включить в систему мотивации в разделе 7.
+- Объём: раздел вырос примерно до 3,5 страниц. На этапе сборки рапорта (лимит 15 страниц) таблицы 6.4, «4 обязательные области» и «7 советов» можно перенести в Appendices.
