@@ -3,6 +3,15 @@
 ## Курс
 - Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
 
+## Теория менеджмента (классика)
+- Bass, B. M. (1985). *Leadership and performance beyond expectations.* Free Press.
+- Bennis, W. (1989). *On becoming a leader.* Addison-Wesley.
+- Fayol, H. (1949). *General and industrial management* (C. Storrs, Trans.). Pitman. (Original work published 1916)
+- McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.
+- Mintzberg, H. (1973). *The nature of managerial work.* Harper & Row.
+- Schmidt, F. L., & Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology. *Psychological Bulletin, 124*(2), 262–274. https://doi.org/10.1037/0033-2909.124.2.262
+- Vroom, V. H., & Yetton, P. W. (1973). *Leadership and decision-making.* University of Pittsburgh Press.
+
 ## Рынок и законодательство
 - European Commission. (n.d.). *EU Food Loss and Waste Prevention Hub — Poland.* https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/eu-member-state-page/show/PL
 - European Commission. (2025a). *Food waste reduction targets.* https://food.ec.europa.eu/food-safety/food-waste/eu-food-waste-relevant-legislation/food-waste-reduction-targets_en
