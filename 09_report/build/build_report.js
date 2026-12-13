@@ -1,0 +1,250 @@
+// Собирает рапорт Forkcast: 09_report/report.md + references.md -> .docx
+// Запуск: node build_report.js  (из папки 09_report/build)
+const fs = require("fs");
+const path = require("path");
+const {
+  Document, Packer, Paragraph, TextRun, ImageRun, Table, TableRow, TableCell,
+  AlignmentType, WidthType, BorderStyle, ShadingType, Footer, PageNumber,
+  LevelFormat, PageBreak, HeadingLevel, VerticalAlign,
+} = require("docx");
+
+const ROOT = path.resolve(__dirname, "..");
+const OUT = path.join(ROOT, "Luc_Milachowski_Kogay_Oles_Forkcast.docx");
+const FONT = "Times New Roman";
+const PAGE_W = 11906, MARGIN = 1418;            // A4, поля 2,5 см
+const TEXT_W = PAGE_W - 2 * MARGIN;
+const LINE_15 = 360;                              // межстрочный 1,5
+
+// ---------- inline: **bold**, *italic* ----------
+function runs(text, opts = {}) {
+  const out = [];
+  const re = /(\*\*[^*]+\*\*|\*[^*]+\*)/g;
+  let last = 0, m;
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(new TextRun({ text: text.slice(last, m.index), ...opts }));
+    const t = m[0];
+    if (t.startsWith("**")) out.push(new TextRun({ text: t.slice(2, -2), bold: true, ...opts }));
+    else out.push(new TextRun({ text: t.slice(1, -1), italics: true, ...opts }));
+    last = m.index + t.length;
+  }
+  if (last < text.length) out.push(new TextRun({ text: text.slice(last), ...opts }));
+  return out;
+}
+
+const body = (text, extra = {}) => new Paragraph({
+  children: runs(text), alignment: AlignmentType.JUSTIFIED,
+  spacing: { line: LINE_15, before: 0, after: 120 }, ...extra,
+});
+
+// ---------- tables ----------
+const border = { style: BorderStyle.SINGLE, size: 4, color: "7F7F7F" };
+const borders = { top: border, bottom: border, left: border, right: border };
+
+function splitRow(line) {
+  return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => c.trim());
+}
+
+function makeTable(lines, small) {
+  const rows = lines.filter(l => !/^\|\s*-/.test(l)).map(splitRow);
+  const n = rows[0].length;
+  // ширины колонок по длине текста
+  const len = Array(n).fill(0);
+  rows.forEach(r => r.forEach((c, i) => { len[i] = Math.max(len[i], Math.min(c.replace(/\*/g, "").length, 140)); }));
+  const avg = Array(n).fill(0);
+  rows.forEach(r => r.forEach((c, i) => { avg[i] += c.replace(/\*/g, "").length / rows.length; }));
+  let w = avg.map((a, i) => Math.max(a * 0.7 + len[i] * 0.3, 6));
+  const sum = w.reduce((a, b) => a + b, 0);
+  // минимальная ширина: самое длинное слово колонки не должно переноситься
+  const charW = small ? 100 : 110;
+  const minW = Array(n).fill(0);
+  rows.forEach(r => r.forEach((c, i) => {
+    const longest = Math.max(...c.replace(/\*/g, "").split(/\s+/).map(x => x.length));
+    minW[i] = Math.max(minW[i], longest * charW + 200);
+  }));
+  let widths = w.map((x, i) => Math.max(Math.round((x / sum) * TEXT_W), minW[i], 700));
+  const over = widths.reduce((a, b) => a + b, 0) - TEXT_W;
+  if (over > 0) { const big = widths.indexOf(Math.max(...widths)); widths[big] -= over; }
+  const diff = TEXT_W - widths.reduce((a, b) => a + b, 0);
+  widths[widths.indexOf(Math.max(...widths))] += diff;
+  const size = small ? 19 : 21;                    // 9,5 / 10,5 pt
+  return new Table({
+    width: { size: TEXT_W, type: WidthType.DXA },
+    columnWidths: widths,
+    rows: rows.map((r, ri) => new TableRow({
+      tableHeader: ri === 0,
+      cantSplit: true,
+      children: r.map((c, ci) => new TableCell({
+        borders, width: { size: widths[ci], type: WidthType.DXA },
+        margins: { top: 50, bottom: 50, left: 90, right: 90 },
+        verticalAlign: VerticalAlign.TOP,
+        shading: ri === 0 ? { fill: "DCE3EE", type: ShadingType.CLEAR, color: "auto" } : undefined,
+        children: [new Paragraph({
+          spacing: { line: 240, before: 0, after: 0 },
+          children: runs(c, { size, ...(ri === 0 ? { bold: true } : {}) }),
+        })],
+      })),
+    })),
+  });
+}
+
+// ---------- title page ----------
+function titlePage() {
+  const c = (text, o = {}) => new Paragraph({
+    alignment: AlignmentType.CENTER, spacing: { before: 0, after: o.after ?? 160 },
+    children: [new TextRun({ text, bold: o.bold ?? true, size: o.size ?? 28, italics: o.italics })],
+  });
+  const team = [
+    ["Barbara Łuć", "57349"], ["Aleksander Miłachowski", "57315"],
+    ["Kristina Kogay", "57301"], ["Krzysztof Oles", "57181"],
+  ];
+  const logo = fs.readFileSync(path.join(__dirname, "ku_logo.png"));
+  const out = [
+    new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 },
+      children: [new ImageRun({ type: "png", data: logo, transformation: { width: 330, height: 110 } })] }),
+    c("KOZMINSKI UNIVERSITY", { size: 32 }),
+    c("Management (practical classes)", { size: 28, after: 400 }),
+    c("Group report of the project “Forkcast”", { size: 30 }),
+    c("Forkcast — AI demand forecasting against food waste", { size: 26, bold: false, italics: true, after: 400 }),
+  ];
+  team.forEach(([n, id]) => out.push(c(`${n}, ${id}`, { size: 24, bold: false, after: 60 })));
+  out.push(
+    c("", { after: 200 }),
+    c("Submission Date – 24-01-2027", { size: 24, bold: false, after: 60 }),
+    c("Academic Year 2026/2027", { size: 24, bold: false, after: 60 }),
+    c("Semester: Winter", { size: 24, bold: false, after: 360 }),
+    new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 },
+      children: [new TextRun({ text: "We hereby certify that this paper is the result of our own work and that all sources we used have been reported.", italics: true, size: 22 })] }),
+  );
+  team.forEach(([n]) => out.push(new Paragraph({
+    alignment: AlignmentType.RIGHT, spacing: { before: 200, after: 0 },
+    children: [new TextRun({ text: "……………………………………………", size: 22 })] }),
+    new Paragraph({ alignment: AlignmentType.RIGHT, spacing: { after: 0 },
+      children: [new TextRun({ text: `Signature — ${n}`, size: 20 })] })));
+  out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 400 },
+    children: [new TextRun({ text: "Kozminski University 2027", bold: true, size: 24 })] }));
+  out.push(new Paragraph({ children: [new PageBreak()] }));
+  return out;
+}
+
+// ---------- references ----------
+function refSortKey(r) {
+  const k = r.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ł/g, "l");
+  return k.replace("(n.d.", "(0000"); // APA: n.d. перед датированными
+}
+function references() {
+  const refs = fs.readFileSync(path.join(ROOT, "references.md"), "utf8").split("\n").filter(Boolean)
+    .sort((a, b) => refSortKey(a).localeCompare(refSortKey(b)));
+  return refs.map(r => new Paragraph({
+    children: runs(r, { size: 22 }), alignment: AlignmentType.LEFT,
+    indent: { left: 567, hanging: 567 }, spacing: { line: 276, after: 100 },
+  }));
+}
+
+// ---------- parse markdown ----------
+function parse() {
+  let md = fs.readFileSync(path.join(ROOT, "report.md"), "utf8").replace(/<!--[\s\S]*?-->/g, "");
+  const lines = md.split("\n");
+  const out = [];
+  let i = 0, small = false, breakNext = false;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (!l.trim()) { i++; continue; }
+    if (l.trim() === "[[PAGEBREAK]]") { breakNext = true; i++; continue; }
+    if (l.trim() === "[[SMALL]]") { small = true; i++; continue; }
+    if (l.trim() === "[[REFERENCES]]") { out.push(...references()); i++; continue; }
+    if (l.trim() === "[[ORGCHART]]") {
+      const img = fs.readFileSync(path.join(__dirname, "orgchart.png"));
+      const wPx = 600, hPx = Math.round(600 * 914 / 2040);
+      out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 120, after: 60 },
+        children: [new ImageRun({ type: "png", data: img, transformation: { width: wPx, height: hPx } })] }));
+      out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 },
+        children: [new TextRun({ text: "Figure 1. Organisational chart of Forkcast in year 1", italics: true, size: 20 })] }));
+      i++; continue;
+    }
+    let m;
+    if ((m = l.match(/^(#{1,3}) (.*)$/))) {
+      const lvl = m[1].length;
+      const h = [HeadingLevel.HEADING_1, HeadingLevel.HEADING_2, HeadingLevel.HEADING_3][lvl - 1];
+      out.push(new Paragraph({ heading: h, children: runs(m[2]), pageBreakBefore: breakNext }));
+      breakNext = false;
+      i++; continue;
+    }
+    if (l.startsWith("|")) {
+      const block = [];
+      while (i < lines.length && lines[i].startsWith("|")) block.push(lines[i++]);
+      out.push(makeTable(block, small));
+      out.push(new Paragraph({ spacing: { after: 80 }, children: [] }));
+      small = false; continue;
+    }
+    if (/^- /.test(l)) {
+      while (i < lines.length && /^- /.test(lines[i])) {
+        out.push(new Paragraph({ numbering: { reference: "bullets", level: 0 }, alignment: AlignmentType.JUSTIFIED,
+          spacing: { line: LINE_15, after: 60 }, children: runs(lines[i].slice(2)) }));
+        i++;
+      }
+      continue;
+    }
+    if (/^\d+\. /.test(l)) {
+      const ref = "num" + i;
+      numRefs.push(ref);
+      while (i < lines.length && /^\d+\. /.test(lines[i])) {
+        out.push(new Paragraph({ numbering: { reference: ref, level: 0 }, alignment: AlignmentType.JUSTIFIED,
+          spacing: { line: LINE_15, after: 60 }, children: runs(lines[i].replace(/^\d+\. /, "")) }));
+        i++;
+      }
+      continue;
+    }
+    // paragraph: join following non-empty plain lines with line break
+    const para = [l];
+    i++;
+    while (i < lines.length && lines[i].trim() && !/^(#|\||- |\d+\. |\[\[)/.test(lines[i])) para.push(lines[i++]);
+    if (para.length === 1) out.push(body(para[0]));
+    else para.forEach((p, k) => out.push(body(p, { spacing: { line: LINE_15, after: k === para.length - 1 ? 120 : 0 } })));
+  }
+  return out;
+}
+
+const numRefs = [];
+const content = parse();
+const numbering = {
+  config: [
+    { reference: "bullets", levels: [{ level: 0, format: LevelFormat.BULLET, text: "•", alignment: AlignmentType.LEFT,
+      style: { paragraph: { indent: { left: 567, hanging: 283 } } } }] },
+    ...numRefs.map(r => ({ reference: r, levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT,
+      style: { paragraph: { indent: { left: 567, hanging: 340 } } } }] })),
+  ],
+};
+
+const doc = new Document({
+  creator: "Forkcast team",
+  title: "Group report of the project Forkcast",
+  styles: {
+    default: { document: { run: { font: FONT, size: 24 } } },
+    paragraphStyles: [
+      { id: "Heading1", name: "Heading 1", basedOn: "Normal", next: "Normal", quickFormat: true,
+        run: { font: FONT, size: 28, bold: true },
+        paragraph: { alignment: AlignmentType.CENTER, spacing: { before: 360, after: 160 }, keepNext: true, keepLines: true, outlineLevel: 0 } },
+      { id: "Heading2", name: "Heading 2", basedOn: "Normal", next: "Normal", quickFormat: true,
+        run: { font: FONT, size: 24, bold: true },
+        paragraph: { spacing: { before: 200, after: 100 }, keepNext: true, keepLines: true, outlineLevel: 1 } },
+      { id: "Heading3", name: "Heading 3", basedOn: "Normal", next: "Normal", quickFormat: true,
+        run: { font: FONT, size: 24, bold: true, italics: true },
+        paragraph: { spacing: { before: 160, after: 80 }, keepNext: true, keepLines: true, outlineLevel: 2 } },
+    ],
+  },
+  numbering,
+  sections: [{
+    properties: {
+      titlePage: true,
+      page: { size: { width: PAGE_W, height: 16838 }, margin: { top: MARGIN, bottom: MARGIN, left: MARGIN, right: MARGIN } },
+    },
+    footers: {
+      default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,
+        children: [new TextRun({ children: [PageNumber.CURRENT], size: 22 })] })] }),
+      first: new Footer({ children: [new Paragraph({ children: [] })] }),
+    },
+    children: [...titlePage(), ...content],
+  }],
+});
+
+Packer.toBuffer(doc).then(buf => { fs.writeFileSync(OUT, buf); console.log("written", OUT); });

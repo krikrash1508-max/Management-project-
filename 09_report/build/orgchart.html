@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;font-family:"Times New Roman",serif;background:#fff}
+.wrap{width:1000px;padding:16px 10px;position:relative}
+.row{display:flex;justify-content:center;gap:14px;margin:0 0 34px}
+.box{border:1.5px solid #1f2a44;border-radius:6px;padding:7px 9px;text-align:center;font-size:15px;line-height:1.25;background:#fff;position:relative;z-index:2}
+.box b{font-size:16px}
+.board{background:#eef1f7;width:420px}
+.adv{border-style:dashed;width:300px;background:#fafafa}
+.f{width:210px;background:#f4f6fa}
+.e{width:150px;font-size:14px}
+.ext{border-style:dashed;width:210px;font-size:14px;background:#fafafa}
+svg{position:absolute;left:0;top:0;z-index:1}
+.legend{font-size:13px;text-align:center;color:#333;margin-top:-18px}
+</style></head><body><div class="wrap" id="w">
+<div class="row"><div class="box adv" id="adv"><b>Advisory board</b><br>restaurant owner, retail manager, mentor<br><i>staff unit — advises only</i></div></div>
+<div class="row"><div class="box board" id="fb"><b>Founders' board</b><br>4 founders · majority of 3 of 4 · CEO decides only in a 2:2 tie</div></div>
+<div class="row">
+<div class="box f" id="ceo"><b>CEO</b><br>Barbara Łuć<br>sales &amp; marketing, investors, people</div>
+<div class="box f" id="cto"><b>CTO</b><br>Aleksander Miłachowski<br>product &amp; technology</div>
+<div class="box f" id="coo"><b>COO</b><br>Kristina Kogay<br>customer success &amp; finance</div>
+<div class="box f" id="hpc"><b>Head of Partnerships &amp; Compliance</b><br>Krzysztof Oles<br>partners, law, GDPR</div>
+</div>
+<div class="row" style="gap:10px">
+<div class="box e" id="s1">Sales<br>representative</div>
+<div class="box e" id="t1">Data<br>scientist</div>
+<div class="box e" id="t2">Developer 1</div>
+<div class="box e" id="t3">Developer 2</div>
+<div class="box e" id="c1">Customer success specialist</div>
+<div class="box e" id="c2">Accountant<br>(part-time)</div>
+<div class="box ext" id="ext">External: lawyer / DPO, cloud provider, POS partners</div>
+</div>
+<div class="legend">Solid line — reports to · dashed line — advises / coordinates</div>
+<svg id="svg"></svg></div>
+<script>
+const w=document.getElementById('w'),svg=document.getElementById('svg');
+svg.setAttribute('width',w.offsetWidth);svg.setAttribute('height',w.offsetHeight);
+function c(id){const r=document.getElementById(id).getBoundingClientRect(),o=w.getBoundingClientRect();return{x:r.left-o.left+r.width/2,top:r.top-o.top,bot:r.bottom-o.top}}
+function line(a,b,dash){const A=c(a),B=c(b),my=(A.bot+B.top)/2;
+const p=document.createElementNS('http://www.w3.org/2000/svg','path');
+p.setAttribute('d',`M${A.x},${A.bot} V${my} H${B.x} V${B.top}`);p.setAttribute('fill','none');p.setAttribute('stroke','#1f2a44');p.setAttribute('stroke-width','1.5');if(dash)p.setAttribute('stroke-dasharray','6,4');svg.appendChild(p)}
+line('adv','fb',1);['ceo','cto','coo','hpc'].forEach(x=>line('fb',x));
+line('ceo','s1');['t1','t2','t3'].forEach(x=>line('cto',x));['c1','c2'].forEach(x=>line('coo',x));line('hpc','ext',1);
+</script></body></html>
