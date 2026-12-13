@@ -1,6 +1,6 @@
 # Конспект материалов уроков → к каким разделам рапорта применять
 
-Файлы: L_MAN_1–4 (лекции, Prof. Svetlana Gudkova), PC_MAN_1–2 (практика, Ewa Listopadzka).
+Файлы: L_MAN_1–4 (лекции, Prof. Svetlana Gudkova), PC_MAN_1–7 (практика, Ewa Listopadzka).
 Основной учебник: Koźmiński et al., *Management. A European Perspective*, Routledge, 2026.
 
 ## L_MAN_1 — Organization and management
@@ -50,8 +50,50 @@
 - **SWOT**: S/W — внутреннее, O/T — внешнее; выводы: силы под возможности, минимизировать угрозы, укреплять слабости, превращать угрозы в возможности.
 - → **Раздел 3 (Strategy), 5 (SWOT).**
 
-## Пока не получено (ждём материалы)
-- Formalization & structure → Раздел 6
-- People and motivating them (Herzberg: satisfactors/motivators) → Раздел 7
-- Organisational culture (Schein: artefacts, norms & values, assumptions) → Раздел 8
-- BCG analysis, Knowledge management
+## PC_MAN_3 — Leadership
+- Лидерство = способность вдохновлять и вести. Модель **CHARISMA** (личность, звезда, гарант доверия, легенда). Нужно: knowledge, skills, social competences.
+- **Vroom–Yetton normative model**: стили решений A1, A2 (автократ.), C1, C2 (консульт.), G2 (групповой консенсус); дерево решений Q1–Q7 (качество решения, информация у лидера, принятие командой, конфликт).
+- **Transformational** (Bass, Burns): мораль и мотивация выше, ценности, высокие цели. **Transactional**: обмен «что-то за что-то», внешняя мотивация, работает в стабильной среде. **Adaptive** (Heifetz, 1994): «удочка, а не рыба», защитные механизмы при изменениях.
+- **Bennis — Manager vs Leader**: администрирует / инновирует; система и структура / люди; делает правильно / делает правильное; контроль / доверие; короткий / длинный горизонт; принимает / оспаривает статус-кво.
+- → **Раздел 2 (Boss): стиль лидерства, как принимает решения.**
+
+## PC_MAN_4 — Formalization and Structure
+- **Formalization** — правила, нормы, обязательные для организации (стандартизация, повторяемость, предсказуемость). Over-formalization = red tape; under-formalization = chaos. **Scope** (что регулируем) и **rigor** (насколько жёстко).
+- Обязательные области формализации: обязанности и ответственность; полномочия (власть, иерархия); оборот документов и информации; процедуры.
+- Формализовать только там, где спонтанное поведение мешает миссии; при совпадении целей фирмы и людей формализации нужно меньше.
+- **Weber — ideal bureaucracy**: безличность, иерархия, специализация; Tasks = Authority = Responsibility.
+- **Fayol**: 14 принципов; span of control, «Fayol's bridge».
+- **Structure**: деление задач, полномочий, ответственности, информации. Units: **line** (выполняют миссию), **staff** (аналитика/советы), **support** (обеспечивают ресурсы). Flat vs tall; centralized vs decentralized; functional, process/task, matrix, network.
+- **Chandler (1962)**: «structure follows strategy».
+- **Mintzberg (1983)**: части — strategic apex, middle line, operating core, technostructure, support staff. Конфигурации: simple structure, machine bureaucracy, professional bureaucracy, divisionalised, adhocracy.
+- **Задание**: придумать структуру, отражающую цели компании; распределить ресурсы и ответственность.
+- → **Раздел 6 (Structure).**
+
+## PC_MAN_5 — People and Motivating them
+- **HRM**: диагностика, найм, увольнение, планирование и мониторинг карьеры, развитие потенциала, мотивация.
+- **Maslow**: physiological → safety → social → esteem → self-actualization (+ применение на работе и ограничения).
+- **Alderfer ERG**: Existence, Relatedness, Growth (не обязательно по порядку, компенсация).
+- **Herzberg two-factor**: **hygiene factors / satisfactors** (зарплата, политика, условия — убирают недовольство) и **motivators** (признание, достижения, развитие — дают удовлетворение и результат).
+- **McGregor X/Y** — последствия для управления (X → микроменеджмент, Y → empowerment).
+- Тренды: remote/hybrid work как мотиватор; work-life balance (Google, Bezos).
+- Упражнение: 6 профилей сотрудников → по 2 hygiene factors, 2 motivators, подход X/Y, политика remote/hybrid. **Можно использовать этот формат в разделе 7.**
+- → **Раздел 7 (Incentive system).**
+
+## PC_MAN_6 — Resources and Processes; PESTEL; Porter
+- Tangible vs intangible resources (повтор L_MAN_3).
+- **PESTEL** — анализ трендов ОТРАСЛИ, а не одной фирмы. Для каждого фактора: impact, time horizon, positive/negative, trend, relevance (1–10) × probability (1–10) = expected value. Формат таблицы (Excel).
+- **Задание**: по 3 фактора на каждую из 6 категорий P-E-S-T-E-L + вывод для компании.
+- **Porter's 5 forces** — пример airline industry. **Задание**: по 3 фактора на каждую из 5 сил, оценка low/medium/high, выводы для компании.
+- → **Раздел 4 (PESTEL, Porter).**
+
+## PC_MAN_7 — Organizational culture
+- Культура — общие ценности, убеждения и поведение; «душа организации».
+- **Artifacts**: physical, behavioral, linguistic (что видим, делаем, слышим).
+- **Schein (1985)** — айсберг: Artifacts → Espoused Values → Basic Underlying Assumptions.
+- Примеры: Toyota, IKEA, Alibaba; eco-friendly culture.
+- **Hofstede**: power distance, individualism, masculinity, uncertainty avoidance, long-term orientation, indulgence (Hofstede, 1991; theculturefactor.com country comparison).
+- **Hall**: high-context vs low-context communication.
+- → **Раздел 8 (Organisational culture).**
+
+## Пока не получено
+- BCG analysis, Knowledge management (если будут)
