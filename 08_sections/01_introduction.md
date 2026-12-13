@@ -1,17 +1,16 @@
-# 1. Introduction (2 points) — версия 2
+# 1. Introduction (2 points) — версия 3 (Forkcast)
 
 > Черновик на английском, т. к. идёт прямо в рапорт. Пометки **[VERIFY]** — факты, которые нужно сверить с первоисточником до сдачи.
-> Название компании пока заглушка: **[NAME]**.
 
 ## 1.1 Business idea
 
-[NAME] is a Warsaw-based B2B software company (SaaS) that helps restaurants and food shops stop food waste *before* it happens. Our platform connects to the client's point-of-sale (POS) system and combines its sales history with outside data: weather, day of the week and season, Polish public holidays, local events and foot traffic. Every morning it tells the manager how much of each item to prepare or order. Clients pay a monthly subscription.
+Forkcast is a Warsaw-based B2B software company (SaaS) that helps restaurants and food shops stop food waste *before* it happens. Our platform connects to the client's point-of-sale (POS) system and combines its sales history with outside data: weather, day of the week and season, Polish public holidays, local events and foot traffic. Every morning it tells the manager how much of each item to prepare or order. Clients pay a monthly subscription.
 
 Most tools on the market measure waste *after* it is thrown away. We focus on the earlier decision — how much to buy and cook — because food that is never over-ordered never becomes waste.
 
 ## 1.2 The problem in Poland
 
-Poland generated about 4.5 million tonnes of food waste in 2022 (European Commission, n.d.). Retail and distribution, together with restaurants and food services, produce roughly 0.7 million tonnes a year **[VERIFY: 2022 sector figures in Eurostat table env_wasfw; the EU hub gives 2020 values of 320 thousand t for retail and 190 thousand t for food services]**. This is the part of the problem that our clients control directly.
+Poland generated about 4.5 million tonnes of food waste in 2022 (European Commission, n.d.). Part of it comes from shops, restaurants and other food services — the place where food is ordered, prepared and sold every day, and where businesses can act on waste directly.
 
 Pressure on businesses is growing. Since 2020, the Polish Act on Counteracting Food Waste has obliged larger food shops to donate unsold food and report what they waste (Ustawa, 2019). In 2025 the EU revised its Waste Framework Directive and set binding targets: by 2030 every Member State must cut food waste per person in retail, restaurants and households by 30% (European Commission, 2025). Poland will therefore need tools that help businesses waste less, not only rules that punish them.
 
@@ -21,7 +20,7 @@ Demand forecasting already works in practice. In a 2020–2022 pilot of the Paci
 
 ## 1.4 Uniqueness
 
-Similar products exist abroad, but they serve a different client. Winnow and Orbisk sell camera-and-scale systems that measure waste in large professional kitchens, and Afresh works with big supermarket chains. Small and mid-sized Polish businesses — an independent restaurant in Mokotów or a 300 m² neighbourhood supermarket — cannot afford hardware projects or long implementations. [NAME] is built for them:
+Similar products exist abroad, but they serve a different client. Winnow and Orbisk sell camera-and-scale systems that measure waste in large professional kitchens, and Afresh works with big supermarket chains. Small and mid-sized Polish businesses — an independent restaurant in Mokotów or a 300 m² neighbourhood supermarket — cannot afford hardware projects or long implementations. Forkcast is built for them:
 
 1. **No hardware and fast set-up.** Only a connection to the POS system the client already uses; first recommendations within days.
 2. **Built for Poland.** Polish holidays, long weekends (*majówka*), school breaks, Warsaw events and the Polish language are part of the model from day one.
@@ -53,7 +52,7 @@ Similar products exist abroad, but they serve a different client. Winnow and Orb
 ## Что изменено по сравнению с черновиком команды
 1. Раздел разбит на подразделы (idea → problem → why it works → uniqueness → conditions → assumptions), как в требованиях к пункту 1.
 2. **Исправлено противоречие**: в черновике retail = 10,4%, а ниже «5–10%». Убрали вторую цифру.
-3. **Цифры по секторам за 2022 г. не подтвердились** при проверке (на сайте ЕС есть только 2020 г.). Помечено [VERIFY]. Если у вас есть ссылка, откуда цифры 475/265 тыс. т, пришлите её.
+3. **Цифры по секторам (475/265 тыс. т) убраны**: источник не найден. Оставлена только проверенная общая цифра 4,5 млн т.
 4. **Пилот 14,8% не был независимым**: его проводили вместе с поставщиками ПО (Afresh, Shelf Engine). Слово «independent» убрано, добавлен честный комментарий и точный источник.
 5. **Закон уточнён**: отчёт до 31 марта, оплата до 30 апреля, порог 300 PLN. Добавлено, что **рестораны под закон не подпадают**. В черновике Compliance Autopilot выглядел полезным для всех клиентов.
 6. Убрана непроверенная оценка Federacji Banków Żywności (100 000 т, 2 млн человек). Её можно вернуть, если найдём первоисточник.
