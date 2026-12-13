@@ -1,6 +1,6 @@
 # Конспект материалов уроков → к каким разделам рапорта применять
 
-Файлы: L_MAN_1–4 (лекции, Prof. Svetlana Gudkova), PC_MAN_1–7 (практика, Ewa Listopadzka).
+Файлы: L_MAN_1–4 (лекции, Prof. Svetlana Gudkova), PC_MAN_1–8 (практика, Ewa Listopadzka).
 Основной учебник: Koźmiński et al., *Management. A European Perspective*, Routledge, 2026.
 
 ## L_MAN_1 — Organization and management
@@ -95,5 +95,17 @@
 - **Hall**: high-context vs low-context communication.
 - → **Раздел 8 (Organisational culture).**
 
+## PC_MAN_8 — Strategy. SWOT. BCG
+- **SWOT**: S/W — внутренние, O/T — внешние (возможность всегда ВНЕ организации, мы на неё не влияем). Списки стратегических вопросов по Thompson & Strickland (1987) для S, W, O.
+- Области анализа сильных сторон: знания и HR, логистика, производство, технологии, R&D, продажи и сервис, финансы, инструменты управления.
+- **Выбор стратегии из SWOT (TOWS)**:
+  - **SO — aggressive (maxi–maxi)**: силы × возможности, экспансия.
+  - **ST — conservative (maxi–mini)**: силы против угроз (сегментация, снижение затрат, развитие продукта).
+  - **WO — competitive (mini–maxi)**: убираем слабости через возможности (гранты, финансирование, продуктивность).
+  - **WT — defensive (mini–mini)**: выживание, сокращение затрат.
+- Пример: муниципальная библиотека → community learning hub, SWOT + 4 стратегии с темой, действиями и «why it works». **Хороший образец формата для нашего раздела 5.**
+- **BCG matrix**: X — relative market share, Y — market growth. Question marks, Stars, Cash cows, Dogs; идеальный портфель: 40–50% cows, 30% stars, 10% question marks, 10–20% dogs. Критика BCG; альтернатива — GE/McKinsey matrix. Кейс Nestea; задание — BCG для Apple.
+- → **Раздел 5 (SWOT + стратегии SO/ST/WO/WT), 3 (Strategy); BCG — опционально для портфеля продуктов/услуг.**
+
 ## Пока не получено
-- BCG analysis, Knowledge management (если будут)
+- Knowledge management (если будет)
