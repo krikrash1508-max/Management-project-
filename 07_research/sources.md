@@ -39,3 +39,7 @@
 
 ## Раздел 4 (Analyses)
 Полный список в APA — в конце `08_sections/04_analyses.md`. Новые: BOŚ Bank (2026), Capterra (Apicbase, Tenzo), CORDIS (Prognolite), EIT Food (Delicious Data), Eska (2025, 2026), European Parliament (2026, Digital Omnibus on AI), FPBŻ (2025), Freeman (1984), Mendelow (1981), Ministerstwo Finansów (KSeF), Porter (1979), Spider's Web (2026), Too Good To Go (press), TVP Info (2026), UNEP (2024), UpMenu (2026), XYZ (2025, Foodsi).
+
+## Раздел 5 (SWOT)
+- Thompson, A. A., & Strickland, A. J. (1987). *Strategic management: Concepts and cases* (4th ed.). Business Publications.
+- Weihrich, H. (1982). The TOWS matrix — A tool for situational analysis. *Long Range Planning, 15*(2), 54–66. https://doi.org/10.1016/0024-6301(82)90120-0
