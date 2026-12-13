@@ -36,3 +36,6 @@
 - Too Good To Go, Foodsi — продажа излишков потребителям
 
 - GUS. (2026). *Obwieszczenie Prezesa Głównego Urzędu Statystycznego w sprawie przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku w pierwszym kwartale 2026 r.* Główny Urząd Statystyczny. https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-prezesa-gus-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-bez-wyplat-nagrod-z-zysku-w-pierwszym-kwartale-2026-r-,301,2.html — 9 278,08 PLN брутто (раздел 3.6).
+
+## Раздел 4 (Analyses)
+Полный список в APA — в конце `08_sections/04_analyses.md`. Новые: BOŚ Bank (2026), Capterra (Apicbase, Tenzo), CORDIS (Prognolite), EIT Food (Delicious Data), Eska (2025, 2026), European Parliament (2026, Digital Omnibus on AI), FPBŻ (2025), Freeman (1984), Mendelow (1981), Ministerstwo Finansów (KSeF), Porter (1979), Spider's Web (2026), Too Good To Go (press), TVP Info (2026), UNEP (2024), UpMenu (2026), XYZ (2025, Foodsi).
