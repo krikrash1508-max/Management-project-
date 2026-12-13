@@ -1,26 +1,27 @@
-# 4. Analyses (2 points) — версия 1
+# 4. Analyses (2 points) — версия 2 (сверено с материалами уроков)
 
 > Объём: около 4 страниц. Формат PESTEL и Портера — как в практике PC_MAN_6: по 3 фактора на категорию, оценка relevance × probability = expected value; у каждой силы Портера уровень Low / Medium / High и вывод. Оценки (баллы, уровни) — наше суждение, факты — со ссылками.
 
 ## 4. Analyses
 
-To understand Forkcast's environment we use three tools from the course: a stakeholder analysis (Freeman, 1984; Mendelow, 1981), a PESTEL analysis of the macro-environment and Porter's (1979) five forces of the industry. We end with a detailed analysis of competitors.
+Following the course, we analyse two levels of Forkcast's environment: the **macro-environment** with a PESTEL analysis, and the **micro (task) environment** with a stakeholder analysis and Porter's (1979) five forces. We end with a detailed analysis of competitors; all results feed the SWOT in section 5. Because our environment is turbulent (section 1.5), we will repeat these analyses every year.
 
 ### 4.1 Stakeholder analysis
 
-Stakeholders are all groups that can affect the company or are affected by it (Freeman, 1984). We place them on a power–interest grid (Mendelow, 1981), which tells us how to manage each group.
+Stakeholders are all groups that can affect the company or are affected by it (Freeman, 1984). The course divides the network of stakeholders into customers, suppliers, unions, partners, competitors and special interests, and stresses that it is different for every organisation; the column "Group" uses this division. Forkcast has no trade unions at the start, so employees are listed directly. We also place every group on a power–interest grid (Mendelow, 1981), which tells us how to manage it.
 
-| Stakeholder | What they expect from Forkcast | Power | Interest | How we manage them |
-|---|---|---|---|---|
-| **Clients** — independent restaurants, cafés, bakeries, shops of 250–1,000 m² | Less waste, savings in złoty, a simple tool | High | High | **Manage closely:** free pilot, monthly savings report, support in Polish |
-| **Investors** — accelerator, business angels | Growth and return on the ~PLN 2.5 million pre-seed | High | High | **Manage closely:** monthly KPI report (locations, churn, food saved) |
-| **POS system providers** (e.g., UpMenu, POSbistro) | New features for their clients, revenue share | High | Medium | **Keep satisfied:** integration partnerships and joint offers |
-| **Founders and employees** | Meaningful work, fair pay, development | Medium | High | **Keep informed:** open goals, incentive system (section 7) |
-| **Food banks and NGOs** (Polish Food Banks Federation) | More food donated, in good time and well documented | Medium | High | **Keep informed:** donation agreements, automatic notices about surplus |
-| **Food-rescue apps** (Too Good To Go, Foodsi) | More surplus offered through their apps | Medium | Medium | **Keep informed:** surplus routing from restaurants; they are also competitors (4.4) |
-| **Regulators** — Ministry of Climate and Environment, environmental inspectorates, Personal Data Protection Office (UODO) | Correct reports and fees under the Act; GDPR compliance | High | Low | **Keep satisfied:** reports in the legal format, data protection by design |
-| **Guests and shoppers** | Fresh food, no empty shelves, less waste | Low | Medium | **Keep informed:** "we fight food waste" label for client venues |
-| **Restaurant and retail associations**, media | Innovation and good news for the sector | Low | Medium | **Monitor:** events, case studies |
+| Stakeholder | Group (course) | What they expect from Forkcast | Power | Interest | How we manage them |
+|---|---|---|---|---|---|
+| **Clients** — independent restaurants, cafés, bakeries, shops of 250–1,000 m² | Customers | Less waste, savings in złoty, a simple tool | High | High | **Manage closely:** free pilot, monthly savings report, support in Polish |
+| **Investors** — accelerator, business angels | Special interests (financing) | Growth and return on the ~PLN 2.5 million pre-seed | High | High | **Manage closely:** monthly KPI report (locations, churn, food saved) |
+| **POS system providers** (e.g., UpMenu, POSbistro) | Suppliers and partners | New features for their clients, revenue share | High | Medium | **Keep satisfied:** integration partnerships and joint offers |
+| **Founders and employees** | Employees (no unions yet) | Meaningful work, fair pay, development | Medium | High | **Keep informed:** open goals, incentive system (section 7) |
+| **Food banks and NGOs** (Polish Food Banks Federation) | Partners | More food donated, in good time and well documented | Medium | High | **Keep informed:** donation agreements, automatic notices about surplus |
+| **Food-rescue apps** (Too Good To Go, Foodsi) | Partners and competitors | More surplus offered through their apps | Medium | Medium | **Keep informed:** surplus routing from restaurants (4.4) |
+| **Forecasting competitors** (Winnow, Delicious Data, Prognolite and others) | Competitors | Our clients and market share | Medium | Low | **Monitor:** competitor analysis (4.4) |
+| **Regulators** — Ministry of Climate and Environment, environmental inspectorates, Personal Data Protection Office (UODO) | Special interests (state) | Correct reports and fees under the Act; GDPR compliance | High | Low | **Keep satisfied:** reports in the legal format, data protection by design |
+| **Guests and shoppers** | Special interests (consumers) | Fresh food, no empty shelves, less waste | Low | Medium | **Keep informed:** "we fight food waste" label for client venues |
+| **Restaurant and retail associations**, media | Special interests | Innovation and good news for the sector | Low | Medium | **Monitor:** events, case studies |
 
 The grid shows that our future depends on three groups with high power: clients, investors and POS providers. The CEO (Barbara Łuć) is responsible for clients and investors, and the Head of Partnerships & Compliance (Krzysztof Oles) for POS providers, food banks and regulators.
 
@@ -57,11 +58,11 @@ We analyse the industry of food-waste and demand-forecasting software for small 
 
 | Force | Level | Main factors |
 |---|---|---|
-| **Rivalry among existing competitors** | **Medium** | (1) Few companies offer demand forecasting for small Polish venues; foreign players focus on hotel chains, canteens and large retailers (section 4.4). (2) But clients have a limited "anti-waste budget", which surplus apps such as Too Good To Go and Foodsi also compete for. (3) The market is growing (E3), which lowers rivalry. |
-| **Threat of new entrants** | **Medium–High** | (1) Software needs little capital and cloud services are cheap. (2) POS providers could add a simple forecast to their systems. (3) Barriers: our data from many venues (models improve with every client), POS integrations, local knowledge and the legal module — all take time to copy. |
-| **Bargaining power of suppliers** | **Medium** | (1) POS providers control access to sales data; without integrations we cannot work, so we sign partnerships with several of them. (2) Cloud services and weather data have many alternative suppliers — low power. (3) Skilled data scientists and developers are scarce and wages rise (E2) — high power. |
-| **Bargaining power of buyers** | **Medium–High** | (1) There are thousands of small clients; each one alone has little power. (2) But they are price-sensitive and can cancel a monthly subscription at any time — switching costs are low. (3) Retail clients under the Act need compliance and are less price-sensitive. |
-| **Threat of substitutes** | **High** | (1) The manager's own experience, Excel and simple POS reports cost nothing. (2) Selling surplus at the end of the day through Too Good To Go deals with waste *after* the mistake. (3) Large chains build their own systems, e.g., Lidl's AutoDispo (Eska, 2025). |
+| **Rivalry among existing competitors** | **Medium** | (1) *Product differences:* few companies offer demand forecasting for small Polish venues; foreign players focus on hotel chains, canteens and large retailers (section 4.4). (2) *Diversity of competitors:* clients have a limited "anti-waste budget", which surplus apps such as Too Good To Go and Foodsi also compete for. (3) *Industry growth:* the market is growing (E3), which lowers rivalry. |
+| **Threat of new entrants** | **Medium–High** | (1) *Capital requirements:* software needs little capital and cloud services are cheap. (2) *Access to distribution:* POS providers control the channel to clients and could add a simple forecast to their systems. (3) Barriers — *proprietary learning curve* and *government policy:* our data from many venues (models improve with every client), POS integrations, local knowledge and the legal module all take time to copy. |
+| **Bargaining power of suppliers** | **Medium** | (1) *Supplier concentration and switching costs:* POS providers control access to sales data; without integrations we cannot work, so we sign partnerships with several of them. (2) *Presence of substitute inputs:* cloud services and weather data have many alternative suppliers — low power. (3) *Impact of inputs on cost or differentiation:* skilled data scientists and developers are scarce and wages rise (E2) — high power. |
+| **Bargaining power of buyers** | **Medium–High** | Bargaining leverage: (1) *Buyer concentration:* there are thousands of small clients; each one alone has little power. (2) *Buyer switching costs:* they can cancel a monthly subscription at any time. Price sensitivity: (3) *Product differences and buyer profits:* restaurants with low margins are price-sensitive, while retail clients under the Act need compliance and are less price-sensitive. |
+| **Threat of substitutes** | **High** | (1) *Relative price performance of substitutes:* the manager's own experience, Excel and simple POS reports cost nothing. (2) *Buyer propensity to substitute:* selling surplus at the end of the day through Too Good To Go deals with waste *after* the mistake, and owners already know it. (3) *Ability to backward integrate:* large chains build their own systems, e.g., Lidl's AutoDispo (Eska, 2025). |
 
 **Conclusions.** The industry is attractive but not easy. The biggest pressures are substitutes and buyers: free "do it yourself" methods and low switching costs. We therefore must (a) prove savings in złoty in every pilot, (b) make Forkcast part of the client's daily routine through the morning preparation list, and (c) increase switching costs in a fair way: history of forecasts, compliance documents and donation records stay with the client in our system. Against new entrants we build speed: POS partnerships and a data advantage in Poland.
 
@@ -113,11 +114,20 @@ We analyse the industry of food-waste and demand-forecasting software for small 
 - XYZ. (2025). *Foodsi chce podwoić przychody, wyjść poza Polskę i przegonić globalnego konkurenta.* https://xyz.pl/foodsi-chce-podwoic-przychody-wyjsc-poza-polske-i-przegonic-globalnego-konkurenta/
 
 ## Связь с материалами курса (для нас, в рапорт не идёт)
-- L_MAN_3 (тема 7 курса): стейкхолдеры (customers, suppliers, partners, competitors, special interests) → 4.1; добавлена матрица power/interest (Mendelow) — в рапорте Sand Capital этого не было.
-- PC_MAN_6: формат PESTEL (impact, time horizon, +/–, trend, relevance × probability = EV), по 3 фактора на букву → 4.2.
-- PC_MAN_6 / L_MAN_3: 5 сил Портера с детерминантами (switching costs, capital requirements, access to distribution, price sensitivity), по 3 фактора на силу, Low/Medium/High → 4.3.
-- Требование «detailed analysis of competitors» → 4.4 (реальные компании, цены, сильные/слабые стороны, наше отличие).
-- Выводы PESTEL и Портера — основа для SWOT в разделе 5 (O = P1, T1, T2, L1, L3; T = S2, E2, T3, заменители).
+| Шаг в разделе | Материал урока |
+|---|---|
+| Три анализа + детальный анализ конкурентов | PoM_project_description, пункт 4 |
+| Macro-environment (PEST) и micro / task environment (Porter, stakeholders) → SWOT (вступление) | L_MAN_3, слайд «Environmental analyses» |
+| Turbulent environment (вступление) | L_MAN_3, «Environment change… stable / turbulent» |
+| Сеть стейкхолдеров: customers, suppliers, unions, partners, competitors, special interests; «different for every organization» (4.1, колонка Group) | L_MAN_3, «Competitive and task environment» |
+| Инвесторы как стейкхолдеры (financing) (4.1) | L_MAN_3, «The economic environment… financing (financial institutions, banks, investors, sponsors)» |
+| PESTEL: анализ отрасли, а не фирмы; по 3 фактора на категорию; колонки impact, time horizon, +/–, trend, relevance × probability = expected value; вывод (4.2) | PC_MAN_6, пример «PESTEL in EXCEL sheet» и задание «Group project» |
+| Факторы PESTEL: инфляция в Польше, закон о пищевых отходах (4.2) | L_MAN_3 (те же примеры на слайдах) |
+| Porter: по 3 фактора на каждую силу, Low / Medium / High, выводы (4.3) | PC_MAN_6, задание «Perform a Porter's 5 forces analysis» и пример airline industry |
+| Названия детерминант в каждой силе (product differences, capital requirements, access to distribution, buyer switching costs и т. д.) (4.3) | L_MAN_3, слайды «Entry barriers», «Rivalry», «Supplier power», «Buyer power», «Substitution threats» |
+| Анализ конкурентов (4.4) | PoM_project_description: «including a detailed competition analysis» |
+
+**За рамками материалов (оставили как дополнение):** матрица power / interest (Mendelow, 1981) и определение стейкхолдеров Freeman (1984). В слайдах есть только список групп; матрица показывает, как с каждой группой работать. Колонка «Group» теперь привязывает таблицу к списку из курса.
 
 ## Что проверить перед сдачей
 - **Too Good To Go, 8 200 партнёров:** цифра из их пресс-релиза 2026 г., но точная дата и ссылка на конкретный релиз не подтверждены (сайт не открылся из этой сессии). Найти релиз на toogoodtogo.com/pl/press и заменить ссылку.

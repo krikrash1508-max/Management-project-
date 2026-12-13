@@ -14,11 +14,11 @@ _Обновлено: 13.12.2026_
 ## Разделы рапорта
 | № | Раздел | Баллы | Статус | Файл |
 |---|---|---|---|---|
-| 1 | Introduction | 2 | ✅ готов | `08_sections/01_introduction.md` |
-| 2 | Who will be your boss? | 1 | ✅ готов | `08_sections/02_boss.md` |
-| 3 | Strategy | 2 | ✅ готов (v2: цифры сверены с GUS) | `08_sections/03_strategy.md` |
-| 4 | Stakeholders, PESTEL, Porter, конкуренты | 2 | ✅ готов (v1, проверить ссылки) | `08_sections/04_analyses.md` |
-| 5 | SWOT + SO/ST/WO/WT | 2 | ✅ готов (v2: целые баллы, W6 усилена) | `08_sections/05_swot.md` |
+| 1 | Introduction | 2 | ✅ готов (v5: сверен с уроками) | `08_sections/01_introduction.md` |
+| 2 | Who will be your boss? | 1 | ✅ готов (v3: сверен с уроками) | `08_sections/02_boss.md` |
+| 3 | Strategy | 2 | ✅ готов (v3: сверен с уроками) | `08_sections/03_strategy.md` |
+| 4 | Stakeholders, PESTEL, Porter, конкуренты | 2 | ✅ готов (v2: сверен с уроками; проверить ссылки) | `08_sections/04_analyses.md` |
+| 5 | SWOT + SO/ST/WO/WT | 2 | ✅ готов (v3: сверен с уроками) | `08_sections/05_swot.md` |
 | 6 | Structure | 2 | ✅ готов (v2: сверен со всеми материалами уроков) | `08_sections/06_structure.md` |
 | 7 | Incentive system | 2 | ⏳ следующий | — |
 | 8 | Organisational culture | 2 | — | — |

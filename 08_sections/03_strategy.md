@@ -1,4 +1,4 @@
-# 3. Strategy (2 points) — версия 2 (цифры сверены с GUS, CEO — Barbara Łuć)
+# 3. Strategy (2 points) — версия 3 (сверено с материалами уроков)
 
 > Объём: около 2,5 страниц. Структура по модели Obłój из лекции L_MAN_4: vision → mission → domain → competitive advantage → objectives → functional agendas. Все цены и финансовые цифры — наши допущения, так и подписаны.
 
@@ -40,12 +40,14 @@ The offer has three parts, sold as a monthly subscription per location (prices a
 
 Following Porter (1985), Forkcast uses a **focus (niche) strategy based on differentiation**. We do not compete on the lowest price with large international platforms; we choose a group of clients that they do not serve well and adapt the product to its needs. As the course notes, niche strategies are often a starting point for later growth into wider markets.
 
-Our sources of advantage, using the categories from the course, are:
+Using the list of sources of competitive advantage from the course (Koźmiński et al., 2026), Forkcast relies on four of them:
 
-- **Innovation** — Compliance Autopilot links forecasting with legal duties, which we have not seen in competing products.
-- **Distribution** — partnerships with Polish POS providers let clients switch Forkcast on in a few clicks.
-- **Local knowledge** — Polish holidays, *majówka*, school breaks and Warsaw events are built into the model, and support is in Polish.
-- **Low entry barrier for the client** — no hardware and a free 30-day pilot with a measured baseline.
+- **Ability to redefine principles (innovation)** — Compliance Autopilot turns a forecasting tool into a tool that also fulfils the client's legal duties, which we have not seen in competing products. Polish holidays, *majówka*, school breaks and Warsaw events in the model make the forecast fit local conditions.
+- **Association with another product** — Forkcast works inside the POS system the client already uses; the more popular cloud POS systems become, the easier it is to start using Forkcast.
+- **Distribution** — partnerships with Polish POS providers and restaurant associations make the product easy to reach: clients switch it on in a few clicks.
+- **Marketing** — a free 30-day pilot with a measured baseline shows the saving in złoty before the client pays, with support in Polish.
+
+The other sources from the course — brand, design and global configuration — are not our advantage yet: the brand is unknown (weakness W1 in section 5) and we start in one city. Building the brand is a goal for the coming years.
 
 Data is also a growing advantage: the more venues use Forkcast, the better the models for new clients become, which is hard for a new competitor to copy quickly.
 
@@ -97,9 +99,23 @@ The example also shows the main limitation: if the reduction in waste is smaller
 
 The course lists three common reasons why strategies fail: wrong forecasts of the future, lack of resources and lack of employee involvement (Koźmiński et al., 2026). We respond to each:
 
-- **Wrong forecasts** — we start small in Warsaw and check results every quarter before entering new cities.
+- **Wrong forecasts** — changes in our environment can be continuous (e.g., rising wages) or discontinuous (e.g., a sudden change in the law). We watch weak signals, such as draft laws and new competitor products, start small in Warsaw and check results every quarter before entering new cities.
 - **Lack of resources** — we keep fixed costs low (cloud services, small office, part-time accounting) and grow the team only when revenue grows.
 - **Lack of involvement** — all four founders and every employee know the mission and see the monthly "food saved" number, which links daily work to our purpose.
+
+### 3.8 What the strategy contains
+
+The course lists the elements that a strategy has to contain (Koźmiński et al., 2026). The table shows where each of them is covered in this report:
+
+| Element of a strategy | At Forkcast |
+|---|---|
+| Restructuring of the resource portfolio | Hiring six people in year 1 (3.5); critical resources and their owners (6.4) |
+| Diagnosis of the customer base and a system of monitoring and communicating with clients | Domain and client segments (3.2); stakeholders (4.1); monthly savings report for each client |
+| Income projections | Profitability example and break-even (3.6) |
+| System of financing | Pre-seed of about PLN 2.5 million, accelerator and grants (3.6, 5.2) |
+| Forecasts of the market and competition, with possible responses | PESTEL, Porter's five forces and competitor analysis (4.2–4.4); TOWS strategies (5.2) |
+| Configuration of internal structures and processes | Structure and formalization (section 6) |
+| Information system supporting the strategy | Shared CRM and knowledge base; weekly numbers — paying locations, churn and kilograms of food saved; monthly report to investors (6.3) |
 
 ### Sources
 - Doran, G. T. (1981). There's a S.M.A.R.T. way to write management's goals and objectives. *Management Review, 70*(11), 35–36.
@@ -110,11 +126,20 @@ The course lists three common reasons why strategies fail: wrong forecasts of th
 - Porter, M. E. (1985). *Competitive advantage: Creating and sustaining superior performance.* Free Press.
 
 ## Связь с материалами курса (для нас, в рапорт не идёт)
-- L_MAN_4: определение стратегии, модель Obłój, требования к mission statement, 3 вопроса домена, generic strategies Портера, источники преимущества, причины провала стратегий → 3.1–3.3, 3.7.
-- L_MAN_1 / PC_MAN_2: mission = key market, contribution, distinction → 3.1.
-- Требования проекта: «feasible and profitable in the common sense», «add specific assumptions» → 3.6.
-- Образец Sand Capital: пример «First income» → 3.6 (у нас с пояснением ограничений).
-- Цели первых 6 месяцев совпадают с испытательным сроком CEO из раздела 2.
+| Шаг в разделе | Материал урока |
+|---|---|
+| Определение стратегии (вступление) | L_MAN_4, «Strategy is the framework…» (Koźmiński et al., 2026) |
+| Модель Obłój: vision → mission → domain → advantage → goals → policies and plans (весь раздел) | L_MAN_4, «Strategic management model (Obłój)»; PoM_project_description, пункт 3 |
+| Миссия: key market, contribution, distinction; short, catchy, concrete, real, inspiring (3.1) | L_MAN_1, PC_MAN_2 (3 вопроса); L_MAN_4 («Mission statement») |
+| Домен: где, кто клиент, какая технология и как доставляем (3.2) | L_MAN_4, «The strategy model» — 3 вопроса |
+| Focus (niche) + differentiation; старт с ниши, потом расширение (3.3) | L_MAN_4, Porter's generic strategies |
+| Источники преимущества — только из списка курса: innovation / redefining principles, association with another product, distribution, marketing (3.3) | L_MAN_4, «Sources of competitive advantage» |
+| Цели (3.4), функциональные планы (3.5) | L_MAN_4: strategic goals, developing policies and plans |
+| Доходы и финансирование (3.6) | L_MAN_4, «Strategy has to contain»: income projections, system of financing; PoM_project_description: «feasible and profitable in the common sense» |
+| Continuous / discontinuous changes, weak signals; 3 причины провала стратегий (3.7) | L_MAN_4, слайды «Change» и «Common reasons of strategy failure» |
+| 7 элементов, которые должна содержать стратегия, включая информационную систему (3.8) | L_MAN_4, «Strategy has to contain» |
+
+**За рамками материалов (оставили как дополнение):** форма целей SMART (Doran, 1981) — в слайдах есть только «strategic goals», SMART помогает их измерять.
 
 ## Что изменено в версии 2 (сверка цифр)
 - **Пример ресторана:** закупки 40 000 → 50 000 PLN. При 40 000 и нижней границе цели (−10%) экономия была 320 PLN, меньше цены Pro (349). Теперь экономия 400–600 PLN покрывает подписку на всём диапазоне 10–15% из Introduction, и есть ссылка на пилот 14,8%.

@@ -1,4 +1,4 @@
-# 1. Introduction (2 points) — версия 4 (Forkcast, все факты со ссылками)
+# 1. Introduction (2 points) — версия 5 (сверено с материалами уроков)
 
 > Черновик на английском, т. к. идёт прямо в рапорт.
 
@@ -7,6 +7,8 @@
 Forkcast is a Warsaw-based B2B software company (SaaS) that helps restaurants and food shops stop food waste *before* it happens. Our platform connects to the client's point-of-sale (POS) system and combines its sales history with outside data: weather, day of the week and season, Polish public holidays, local events and foot traffic. Every morning it tells the manager how much of each item to prepare or order. Clients pay a monthly subscription.
 
 Many tools on the market measure waste *after* it is thrown away. We focus on the earlier decision — how much to buy and cook — because food that is never over-ordered never becomes waste.
+
+In the terms of the course, Forkcast is a **commercial organisation**: a group of people using technology to fulfil a mission and achieve goals, which aims at an economic surplus (Koźmiński et al., 2026). Its profit, however, comes directly from reducing food waste, so the economic and the environmental goal point in the same direction.
 
 ## 1.2 The problem in Poland
 
@@ -29,10 +31,11 @@ Similar products exist abroad, but they serve a different client. Winnow sells a
 
 ## 1.5 Conditions, constraints and specifics of the business
 
-- **Resources.** The business runs mainly on intangible resources (Koźmiński et al., 2026): forecasting models, data, software and the knowledge of a small team of data scientists and food-sector specialists. Physical assets are limited to an office and cloud services.
+- **Resources.** The business runs mainly on intangible resources (Koźmiński et al., 2026): forecasting models, data, software and the knowledge of a small team of data scientists and food-sector specialists. Physical assets are limited to an office and cloud services. Using the course's types of processes, Forkcast runs **information** and **knowledge creation processes**: it turns sales data into forecasts that help clients understand and predict demand.
 - **Data and technology.** Forecast quality depends on data. A new client has little history (the *cold-start* problem), so at the beginning we use patterns from similar venues. The platform depends on POS integrations and outside data providers, so at launch we will integrate only with the POS systems most common among our first clients.
-- **Regulation.** The Act on Counteracting Food Waste applies to shops of more than 250 m² where food makes up at least 50% of revenue. They must have a donation agreement with an NGO, submit an annual report by 31 March and pay PLN 0.10 for each kilogram of wasted food by 30 April; the fee is not paid if it would not exceed PLN 300 (Ustawa, 2019). Our software also processes business data, so it must comply with the GDPR (Regulation (EU) 2016/679).
+- **Regulation.** The Act on Counteracting Food Waste applies to shops of more than 250 m² where food makes up at least 50% of revenue. They must have a donation agreement with an NGO, run educational campaigns for consumers together with it, submit an annual report by 31 March and pay PLN 0.10 for each kilogram of wasted food by 30 April; the fee is not paid if it would not exceed PLN 300 (Ustawa, 2019). Our software also processes business data, so it must comply with the GDPR (Regulation (EU) 2016/679).
 - **Market specifics.** Polish small businesses are still catching up digitally: in 2024, 69% of Polish SMEs reached at least a basic level of digital intensity, compared with 72.9% in the EU (European Commission, 2025b). We also assume that small restaurants are price-sensitive. Our offer must therefore be cheap, simple and show savings quickly. Demand in food service is seasonal and changes fast, which is exactly where forecasting adds value, but it also means our models must be updated constantly.
+- **Environment.** Following the course's division into stable and turbulent environments, ours is **turbulent**: technology changes fast, the rules change (EU targets, the AI Act) and guests' habits change from week to week. This is why we analyse the environment in detail in section 4.
 - **Responsibility.** The system recommends; the manager decides. If a forecast is wrong, the client — not the software — makes the final order, which we state clearly in the contract.
 
 ## 1.6 Assumptions
@@ -84,3 +87,14 @@ Similar products exist abroad, but they serve a different client. Winnow sells a
 10. Уникальность усилена: нет оборудования, «сделано для Польши», бесплатный пилот, Compliance Autopilot с вариантом для ресторанов.
 11. **v4:** добавлены источники для конкурентов (Winnow, Orbisk, Afresh), цифровизации МСП и GDPR. Убраны утверждения без источника («many different POS systems», «low margins»), остальное сформулировано как допущение.
 12. **Новость о конкуренте:** в сентябре 2026 Winnow запустил прогнозный инструмент Foresight (вместе с Hilton). Честно упомянуто в тексте. Мы отличаемся сегментом (польский малый и средний бизнес, а не сети отелей) и Compliance Autopilot.
+
+## Связь с материалами курса (для нас, в рапорт не идёт)
+| Шаг в разделе | Материал урока |
+|---|---|
+| Структура раздела: идея, уникальность, условия, ограничения, специфика | PoM_project_description, пункт 1 |
+| Forkcast — commercial organization (вместе с целью по отходам) (1.1) | L_MAN_1, PC_MAN_2: слайд «Organization» (commercial / non-commercial / mixed) |
+| Закон о пищевых отходах: 250 м², 50% выручки, передача НКО, 0,10 PLN/кг, образовательные кампании (1.5) | L_MAN_3, слайд «Regulations on Food Waste in Poland» |
+| Tangible vs intangible resources (1.5) | L_MAN_3, PC_MAN_6 |
+| Information и knowledge creation processes (1.5) | L_MAN_3, слайд «Processes» |
+| Stable vs turbulent environment (1.5) | L_MAN_3, слайд «Environment change» |
+| Assumptions и ограничения (1.6) | PoM_project_description: «add specific assumptions… aware of the limitations» |
