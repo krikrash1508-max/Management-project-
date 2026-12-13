@@ -7,6 +7,9 @@
 - Bass, B. M. (1985). *Leadership and performance beyond expectations.* Free Press.
 - Bennis, W. (1989). *On becoming a leader.* Addison-Wesley.
 - Fayol, H. (1949). *General and industrial management* (C. Storrs, Trans.). Pitman. (Original work published 1916)
+- Doran, G. T. (1981). There's a S.M.A.R.T. way to write management's goals and objectives. *Management Review, 70*(11), 35–36.
+- Obłój, K. (2014). *Strategia organizacji* (3rd ed.). Polskie Wydawnictwo Ekonomiczne.
+- Porter, M. E. (1985). *Competitive advantage: Creating and sustaining superior performance.* Free Press.
 - McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.
 - Mintzberg, H. (1973). *The nature of managerial work.* Harper & Row.
 - Schmidt, F. L., & Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology. *Psychological Bulletin, 124*(2), 262–274. https://doi.org/10.1037/0033-2909.124.2.262

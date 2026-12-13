@@ -38,7 +38,7 @@ Similar products exist abroad, but they serve a different client. Winnow sells a
 ## 1.6 Assumptions
 
 - Launch market: Warsaw, then other large Polish cities.
-- Subscription price: about PLN 199–499 per location per month, depending on size **[ASSUMPTION — уточним в разделе Strategy]**.
+- Subscription price: PLN 199–499 per location per month, depending on the plan (see section 3).
 - Target result for clients: at least 10–15% less food waste in the first six months, measured against the pilot baseline.
 - The team does not build its own POS system and does not handle physical food logistics: food banks and partner apps collect the surplus.
 

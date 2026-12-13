@@ -1,10 +1,10 @@
-# 2. Who will be your boss? (1 point) — версия 1
+# 2. Who will be your boss? (1 point) — версия 2 (4 основателя)
 
 > Объём: около 1–1,3 страницы. Раздел на 1 балл, поэтому кратко, но с теорией курса и таблицей «компетенция → как проверяем».
 
 ## 2. Who will be your boss?
 
-Forkcast is a young technology company that sells to traditional businesses. Its boss — the Chief Executive Officer (CEO) — must therefore connect two worlds: data science and the everyday reality of a restaurant kitchen or a shop floor. In a small start-up the CEO is at the same time a manager, who plans, organises and controls (Fayol, 1916/1949), and a leader, who inspires people and challenges the status quo (Bennis, 1989). We need both.
+Forkcast is a young technology company that sells to traditional businesses. It is founded by four partners, and one of them becomes Chief Executive Officer (CEO). The boss must therefore connect two worlds: data science and the everyday reality of a restaurant kitchen or a shop floor. In a small start-up the CEO is at the same time a manager, who plans, organises and controls (Fayol, 1916/1949), and a leader, who inspires people and challenges the status quo (Bennis, 1989). We need both.
 
 ### 2.1 The roles we expect
 
@@ -26,7 +26,7 @@ Using Mintzberg's (1973) model of managerial roles, four roles are the most impo
 | | Planning and prioritising with limited resources | Start-up budget is small | Case study: allocate a fixed budget between development, sales and pilots, and justify the choice |
 | | Decision making under uncertainty | Market and technology change quickly | Case study discussed with the panel; we observe the decision process, not only the answer |
 | **Social competences** | Communication and empathy | Clients are often not digital; staff are experts | Behavioural interview (STAR method: Situation, Task, Action, Result) |
-| | Building and motivating a small team | Every person in a 10-person company counts | Reference checks with former team members; questions about past conflicts |
+| | Building and motivating a small team | In the first year Forkcast will have about ten people — four founders and six employees — so every person counts | Reference checks with former team members; questions about past conflicts |
 | | Ethics and honesty | We handle client data and donations to food banks | Questions on ethical dilemmas, e.g., "a client asks you to hide wasted food in the annual report" |
 
 We use several methods together because no single method predicts job performance well on its own; structured interviews and work samples are among the more reliable tools (Schmidt & Hunter, 1998).
@@ -39,7 +39,9 @@ At the same time, the boss must adapt the decision style to the situation (Vroom
 
 ### 2.4 How we confirm the choice
 
-The selection process has four steps: CV screening, structured interview, assessment day (sales role-play, data task and budget case), and reference checks. The first six months are a trial period with clear goals: at least 10 paying clients, two signed partnerships with food banks and positive feedback from the team in a short 360-degree survey. If these goals are met, the role becomes permanent.
+Because the CEO comes from the founding team, we choose the boss in an open and fair way rather than by default. Every founder who wants the role goes through the same assessment day: the sales role-play, the data task and the budget case described above. The other founders and an external mentor from a start-up accelerator evaluate each candidate against the table, and the decision is written into the founders' agreement.
+
+The first six months are a trial period with clear goals: at least 10 paying clients, two signed partnerships with food banks and positive feedback from the team in a short 360-degree survey. If the goals are not met, the founders review the decision and may rotate the role. When Forkcast later hires its first managers from outside, it will use the same profile and methods, adding CV screening and reference checks.
 
 ### Sources
 - Bass, B. M. (1985). *Leadership and performance beyond expectations.* Free Press.
@@ -58,4 +60,5 @@ The selection process has four steps: CV screening, structured interview, assess
 - McGregor X/Y (L_MAN_2, PC_MAN_5) → 2.3.
 - Fayol functions (L_MAN_2) → вступление.
 - «Knowledge, skills, social competences» (PC_MAN_3) → структура таблицы.
-- Цели испытательного срока согласованы с допущениями из Introduction и будут использованы в Strategy (objectives).
+- Цели испытательного срока согласованы с допущениями из Introduction и использованы в Strategy (objectives).
+- 4 основателя (команда проекта); CEO выбирается из основателей по тем же критериям; ~10 человек в первый год (4 основателя + 6 сотрудников).
