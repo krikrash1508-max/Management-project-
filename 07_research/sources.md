@@ -34,3 +34,5 @@
 - Afresh, Shelf Engine — ИИ-заказы для супермаркетов (США)
 - Delicious Data (Германия), foodforecast, Prognolite (Швейцария) — прогноз спроса
 - Too Good To Go, Foodsi — продажа излишков потребителям
+
+- GUS. (2026). *Obwieszczenie Prezesa Głównego Urzędu Statystycznego w sprawie przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku w pierwszym kwartale 2026 r.* Główny Urząd Statystyczny. https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-prezesa-gus-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-bez-wyplat-nagrod-z-zysku-w-pierwszym-kwartale-2026-r-,301,2.html — 9 278,08 PLN брутто (раздел 3.6).

@@ -1,4 +1,4 @@
-# 3. Strategy (2 points) — версия 1
+# 3. Strategy (2 points) — версия 2 (цифры сверены с GUS, CEO — Barbara Łuć)
 
 > Объём: около 2,5 страниц. Структура по модели Obłój из лекции L_MAN_4: vision → mission → domain → competitive advantage → objectives → functional agendas. Все цены и финансовые цифры — наши допущения, так и подписаны.
 
@@ -57,29 +57,41 @@ Objectives are written in the SMART form — specific, measurable, assignable, r
 |---|---|---|
 | First 6 months (2027) | Prove that the product works | 10 paying clients; average waste reduction of at least 10% in pilots; 2 food-bank partnerships |
 | End of year 1 | Build the base in Warsaw | 60 paying locations; client churn below 3% per month; 1 POS partnership |
-| End of year 2 | Grow in Poland | 250 paying locations in 5 cities; monthly revenue that covers all operating costs (break-even) |
-| End of year 3 | Prepare international growth | 600 locations; pilot in one more CEE country; 1,000 tonnes of food waste avoided per year across clients |
+| End of year 2 | Grow in Poland | 250 paying locations in 5 cities; monthly revenue of about PLN 85,000, covering about half of operating costs |
+| End of year 3 | Reach break-even and prepare international growth | 600 locations; monthly revenue above operating costs; pilot in one more CEE country; 1,000 tonnes of food waste avoided per year across clients |
 
 ### 3.5 Functional agendas
 
 | Function | Main actions | Responsible founder |
 |---|---|---|
 | **Product and technology** | Build the forecasting model and Polish data sources; integrate the two most popular POS systems; release Compliance Autopilot before the March reporting deadline | CTO |
-| **Sales and marketing** | Direct sales in Warsaw districts; free pilots; case studies with real savings in złoty; presence at food-industry events and in restaurant associations | CEO |
+| **Sales and marketing** | Direct sales in Warsaw districts; free pilots; case studies with real savings in złoty; presence at food-industry events and in restaurant associations | CEO (Barbara Łuć) |
 | **Operations and customer success** | Onboarding in under one week; monthly savings report for each client; fast support in Polish | COO |
 | **Partnerships and compliance** | Agreements with food banks, food-rescue apps and POS providers; monitoring of Polish and EU food-waste law; GDPR | Head of Partnerships & Compliance |
 | **People** | Hire six people in year 1 (data scientist, two developers, two sales/customer success, one part-time accountant); incentive system described in section 7 | CEO with COO |
-| **Finance** | Pre-seed funding from an accelerator or innovation grant; monthly tracking of revenue, costs and churn | COO |
+| **Finance** | Pre-seed funding of about PLN 2.5 million from an accelerator, business angels or an innovation grant; monthly tracking of revenue, costs and churn | COO |
 
 ### 3.6 Is it profitable? A simple example
 
-The following example shows why a client would pay and when Forkcast could cover its costs. **All numbers are our assumptions.**
+The following example shows why a client would pay and when Forkcast could cover its costs. **Prices, costs and client figures are our assumptions**; salaries are based on official wage statistics.
 
-- A mid-sized Warsaw restaurant buys about PLN 40,000 of food per month. If 8% of it is wasted, the loss is PLN 3,200 per month.
-- If Forkcast helps reduce this waste by 15%, the restaurant saves about PLN 480 per month — more than the PLN 349 Pro subscription. The client gains money from the first month.
-- Forkcast's operating costs in year 2 (salaries for about ten people, cloud services, marketing and office) are assumed at about PLN 85,000 per month. With an average price of about PLN 340 per location, the company needs about 250 paying locations to break even, which is our year-2 objective.
+**For the client.** A mid-sized Warsaw restaurant buys about PLN 50,000 of food per month. If 8% of it is wasted, the loss is PLN 4,000 per month. Our target is a 10–15% reduction in waste (section 1.6), close to the 14.8% achieved in the US pilot (Pacific Coast Food Waste Commitment, 2022). This saves the restaurant PLN 400–600 per month — more than the PLN 349 Pro subscription even at the lower end. The client gains money from the first month.
 
-The example also shows the main limitation: if the reduction in waste is smaller than expected, clients will cancel. This is why we measure savings in every pilot before the client starts paying.
+**For Forkcast.** We assume that 30% of locations choose Start, 45% Pro and 25% Retail Compliance, which gives an average price of about PLN 340 per location. Monthly costs in year 2, with ten people, are estimated as follows:
+
+| Cost item | Assumption | PLN / month |
+|---|---|---|
+| Founders (4) | Salary close to the national average of about PLN 9,300 gross (GUS, 2026) | 37,200 |
+| Employees (6) | Data scientist 16,000; two developers 15,000 each; two sales / customer success 9,000 each; part-time accountant 4,000 | 68,000 |
+| Employer social security | About 20% on top of gross salaries | 21,000 |
+| Cloud services and data | Servers, weather and event data | 6,000 |
+| Marketing and events | Food-industry fairs, online ads, pilots | 10,000 |
+| Office and other | Coworking in Warsaw, legal and accounting tools, travel | 10,000 |
+| **Total** | | **about 152,000** |
+
+With an average price of PLN 340, Forkcast needs about **450 paying locations** to break even (152,000 / 340). At the end of year 2, with 250 locations, revenue of about PLN 85,000 covers half of the costs. With 600 locations at the end of year 3, revenue of about PLN 204,000 is higher than costs, even if the team grows by a few people. The losses of the first two years, about PLN 2.4 million in total, are financed by pre-seed funding (section 3.5).
+
+The example also shows the main limitation: if the reduction in waste is smaller than expected, clients will cancel and break-even moves further away. This is why we measure savings in every pilot before the client starts paying.
 
 ### 3.7 Risks for the strategy
 
@@ -91,8 +103,10 @@ The course lists three common reasons why strategies fail: wrong forecasts of th
 
 ### Sources
 - Doran, G. T. (1981). There's a S.M.A.R.T. way to write management's goals and objectives. *Management Review, 70*(11), 35–36.
+- GUS. (2026). *Obwieszczenie Prezesa Głównego Urzędu Statystycznego w sprawie przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku w pierwszym kwartale 2026 r.* Główny Urząd Statystyczny. https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-prezesa-gus-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-bez-wyplat-nagrod-z-zysku-w-pierwszym-kwartale-2026-r-,301,2.html
 - Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
 - Obłój, K. (2014). *Strategia organizacji* (3rd ed.). Polskie Wydawnictwo Ekonomiczne.
+- Pacific Coast Food Waste Commitment. (2022). *Using artificial intelligence to reduce food waste in grocery retail* [Case study]. https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf
 - Porter, M. E. (1985). *Competitive advantage: Creating and sustaining superior performance.* Free Press.
 
 ## Связь с материалами курса (для нас, в рапорт не идёт)
@@ -102,6 +116,13 @@ The course lists three common reasons why strategies fail: wrong forecasts of th
 - Образец Sand Capital: пример «First income» → 3.6 (у нас с пояснением ограничений).
 - Цели первых 6 месяцев совпадают с испытательным сроком CEO из раздела 2.
 
-## Решить командой
-- Распределение ролей среди 4 основателей: CEO, CTO, COO, Head of Partnerships & Compliance. Кто какую роль берёт? (Нужно и для Structure, и для презентации.)
-- Устраивают ли цены 199 / 349 / 499 PLN.
+## Что изменено в версии 2 (сверка цифр)
+- **Пример ресторана:** закупки 40 000 → 50 000 PLN. При 40 000 и нижней границе цели (−10%) экономия была 320 PLN, меньше цены Pro (349). Теперь экономия 400–600 PLN покрывает подписку на всём диапазоне 10–15% из Introduction, и есть ссылка на пилот 14,8%.
+- **Средняя цена 340 PLN** теперь объяснена структурой клиентов: 30% Start, 45% Pro, 25% Retail (≈ 341 PLN).
+- **Расходы:** старые 85 000 PLN/мес на 10 человек были нереальны (≈ 7 000 PLN на человека со всеми расходами при средней зарплате 9 278 PLN брутто по GUS). Новая разбивка ≈ 152 000 PLN/мес.
+- **Точка безубыточности:** ≈ 450 точек, а не 250. Поэтому цели изменены: конец 2-го года — 250 точек покрывают половину расходов; конец 3-го года — 600 точек и выход в плюс. Нужен pre-seed ≈ 2,5 млн PLN (убытки двух лет ≈ 2,4 млн).
+- Цены 199 / 349 / 499 PLN не менялись.
+
+## Решено командой
+- CEO — Barbara Łuć. Роли CTO, COO и Head of Partnerships & Compliance распределяют Kristina, Aleksander и Krzysztof.
+- Цены 199 / 349 / 499 PLN подтверждены.

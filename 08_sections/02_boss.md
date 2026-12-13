@@ -39,7 +39,7 @@ At the same time, the boss must adapt the decision style to the situation (Vroom
 
 ### 2.4 How we confirm the choice
 
-Because the CEO comes from the founding team, we choose the boss in an open and fair way rather than by default. Every founder who wants the role goes through the same assessment day: the sales role-play, the data task and the budget case described above. The other founders and an external mentor from a start-up accelerator evaluate each candidate against the table, and the decision is written into the founders' agreement.
+Because the CEO comes from the founding team, we choose the boss in an open and fair way rather than by default. Every founder who wants the role goes through the same assessment day: the sales role-play, the data task and the budget case described above. The other founders and an external mentor from a start-up accelerator evaluate each candidate against the table, and the decision is written into the founders' agreement. Using this process, the founders chose **Barbara Łuć** as Forkcast's first CEO.
 
 The first six months are a trial period with clear goals: at least 10 paying clients, two signed partnerships with food banks and positive feedback from the team in a short 360-degree survey. If the goals are not met, the founders review the decision and may rotate the role. When Forkcast later hires its first managers from outside, it will use the same profile and methods, adding CV screening and reference checks.
 
