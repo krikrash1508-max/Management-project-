@@ -18,7 +18,7 @@
 | ☐ | Wageningen University & Research (n.d.) | Orbisk: камера над мусорным баком | App. B | https://www.wur.nl/en/article/how-to-make-sustainable-food-systems-with-ai.htm |
 | ☐ | GUS (2026) | Средняя зарплата около 9 300 PLN брутто (I квартал 2026) | 3.4 | https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-prezesa-gus-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-bez-wyplat-nagrod-z-zysku-w-pierwszym-kwartale-2026-r-,301,2.html |
 | ☐ | TVP Info (2026) | Средняя зарплата 9 405,19 PLN в октябре 2026, +6,1% г/г | PESTEL E2 | https://www.tvp.info/96634359/gus-srednie-wynagrodzenie-w-pazdzierniku-2026-wynioslo-940519-zl |
-| ☐ ⚠️ | Eska (2026) | Инфляция 3,1% в ноябре 2026 (предварительная оценка GUS; финальные данные GUS вышли 15.12.2026 — сверить) | PESTEL E1 | https://www.eska.pl/news/biznes/inflacja-w-listopadzie-nizsza-od-prognoz-gus-podal-wstepne-dane-o-cenach-aa-oWoz-278F-ojKF.html |
+| ✅ | Eska (2026) | Инфляция 3,1% в ноябре 2026 — подтверждено окончательными данными GUS 15.12.2026 (индекс 103,1, M11 2026) | PESTEL E1 | https://www.eska.pl/news/biznes/inflacja-w-listopadzie-nizsza-od-prognoz-gus-podal-wstepne-dane-o-cenach-aa-oWoz-278F-ojKF.html |
 | ☐ ⚠️ | BOŚ Bank (2026) | Около 32 500 ресторанов и 27 500 баров на конец 2025 (оценка) | 4.3; PESTEL E3 | https://www.bosbank.pl/__data/assets/pdf_file/0024/76902/BOSBank_Restauracje_2026.07.pdf |
 | ☐ ⚠️ | Too Good To Go (n.d.) | Более 8 200 партнёров в Польше: найти конкретный пресс-релиз и, если получится, заменить общую ссылку на него | PESTEL S1; App. B | https://www.toogoodtogo.com/pl/press |
 | ☐ | Spider's Web (2026) | Żabka присоединилась к Too Good To Go в декабре 2026 | PESTEL S1 | https://spidersweb.pl/2026/12/zabka-too-good-to-go-marnowanie-zywnosci.html |
@@ -36,11 +36,8 @@
 
 ## Не ссылки, но тоже проверить
 
-### Инфляция за ноябрь 2026 (строка Eska (2026) выше, PESTEL E1 в Appendix A)
-1. Открыть stat.gov.pl → «Obszary tematyczne» → «Ceny. Handel» → «Ceny» → «Wskaźniki cen towarów i usług konsumpcyjnych».
-2. Найти публикацию «Wskaźniki cen towarów i usług konsumpcyjnych w listopadzie 2026 r.» — это окончательные данные (вышли 15.12.2026). «Szybki szacunek…» — это предварительная оценка, она не нужна.
-3. В первой таблице или в первом абзаце найти рост цен «w porównaniu z analogicznym miesiącem ubiegłego roku» (год к году).
-4. Если там 3,1% — ✅. Если другая цифра — прислать её и ссылку на эту страницу GUS: я заменю цифру и источник (GUS надёжнее, чем Eska).
+### Инфляция за ноябрь 2026 — ✅ сверено 15.12.2026
+- GUS, Dziedzinowe Bazy Wiedzy → Ceny: «Wskaźniki cen towarów i usług konsumpcyjnych r/r» = 103,1 (Ogółem, 2026 M11), то есть 3,1% год к году. Цифра в рапорте верна.
 
 ### Баллы Hofstede для Польши — ✅ сверено 15.12.2026
 - На сайте: PD 68, IDV 47, MAS 64, UAI 93, LTO 49, IVR 29. В рапорте исправлено LTO 38 → 49 (8.4) и источник: The Culture Factor (n.d.).
