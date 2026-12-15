@@ -13,7 +13,7 @@ Forkcast is a Warsaw-based B2B software company (SaaS) that helps restaurants an
 
 ## 1.2 The problem and why the idea can work
 
-Poland generated about 4.5 million tonnes of food waste in 2022 (European Commission, n.d.). Since 2020 the Polish Act on Counteracting Food Waste has obliged larger food shops to donate unsold food and report what they waste (Ustawa, 2019), and in 2025 the EU set a binding target: by 2030 food waste per person in retail, restaurants and households must fall by 30% (European Commission, 2025a). In a 2020–2022 pilot, two large US grocery retailers using AI ordering tools cut waste by 14.8% per store, and profits more than covered the software (Pacific Coast Food Waste Commitment, 2022). The pilot was run with the vendors, so we treat the figure as an indication, not a guarantee.
+About 4.8 million tonnes of food are wasted in Poland every year (Eska, 2026a). Since 2020 the Polish Act on Counteracting Food Waste has obliged larger food shops to donate unsold food and report what they waste (Ustawa, 2019), and in 2025 the EU set a binding target: by 2030 food waste per person in retail, restaurants and households must fall by 30% (European Commission, 2025a). In a 2020–2022 pilot, two large US grocery retailers using AI ordering tools cut waste by 14.8% per store, and profits more than covered the software (Pacific Coast Food Waste Commitment, 2022). The pilot was run with the vendors, so we treat the figure as an indication, not a guarantee.
 
 ## 1.3 Uniqueness
 
@@ -128,13 +128,13 @@ The industry is demand-forecasting and food-waste software for small and mid-siz
 | **New entrants** | Medium–High | Low capital needs; POS providers could add a simple forecast; our barriers: data learning curve and the legal module |
 | **Suppliers** | Medium | POS providers control sales data, so we partner with several; data scientists are scarce |
 | **Buyers** | Medium–High | Many small clients, but low switching costs; restaurants are price-sensitive |
-| **Substitutes** | High | Experience, Excel and POS reports are free; large chains build their own systems (Eska, 2025) |
+| **Substitutes** | High | Experience, Excel and POS reports are free; large chains build their own systems (Eska, 2026a) |
 
 Substitutes and buyers are the biggest pressures, so we must prove savings in złoty in every pilot, make the morning list part of the daily routine and keep forecast history and compliance records in our system.
 
 ## 4.4 Competitor analysis
 
-The comparison of ten competitors is in **Appendix B**. Foreign forecasting tools are built either for chains (Winnow, Afresh, Apicbase) or for other markets (Delicious Data, Prognolite, Tenzo), and no competitor combines (1) forecasting for **small and mid-sized** businesses without hardware, (2) **Polish** conditions and (3) **legal compliance** with donation routing. Our price (about EUR 47–117) is below Apicbase (Capterra, n.d.-a) and close to Tenzo (Capterra, n.d.-b). Surplus apps such as Too Good To Go and Foodsi are also partners: we reduce over-production first and send what is left to them.
+The comparison of nine competitors is in **Appendix B**. Foreign forecasting tools are built either for chains (Winnow, Afresh, Apicbase) or for other markets (Delicious Data, Prognolite, Tenzo), and no competitor combines (1) forecasting for **small and mid-sized** businesses without hardware, (2) **Polish** conditions and (3) **legal compliance** with donation routing. Our price (about EUR 47–117) is below Apicbase (Capterra, n.d.-a) and close to Tenzo (Capterra, n.d.-b). Surplus apps such as Too Good To Go and Foodsi are also partners: we reduce over-production first and send what is left to them.
 
 # 5. SWOT analysis
 
@@ -292,17 +292,17 @@ R — relevance, P — probability (1–10, scored by the team); EV = R × P.
 | **P1** EU −30% food-waste target by 2030 (European Commission, 2025a) | More demand | + | 9 | 9 | **81** |
 | **P2** Donation duty may cover more businesses | Larger market | + | 8 | 4 | 32 |
 | **P3** Public money for green and digital start-ups | Easier funding | + | 6 | 6 | 36 |
-| **E1** Inflation 3.1% in November 2026 (Eska, 2026) | Owners seek savings but cut spending | +/– | 7 | 8 | 56 |
+| **E1** Inflation 3.1% in November 2026 (Eska, 2026b) | Owners seek savings but cut spending | +/– | 7 | 8 | 56 |
 | **E2** Average wage PLN 9,405, +6.1% y/y (TVP Info, 2026) | Clients seek efficiency; our costs rise | +/– | 7 | 9 | 63 |
 | **E3** About 32,500 restaurants, 27,500 bars (BOŚ Bank, 2026) | Larger market | + | 8 | 7 | 56 |
-| **S1** Too Good To Go: 8,200+ partners in Poland (Too Good To Go, n.d.); Żabka joined (Spider's Web, 2026) | Anti-waste is becoming normal | + | 7 | 8 | 56 |
+| **S1** Too Good To Go: 8,200+ partners in Poland (Too Good To Go, n.d.); Żabka rolled it out to all franchise stores (Spider's Web, 2026) | Anti-waste is becoming normal | + | 7 | 8 | 56 |
 | **S2** SME digital intensity 69% vs 72.9% in the EU (European Commission, 2025b) | Slower adoption | – | 8 | 8 | 64 |
 | **S3** Retail donations fell 4% in 2024 (Federacja Polskich Banków Żywności, 2025) | Partnerships with NGOs | + | 6 | 8 | 48 |
 | **T1** AI forecasting: −14.8% waste per store (Pacific Coast Food Waste Commitment, 2022) | Core technology works | + | 9 | 9 | **81** |
 | **T2** Cloud POS in Polish food service (UpMenu, 2026) | Data without hardware | + | 9 | 8 | **72** |
 | **T3** Winnow Foresight launched in 2026 (Hospitality Net, 2026) | Stronger competition | – | 8 | 6 | 48 |
 | **En1** Food waste: 8–10% of global emissions (UNEP, 2024) | Climate argument | + | 6 | 9 | 54 |
-| **En2** 4.5 million tonnes wasted in Poland (European Commission, n.d.) | Large potential impact | + | 7 | 9 | 63 |
+| **En2** 4.8 million tonnes of food wasted in Poland per year (Eska, 2026a) | Large potential impact | + | 7 | 9 | 63 |
 | **En3** More extreme weather | Forecasting harder but more valuable | +/– | 6 | 7 | 42 |
 | **L1** Act on Counteracting Food Waste (Ustawa, 2019) | Need for Compliance Autopilot | + | 9 | 10 | **90** |
 | **L2** EU AI Act, obligations moved to 2027 (European Parliament, 2026) | Transparency rules | – | 5 | 9 | 45 |
@@ -313,7 +313,6 @@ R — relevance, P — probability (1–10, scored by the team); EV = R × P.
 | Competitor | Offer and clients | Price | Weakness vs our niche |
 |---|---|---|---|
 | **Winnow** (UK) | Camera and scale; forecasting since 2026; hotel chains | On request | Hardware; built for chains |
-| **Orbisk** (NL) | Camera above the bin (Wageningen University & Research, n.d.) | On request | Measures waste after it happens |
 | **Afresh** (USA) | AI ordering for large supermarkets | On request | Not in Poland; not for small shops |
 | **Delicious Data** (DE) | Forecasting for canteens and bakeries (EIT Food, n.d.) | On request | DACH focus; no Polish compliance |
 | **Prognolite** (CH) | Sales forecasting for restaurants (CORDIS, n.d.) | On request | Not in Poland; no donations |
@@ -321,4 +320,4 @@ R — relevance, P — probability (1–10, scored by the team); EV = R × P.
 | **Apicbase** (BE) | Back-office platform for 5+ venues | From EUR 249 / month | Expensive, complex |
 | **Too Good To Go** (DK) | Surplus-food app | Commission | Acts after over-production; partner |
 | **Foodsi** (PL) | Polish surplus-food app (XYZ, 2025) | Commission | Same; potential partner |
-| **In-house systems** (e.g., Lidl) | Ordering from sales data (Eska, 2025) | — | Only for the owner chain |
+| **In-house systems** (e.g., Lidl) | Ordering from sales data (Eska, 2026a) | — | Only for the owner chain |
