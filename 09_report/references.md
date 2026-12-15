@@ -38,7 +38,6 @@ Schein, E. H. (1985). *Organizational culture and leadership.* Jossey-Bass.
 Spider's Web. (2026, December). *Do Żabki pójdziesz po tanie jedzenie. Jest haczyk, ale niegłupi.* https://spidersweb.pl/2026/12/zabka-too-good-to-go-marnowanie-zywnosci.html
 Supermarket News. (2024). *Albertsons wraps up chainwide deployment of fresh food management platform.* https://supermarketnews.com/independents-regional-grocers/albertsons-wraps-up-chainwide-deployment-of-fresh-food-management-platform
 Thompson, A. A., & Strickland, A. J. (1987). *Strategic management: Concepts and cases* (4th ed.). Business Publications.
-Too Good To Go. (n.d.). *Komunikaty prasowe* [Press releases]. Retrieved December 13, 2026, from https://www.toogoodtogo.com/pl/press
 TVP Info. (2026). *GUS: średnie wynagrodzenie w październiku 2026 wyniosło 9405,19 zł.* https://www.tvp.info/96634359/gus-srednie-wynagrodzenie-w-pazdzierniku-2026-wynioslo-940519-zl
 UNEP. (2024). *Food Waste Index Report 2024.* United Nations Environment Programme. https://www.unep.org/resources/publication/food-waste-index-report-2024
 UpMenu. (2026). *Systemy POS dla gastronomii – ranking programów gastronomicznych (2026).* https://www.upmenu.com/pl/blog/system-pos

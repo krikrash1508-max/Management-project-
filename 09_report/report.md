@@ -295,7 +295,7 @@ R — relevance, P — probability (1–10, scored by the team); EV = R × P.
 | **E1** Inflation 3.1% in November 2026 (Eska, 2026b) | Owners seek savings but cut spending | +/– | 7 | 8 | 56 |
 | **E2** Average wage PLN 9,405, +6.1% y/y (TVP Info, 2026) | Clients seek efficiency; our costs rise | +/– | 7 | 9 | 63 |
 | **E3** About 32,500 restaurants, 27,500 bars (BOŚ Bank, 2026) | Larger market | + | 8 | 7 | 56 |
-| **S1** Too Good To Go: 8,200+ partners in Poland (Too Good To Go, n.d.); Żabka rolled it out to all franchise stores (Spider's Web, 2026) | Anti-waste is becoming normal | + | 7 | 8 | 56 |
+| **S1** Surplus-food apps are spreading: Żabka rolled out Too Good To Go to all franchise stores (Spider's Web, 2026) | Anti-waste is becoming normal | + | 7 | 8 | 56 |
 | **S2** SME digital intensity 69%, below the EU average (European Commission, 2025b) | Slower adoption | – | 8 | 8 | 64 |
 | **S3** Retail donations fell 4% in 2024 (Federacja Polskich Banków Żywności, 2025) | Partnerships with NGOs | + | 6 | 8 | 48 |
 | **T1** AI forecasting: −14.8% waste per store (Pacific Coast Food Waste Commitment, 2022) | Core technology works | + | 9 | 9 | **81** |
