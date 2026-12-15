@@ -1,6 +1,6 @@
 <!-- Итоговый текст рапорта Forkcast. Из этого файла скрипт build/build_report.js собирает .docx, затем .doc и .pdf.
      Разметка: # — заголовок раздела, ## — подраздел, ### — малый заголовок; | — таблица; - — список; 1. — нумерованный список;
-     [[PAGEBREAK]] — новая страница; [[ORGCHART]] — картинка оргсхемы; [[PESTEL]] — следующая таблица в стиле Excel-шаблона урока; [[LANDSCAPE]] — дальше альбомные страницы.
+     [[PAGEBREAK]] — новая страница; [[ORGCHART]] — картинка оргсхемы; [[KEEPNEXT]] — следующий абзац не отрывается от таблицы; [[PESTEL]] — следующая таблица в стиле Excel-шаблона урока; [[LANDSCAPE]] — дальше альбомные страницы.
      Оформление по заданию: Times New Roman 12 pt, интервал 1,5 везде, включая таблицы. Всего не больше 20 страниц. -->
 
 This report describes **Forkcast**, the company our team created for the project "My firm", following the eight points of the project description. The full PESTEL table and the competitor comparison are in the Appendices.
@@ -108,17 +108,18 @@ For each of 18 factors (three per category) we described, as in the course templ
 
 ## 4.3 Porter's five forces
 
+[[KEEPNEXT]]
 The industry is demand-forecasting and food-waste software for small and mid-sized food businesses in Poland (Porter, 1979).
 
 | Force | Level | Main determinants |
 |---|---|---|
-| **Threat of new entrants** | Medium–High | Low capital needs; POS providers could add a simple forecast; our barriers: data learning curve and the legal module |
-| **Bargaining power of suppliers** | Medium | POS providers control sales data, so we partner with several; data scientists are scarce |
-| **Bargaining power of buyers** | Medium–High | Many small clients, but low switching costs; restaurants are price-sensitive |
-| **Threat of substitute products** | High | Experience, Excel and POS reports are free; large chains build their own systems (Eska, 2026a) |
-| **Rivalry among existing competitors** | Medium | Few tools for small Polish venues; surplus apps compete for the same budget; growing market of about 32,500 restaurants (BOŚ Bank, 2026) |
+| **Threat of new entrants** | Medium–High | (1) Low capital needs; (2) POS providers control access to clients and could add a simple forecast; (3) our barriers: data learning curve and the legal module |
+| **Bargaining power of suppliers** | Medium | (1) POS providers control sales data, so we partner with several; (2) cloud and weather data have many suppliers (low power); (3) data scientists are scarce and wages rise |
+| **Bargaining power of buyers** | Medium–High | (1) Many small clients, none dominant; (2) low switching costs (monthly plan); (3) restaurants are price-sensitive |
+| **Threat of substitute products** | High | (1) Experience, Excel and POS reports are free; (2) surplus apps act only after over-production; (3) large chains build their own systems (Eska, 2026a) |
+| **Rivalry among existing competitors** | Medium | (1) Few tools for small Polish venues; (2) surplus apps compete for the same budget; (3) growing market of about 32,500 restaurants (BOŚ Bank, 2026) |
 
-Substitutes and buyers are the biggest pressures, so we must prove savings in złoty in every pilot, make the morning list part of the daily routine and keep forecast history and compliance records in our system.
+Substitutes and buyers are the biggest pressures, so every pilot must prove savings in złoty, and forecast history and compliance records stay in our system.
 
 ## 4.4 Competitor analysis
 
@@ -126,7 +127,7 @@ The comparison of nine competitors is in **Appendix A**. Foreign forecasting too
 
 # 5. SWOT analysis
 
-SWOT combines internal strengths and weaknesses, each linked to an area of activity (Thompson & Strickland, 1987), with the external opportunities and threats from section 4.
+SWOT combines internal strengths and weaknesses, each linked to an area of activity (Thompson & Strickland, 1987), with the opportunities and threats from section 4 (codes in brackets are PESTEL factors).
 
 | **Strengths** | **Weaknesses** |
 |---|---|
@@ -143,6 +144,7 @@ SWOT combines internal strengths and weaknesses, each linked to an area of activ
 | **O4** Growing number of restaurants (E3) | **T4** Low digital intensity (S2) |
 | **O5** Rising costs push owners to save (E1, E2) | **T5** Clients can cancel any time |
 | **O6** Food banks and surplus apps (S1, S3) | **T6** Rising IT salaries, AI rules (E2, L2) |
+| **O7** Public money for start-ups (P3) | |
 
 Our key strengths fit our key opportunities: Compliance Autopilot (S1) answers the Act and the EU target (O1, O2), and the cloud product (S2) uses cloud POS and KSeF (O3). The most serious weaknesses are limited funds (W3) and lack of experience (W6).
 

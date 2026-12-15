@@ -195,13 +195,14 @@ function parse() {
   let md = fs.readFileSync(path.join(ROOT, "report.md"), "utf8").replace(/<!--[\s\S]*?-->/g, "");
   const lines = md.split("\n");
   const out = [];
-  let i = 0, small = false, breakNext = false, pestel = false, landscape = false;
+  let i = 0, small = false, breakNext = false, pestel = false, landscape = false, keepNextPara = false;
   while (i < lines.length) {
     const l = lines[i];
     if (!l.trim()) { i++; continue; }
     if (l.trim() === "[[PAGEBREAK]]") { breakNext = true; i++; continue; }
     if (l.trim() === "[[SMALL]]") { small = true; i++; continue; }
     if (l.trim() === "[[PESTEL]]") { pestel = true; i++; continue; }
+    if (l.trim() === "[[KEEPNEXT]]") { keepNextPara = true; i++; continue; }
     if (l.trim() === "[[LANDSCAPE]]") { out.push("LANDSCAPE"); landscape = true; i++; continue; }
     if (l.trim() === "[[REFERENCES]]") { out.push(...references()); i++; continue; }
     if (l.trim() === "[[ORGCHART]]") {
@@ -253,11 +254,10 @@ function parse() {
     const para = [l];
     i++;
     while (i < lines.length && lines[i].trim() && !/^(#|\||- |\d+\. |\[\[)/.test(lines[i])) para.push(lines[i++]);
-    // абзац прямо перед таблицей «держится» за таблицу (keepNext), чтобы не оставаться внизу страницы один
-    let j = i; while (j < lines.length && !lines[j].trim()) j++;
-    const beforeTable = j < lines.length && (lines[j].startsWith("|") || lines[j].trim() === "[[PESTEL]]");
-    if (para.length === 1) out.push(body(para[0], beforeTable ? { keepNext: true } : {}));
+    // [[KEEPNEXT]] перед абзацем: абзац «держится» за следующую таблицу и не остаётся внизу страницы один
+    if (para.length === 1) out.push(body(para[0], keepNextPara ? { keepNext: true } : {}));
     else para.forEach((p, k) => out.push(body(p, { spacing: { line: LINE_15, after: k === para.length - 1 ? 120 : 0 } })));
+    keepNextPara = false;
   }
   return out;
 }
