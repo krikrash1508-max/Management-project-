@@ -33,7 +33,7 @@ Obłój, K. (2014). *Strategia organizacji* (3rd ed.). Polskie Wydawnictwo Ekono
 Pacific Coast Food Waste Commitment. (2022). *Using artificial intelligence to reduce food waste in grocery retail* [Case study]. https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf
 Porter, M. E. (1979). How competitive forces shape strategy. *Harvard Business Review, 57*(2), 137–145.
 Porter, M. E. (1985). *Competitive advantage: Creating and sustaining superior performance.* Free Press.
-Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (General Data Protection Regulation). https://eur-lex.europa.eu/eli/reg/2016/679/oj
+Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (General Data Protection Regulation). https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679
 Schein, E. H. (1985). *Organizational culture and leadership.* Jossey-Bass.
 Spider's Web. (2026, December). *Do Żabki pójdziesz po tanie jedzenie. Jest haczyk, ale niegłupi.* https://spidersweb.pl/2026/12/zabka-too-good-to-go-marnowanie-zywnosci.html
 Supermarket News. (2024). *Albertsons wraps up chainwide deployment of fresh food management platform.* https://supermarketnews.com/independents-regional-grocers/albertsons-wraps-up-chainwide-deployment-of-fresh-food-management-platform
