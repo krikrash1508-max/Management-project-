@@ -9,7 +9,7 @@
 | ✓ | Источник | Что сверить | Где в рапорте | Ссылка |
 |---|---|---|---|---|
 | ✅ | European Commission (2025a) | «by 30% (per capita), jointly at retail and consumption (restaurants, food services and households)», цель к 2030 | 1.2; PESTEL P1 | https://food.ec.europa.eu/food-safety/food-waste/eu-food-waste-relevant-legislation/food-waste-reduction-targets_en |
-| 👤 | European Commission (2025b) | Страница открывается и пишет, что Польша ниже среднего ЕС по digital intensity; сами цифры 69% и 72,9% — в интерактивном графике, проверить глазами | 1.4; PESTEL S2 | https://digital-strategy.ec.europa.eu/en/factpages/poland-2025-digital-decade-country-report |
+| ✅ | European Commission (2025b) | DII Польши = 77% от цели ЕС 90% ≈ 69% (сверено 15.12.2026); «below the EU average» есть в тексте. Цифра 72,9% по ЕС на странице не найдена — убрана из рапорта | 1.4; PESTEL S2 | https://digital-strategy.ec.europa.eu/en/factpages/poland-2025-digital-decade-country-report |
 | ✅ | Ustawa (2019) | > 250 м² и ≥ 50%; кампании вместе с НКО; 31 марта; 0,1 zł/кг до 30 апреля; не платят, если ≤ 300 zł | 1.4; PESTEL L1 | https://eli.gov.pl/eli/DU/2019/1680/ogl/pol/pdf |
 | 👤 | Regulation (EU) 2016/679 | Сайт EUR-Lex не отдал страницу автоматически; открыть и убедиться, что это GDPR | 1.4 | https://eur-lex.europa.eu/eli/reg/2016/679/oj |
 | ✅ | Pacific Coast Food Waste Commitment (2022) | 14,8% на магазин; прибыль «more than covered the cost of the AI solution»; пилоты 2020–2022 двух поставщиков ИИ | 1.2; PESTEL T1 | https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf |

@@ -29,7 +29,7 @@ Similar products serve a different client: Winnow measures waste with a camera a
 - **Resources and processes.** The business runs on intangible resources — models, data, software and knowledge — and on **information** and **knowledge creation processes** (Koźmiński et al., 2025).
 - **Data.** A new client has little history (*cold start*), so at first we use patterns from similar venues and integrate only with the most common POS systems.
 - **Regulation.** The Act covers shops over 250 m² where food is at least 50% of revenue: they need a donation agreement with an NGO, run educational campaigns, report by 31 March and pay PLN 0.10 per kilogram of wasted food by 30 April unless the fee is below PLN 300 (Ustawa, 2019). We must also comply with the GDPR (Regulation (EU) 2016/679).
-- **Market.** In 2024, 69% of Polish SMEs reached basic digital intensity, against 72.9% in the EU (European Commission, 2025b); small restaurants are price-sensitive, so the offer must be cheap, simple and show savings quickly.
+- **Market.** In 2024, 69% of Polish SMEs reached basic digital intensity, below the EU average (European Commission, 2025b); small restaurants are price-sensitive, so the offer must be cheap, simple and show savings quickly.
 - **Environment.** Our environment is **turbulent** (section 4). The system recommends; the manager decides, as the contract states.
 
 **Assumptions.** We start in Warsaw; the price is PLN 199–499 per location per month; clients should waste 10–15% less in six months; we do not build POS systems or handle food logistics.
@@ -296,7 +296,7 @@ R — relevance, P — probability (1–10, scored by the team); EV = R × P.
 | **E2** Average wage PLN 9,405, +6.1% y/y (TVP Info, 2026) | Clients seek efficiency; our costs rise | +/– | 7 | 9 | 63 |
 | **E3** About 32,500 restaurants, 27,500 bars (BOŚ Bank, 2026) | Larger market | + | 8 | 7 | 56 |
 | **S1** Too Good To Go: 8,200+ partners in Poland (Too Good To Go, n.d.); Żabka rolled it out to all franchise stores (Spider's Web, 2026) | Anti-waste is becoming normal | + | 7 | 8 | 56 |
-| **S2** SME digital intensity 69% vs 72.9% in the EU (European Commission, 2025b) | Slower adoption | – | 8 | 8 | 64 |
+| **S2** SME digital intensity 69%, below the EU average (European Commission, 2025b) | Slower adoption | – | 8 | 8 | 64 |
 | **S3** Retail donations fell 4% in 2024 (Federacja Polskich Banków Żywności, 2025) | Partnerships with NGOs | + | 6 | 8 | 48 |
 | **T1** AI forecasting: −14.8% waste per store (Pacific Coast Food Waste Commitment, 2022) | Core technology works | + | 9 | 9 | **81** |
 | **T2** Cloud POS in Polish food service (UpMenu, 2026) | Data without hardware | + | 9 | 8 | **72** |
