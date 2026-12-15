@@ -30,7 +30,7 @@ Similar products serve a different client: Winnow measures waste with a camera a
 - **Data.** A new client has little history (*cold start*), so at first we use patterns from similar venues and integrate only with the most common POS systems.
 - **Regulation.** The Act covers shops over 250 m² where food is at least 50% of revenue: they need a donation agreement with an NGO, run educational campaigns, report by 31 March and pay PLN 0.10 per kilogram of wasted food by 30 April unless the fee is below PLN 300 (Ustawa, 2019). We must also comply with the GDPR (Regulation (EU) 2016/679).
 - **Market.** In 2024, 69% of Polish SMEs reached basic digital intensity, below the EU average (European Commission, 2025b); small restaurants are price-sensitive, so the offer must be cheap, simple and show savings quickly.
-- **Environment.** Our environment is **turbulent** (section 4). The system recommends; the manager decides, as the contract states.
+- **Environment.** Our environment is **turbulent**: law, technology and competitors change fast (sections 4.2–4.3). The system recommends; the manager decides.
 
 **Assumptions.** We start in Warsaw; the price is PLN 199–499 per location per month; clients should waste 10–15% less in six months; we do not build POS systems or handle food logistics.
 
