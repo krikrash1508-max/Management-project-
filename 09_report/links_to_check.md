@@ -30,8 +30,8 @@
 | ✅ | Ministerstwo Finansów (n.d.) | KSeF обязателен с 1.02 / 1.04.2026; чеки с кассы не входят — сверено вручную 15.12.2026 | PESTEL L3 | https://ksef.podatki.gov.pl/media/zulhc35z/ksef-szkolenia-dla-branzy-uslugi-gastronomiczne-ias-szczecin.pdf |
 | 👤 | EIT Food (n.d.) | Не проверялся. Delicious Data: прогноз с погодой и календарём | App. B | https://www.eitfood.eu/impact-stories/delicious-data-serving-data-driven-solutions-to-food-waste |
 | 👤 | CORDIS (n.d.) | Не проверялся. Prognolite: прогноз продаж для ресторанов | App. B | https://cordis.europa.eu/project/id/867163 |
-| 👤 | Capterra (n.d.-b) | Не проверялся. Tenzo: около 50 USD за модуль | 4.4; App. B | https://www.capterra.co.uk/software/177965/tenzo |
-| 👤 | Capterra (n.d.-a) | Не проверялся. Apicbase: от около 249 EUR в месяц | 4.4; App. B | https://www.capterra.com/p/171584/Apicbase-Restaurant-Management/pricing/ |
+| ✅ | Capterra (n.d.-b) | Tenzo: от 600 USD в год (≈ 50 USD в месяц) — сверено вручную 15.12.2026; «за модуль» на странице нет, формулировка исправлена | 4.4; App. B | https://www.capterra.co.uk/software/177965/tenzo |
+| ✅ | Capterra (n.d.-a) | Apicbase: от 249 EUR за функцию в месяц — сверено вручную 15.12.2026 | 4.4; App. B | https://www.capterra.com/p/171584/Apicbase-Restaurant-Management/pricing/ |
 | 👤 | XYZ (2025) | Не проверялся. Foodsi — польское приложение для излишков | App. B | https://xyz.pl/foodsi-chce-podwoic-przychody-wyjsc-poza-polske-i-przegonic-globalnego-konkurenta/ |
 
 ### Убрано из рапорта (ссылки не работали, 404)

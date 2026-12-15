@@ -316,8 +316,8 @@ R — relevance, P — probability (1–10, scored by the team); EV = R × P.
 | **Afresh** (USA) | AI ordering for large supermarkets | On request | Not in Poland; not for small shops |
 | **Delicious Data** (DE) | Forecasting for canteens and bakeries (EIT Food, n.d.) | On request | DACH focus; no Polish compliance |
 | **Prognolite** (CH) | Sales forecasting for restaurants (CORDIS, n.d.) | On request | Not in Poland; no donations |
-| **Tenzo** (UK) | Analytics for restaurant groups | About USD 50 per module | English-language, for groups |
-| **Apicbase** (BE) | Back-office platform for 5+ venues | From EUR 249 / month | Expensive, complex |
+| **Tenzo** (UK) | Analytics for restaurant groups (Capterra, n.d.-b) | From USD 600 / year | English-language, for groups |
+| **Apicbase** (BE) | Back-office platform for 5+ venues (Capterra, n.d.-a) | From EUR 249 per feature / month | Expensive, complex |
 | **Too Good To Go** (DK) | Surplus-food app | Commission | Acts after over-production; partner |
 | **Foodsi** (PL) | Polish surplus-food app (XYZ, 2025) | Commission | Same; potential partner |
 | **In-house systems** (e.g., Lidl) | Ordering from sales data (Eska, 2026a) | — | Only for the owner chain |
