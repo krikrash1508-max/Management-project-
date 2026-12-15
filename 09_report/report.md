@@ -1,6 +1,6 @@
 <!-- Итоговый текст рапорта Forkcast. Из этого файла скрипт build/build_report.js собирает .docx, затем .doc и .pdf.
      Разметка: # — заголовок раздела, ## — подраздел, ### — малый заголовок; | — таблица; - — список; 1. — нумерованный список;
-     [[PAGEBREAK]] — новая страница; [[ORGCHART]], [[PORTER]] — картинки; [[PESTEL]] — следующая таблица в стиле Excel-шаблона урока; [[LANDSCAPE]] — дальше альбомные страницы.
+     [[PAGEBREAK]] — новая страница; [[ORGCHART]] — картинка оргсхемы; [[PESTEL]] — следующая таблица в стиле Excel-шаблона урока; [[LANDSCAPE]] — дальше альбомные страницы.
      Оформление по заданию: Times New Roman 12 pt, интервал 1,5 везде, включая таблицы. Всего не больше 20 страниц. -->
 
 This report describes **Forkcast**, the company our team created for the project "My firm", following the eight points of the project description. The full PESTEL table and the competitor comparison are in the Appendices.
@@ -108,21 +108,17 @@ For each of 18 factors (three per category) we described, as in the course templ
 
 ## 4.3 Porter's five forces
 
-The industry is demand-forecasting and food-waste software for small and mid-sized food businesses in Poland (Porter, 1979). For each force we chose three factors and rated it low, medium or high (Figure 1).
+The industry is demand-forecasting and food-waste software for small and mid-sized food businesses in Poland (Porter, 1979).
 
-[[PORTER]]
+| Force | Level | Main determinants |
+|---|---|---|
+| **Threat of new entrants** | Medium–High | Low capital needs; POS providers could add a simple forecast; our barriers: data learning curve and the legal module |
+| **Bargaining power of suppliers** | Medium | POS providers control sales data, so we partner with several; data scientists are scarce |
+| **Bargaining power of buyers** | Medium–High | Many small clients, but low switching costs; restaurants are price-sensitive |
+| **Threat of substitute products** | High | Experience, Excel and POS reports are free; large chains build their own systems (Eska, 2026a) |
+| **Rivalry among existing competitors** | Medium | Few tools for small Polish venues; surplus apps compete for the same budget; growing market of about 32,500 restaurants (BOŚ Bank, 2026) |
 
-**Threat of new entrants.** The threat of new entrants can be considered **medium to high**. Software needs little capital, and POS providers, who control the channel to clients, could add a simple forecast to their systems. However, newcomers lack our data, POS integrations and legal module, which take time to copy.
-
-**Bargaining power of suppliers.** The bargaining power of suppliers can be considered **medium**. POS providers own the sales data we need, so we partner with several of them. Cloud and weather data have many suppliers (low power), but data scientists are scarce and wages are rising (E2).
-
-**Bargaining power of buyers.** Bargaining power of buyers is **medium to high**. Thousands of small clients have little leverage alone, but they can cancel a monthly plan at any time. Restaurants with low margins are price-sensitive; shops covered by the Act need compliance and care less about price.
-
-**Threat of substitute products.** The general need of our clients is to prepare the right amount of food. The manager's experience, Excel and POS reports are free, surplus apps deal with waste only after over-production, and large chains build their own systems (Eska, 2026a). The threat of substitutes can be considered **high**.
-
-**Rivalry among existing competitors.** Few companies offer forecasting for small Polish venues; foreign players serve chains, canteens or other markets (section 4.4), and the market of about 32,500 restaurants is growing (BOŚ Bank, 2026). Taken altogether, rivalry can be considered **medium**.
-
-**Conclusions.** Substitutes and buyers are the biggest pressures, so every pilot must prove savings in złoty, the morning list must become a daily routine, and forecast history and compliance records stay in our system. Against new entrants we build speed: POS partnerships and a data advantage in Poland.
+Substitutes and buyers are the biggest pressures, so we must prove savings in złoty in every pilot, make the morning list part of the daily routine and keep forecast history and compliance records in our system.
 
 ## 4.4 Competitor analysis
 

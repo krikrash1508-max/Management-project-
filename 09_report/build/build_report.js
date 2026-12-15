@@ -203,15 +203,6 @@ function parse() {
     if (l.trim() === "[[SMALL]]") { small = true; i++; continue; }
     if (l.trim() === "[[PESTEL]]") { pestel = true; i++; continue; }
     if (l.trim() === "[[LANDSCAPE]]") { out.push("LANDSCAPE"); landscape = true; i++; continue; }
-    if (l.trim() === "[[PORTER]]") {
-      const img = fs.readFileSync(path.join(__dirname, "porter.png"));
-      const wPx = 420, hPx = Math.round(420 * 486 / 760);
-      out.push(new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 120, after: 60 },
-        children: [new ImageRun({ type: "png", data: img, transformation: { width: wPx, height: hPx } })] }));
-      out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 },
-        children: [new TextRun({ text: "Figure 1. Porter's five forces in Forkcast's industry", italics: true, size: 20 })] }));
-      i++; continue;
-    }
     if (l.trim() === "[[REFERENCES]]") { out.push(...references()); i++; continue; }
     if (l.trim() === "[[ORGCHART]]") {
       const img = fs.readFileSync(path.join(__dirname, "orgchart.png"));
@@ -219,7 +210,7 @@ function parse() {
       out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 120, after: 60 },
         children: [new ImageRun({ type: "png", data: img, transformation: { width: wPx, height: hPx } })] }));
       out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 },
-        children: [new TextRun({ text: "Figure 2. Organisational chart of Forkcast in year 1", italics: true, size: 20 })] }));
+        children: [new TextRun({ text: "Figure 1. Organisational chart of Forkcast in year 1", italics: true, size: 20 })] }));
       i++; continue;
     }
     let m;

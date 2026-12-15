@@ -88,10 +88,10 @@ _Обновлено: 15.12.2026_
 - В среду «management project» добавлены 20 сайтов источников (для проверки ссылок); при желании их можно убрать в настройках среды.
 
 ## Сессия 15.12.2026 (2) — PESTEL и Porter в стиле уроков (PC_MAN_6)
-- ✅ **Porter (4.3)** оформлен как на слайдах урока: схема «пять сил» (Figure 1: Rivalry в центре, 4 тёмно-синих блока, уровень силы, по 3 фактора) + описание каждой силы, как в примере Airline industry («…can be considered **medium to high**»), + Conclusions. Таблица Портера заменена схемой.
+- ✅ **Porter (4.3)** — по просьбе команды оставлена прежняя таблица, но силы названы полностью, как на уроке: Threat of new entrants, Bargaining power of suppliers, Bargaining power of buyers, Threat of substitute products, Rivalry among existing competitors (схему убрали).
 - ✅ **PESTEL (Appendix B)** — таблица точно по Excel-шаблону урока: 9 колонок (Group of factor, Factor, Potential impact on Forkcast, Time horizon, Positive or negative, Trend, Relevance, Probability, Expected value), тёмно-синяя шапка, группы P/E/S/T/E/L. Альбомная ориентация (поля 2 см), 2 страницы.
 - ✅ В 4.2 короткая таблица PESTEL заменена абзацем с главными факторами (полная таблица — в приложении).
-- ✅ Приложения поменялись местами: **Appendix A — конкуренты, Appendix B — PESTEL**; ссылки в тексте исправлены. Оргсхема теперь Figure 2.
+- ✅ Приложения поменялись местами: **Appendix A — конкуренты, Appendix B — PESTEL**; ссылки в тексте исправлены.
 - ✅ Исправлена старая ошибка в .doc: нумерованные списки (1.3, 8.3) шли как 1, 1, 2, 3 — теперь номера обычным текстом.
 - Time horizon и Trend взяты из черновика `08_sections/04_analyses.md`; трендов «Growing / Stable / Declining» — **команде проверить**, как и баллы.
 - PDF — **20 страниц**. Если открыть .doc в LibreOffice, выходит 21 страница (одна строка переносится); в Word стоит открыть и проверить.
