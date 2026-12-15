@@ -4,7 +4,7 @@
 
 ## 3. Strategy
 
-We define strategy as "the framework for guiding the organisation's long-term development and progress" (Koźmiński et al., 2026). To build Forkcast's strategy we follow Obłój's (2014) model of strategic management: we start from the vision and mission, define the domain of activity, choose the competitive advantage and then translate it into objectives and functional agendas.
+We define strategy as "the framework for guiding the organisation's long-term development and progress" (Koźmiński et al., 2025). To build Forkcast's strategy we follow Obłój's (2014) model of strategic management: we start from the vision and mission, define the domain of activity, choose the competitive advantage and then translate it into objectives and functional agendas.
 
 ### 3.1 Vision and mission
 
@@ -12,7 +12,7 @@ We define strategy as "the framework for guiding the organisation's long-term de
 
 **Mission:** *Cook what sells. Order what sells. Save the rest.* Forkcast helps independent restaurants and neighbourhood food shops in Poland prepare and order exactly what their customers will buy, so that less food is wasted and more money stays in the business.
 
-The mission answers the three questions from the course (Koźmiński et al., 2026):
+The mission answers the three questions from the course (Koźmiński et al., 2025):
 
 - **Key market** — independent and mid-sized restaurants, cafés, bakeries and food shops in Poland.
 - **Contribution** — a daily, data-based recommendation of how much to prepare and order, plus help with donating surplus and reporting waste.
@@ -40,7 +40,7 @@ The offer has three parts, sold as a monthly subscription per location (prices a
 
 Following Porter (1985), Forkcast uses a **focus (niche) strategy based on differentiation**. We do not compete on the lowest price with large international platforms; we choose a group of clients that they do not serve well and adapt the product to its needs. As the course notes, niche strategies are often a starting point for later growth into wider markets.
 
-Using the list of sources of competitive advantage from the course (Koźmiński et al., 2026), Forkcast relies on four of them:
+Using the list of sources of competitive advantage from the course (Koźmiński et al., 2025), Forkcast relies on four of them:
 
 - **Ability to redefine principles (innovation)** — Compliance Autopilot turns a forecasting tool into a tool that also fulfils the client's legal duties, which we have not seen in competing products. Polish holidays, *majówka*, school breaks and Warsaw events in the model make the forecast fit local conditions.
 - **Association with another product** — Forkcast works inside the POS system the client already uses; the more popular cloud POS systems become, the easier it is to start using Forkcast.
@@ -98,7 +98,7 @@ The example also shows the main limitation: if the reduction in waste is smaller
 
 ### 3.7 Risks for the strategy
 
-The course lists three common reasons why strategies fail: wrong forecasts of the future, lack of resources and lack of employee involvement (Koźmiński et al., 2026). We respond to each:
+The course lists three common reasons why strategies fail: wrong forecasts of the future, lack of resources and lack of employee involvement (Koźmiński et al., 2025). We respond to each:
 
 - **Wrong forecasts** — changes in our environment can be continuous (e.g., rising wages) or discontinuous (e.g., a sudden change in the law). We watch weak signals, such as draft laws and new competitor products, start small in Warsaw and check results every quarter before entering new cities.
 - **Lack of resources** — we keep fixed costs low (cloud services, small office, part-time accounting) and grow the team only when revenue grows.
@@ -106,7 +106,7 @@ The course lists three common reasons why strategies fail: wrong forecasts of th
 
 ### 3.8 What the strategy contains
 
-The course lists the elements that a strategy has to contain (Koźmiński et al., 2026). The table shows where each of them is covered in this report:
+The course lists the elements that a strategy has to contain (Koźmiński et al., 2025). The table shows where each of them is covered in this report:
 
 | Element of a strategy | At Forkcast |
 |---|---|
@@ -120,7 +120,7 @@ The course lists the elements that a strategy has to contain (Koźmiński et al.
 
 ### Sources
 - GUS. (2026). *Obwieszczenie Prezesa Głównego Urzędu Statystycznego w sprawie przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku w pierwszym kwartale 2026 r.* Główny Urząd Statystyczny. https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-prezesa-gus-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-bez-wyplat-nagrod-z-zysku-w-pierwszym-kwartale-2026-r-,301,2.html
-- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 - Obłój, K. (2014). *Strategia organizacji* (3rd ed.). Polskie Wydawnictwo Ekonomiczne.
 - Pacific Coast Food Waste Commitment. (2022). *Using artificial intelligence to reduce food waste in grocery retail* [Case study]. https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf
 - Porter, M. E. (1985). *Competitive advantage: Creating and sustaining superior performance.* Free Press.
@@ -128,7 +128,7 @@ The course lists the elements that a strategy has to contain (Koźmiński et al.
 ## Связь с материалами курса (для нас, в рапорт не идёт)
 | Шаг в разделе | Материал урока |
 |---|---|
-| Определение стратегии (вступление) | L_MAN_4, «Strategy is the framework…» (Koźmiński et al., 2026) |
+| Определение стратегии (вступление) | L_MAN_4, «Strategy is the framework…» (Koźmiński et al., 2025) |
 | Модель Obłój: vision → mission → domain → advantage → goals → policies and plans (весь раздел) | L_MAN_4, «Strategic management model (Obłój)»; PoM_project_description, пункт 3 |
 | Миссия: key market, contribution, distinction; short, catchy, concrete, real, inspiring (3.1) | L_MAN_1, PC_MAN_2 (3 вопроса); L_MAN_4 («Mission statement») |
 | Домен: где, кто клиент, какая технология и как доставляем (3.2) | L_MAN_4, «The strategy model» — 3 вопроса |

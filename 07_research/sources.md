@@ -1,7 +1,7 @@
 # Источники (общий список, APA 7)
 
 ## Курс
-- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 
 ## Теория менеджмента (классика)
 - Bass, B. M. (1985). *Leadership and performance beyond expectations.* Free Press.

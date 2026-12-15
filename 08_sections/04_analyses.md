@@ -8,7 +8,7 @@ Following the course, we analyse two levels of Forkcast's environment: the **mac
 
 ### 4.1 Stakeholder analysis
 
-Stakeholders form the competitive and task environment of the company: the groups Forkcast is linked with and that influence its results (Koźmiński et al., 2026). The course divides this network into customers, suppliers, unions, partners, competitors and special interests, and stresses that it is different for every organisation; the column "Group" uses this division. Forkcast has no trade unions at the start, so employees are listed directly.
+Stakeholders form the competitive and task environment of the company: the groups Forkcast is linked with and that influence its results (Koźmiński et al., 2025). The course divides this network into customers, suppliers, unions, partners, competitors and special interests, and stresses that it is different for every organisation; the column "Group" uses this division. Forkcast has no trade unions at the start, so employees are listed directly.
 
 | Stakeholder | Group (course) | What they expect from Forkcast | How we work with them |
 |---|---|---|---|

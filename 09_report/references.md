@@ -24,7 +24,7 @@ Herzberg, F. (1966). *Work and the nature of man.* World Publishing.
 Hofstede, G. (1991). *Cultures and organizations: Software of the mind.* McGraw-Hill.
 Hofstede, G., Hofstede, G. J., & Minkov, M. (2010). *Cultures and organizations: Software of the mind* (3rd ed.). McGraw-Hill.
 Hospitality Net. (2026). *Winnow announces Winnow Foresight, a mobile-first AI-powered forecasting tool designed to predict kitchen demand and prevent food waste, developed with Hilton chefs.* https://www.hospitalitynet.org/news/4134632/winnow-announces-winnow-foresight-a-mobile-first-ai-powered-forecasting-tool-designed-to-predict-kitchen-demand-and-prevent-food-waste-developed-with-hilton-chefs
-Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 Maslow, A. H. (1943). A theory of human motivation. *Psychological Review, 50*(4), 370–396.
 Mayo, E. (1933). *The human problems of an industrial civilization.* Macmillan.
 McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.

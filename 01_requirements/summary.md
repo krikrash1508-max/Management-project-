@@ -47,7 +47,7 @@
 - Рапорт (финальный .pdf): **24.01.2027**
 
 ## Литература курса
-- Koźmiński A. K., Jemielniak D., Latusek-Jurczak D., Pikos A. — *Management. A European Perspective*, 2026 (Routledge).
+- Koźmiński A. K., Jemielniak D., Latusek-Jurczak D., Pikos A. — *Management. A European Perspective*, 2025 (Routledge).
 - Stoner J. A. F., Freeman R. E., Gilbert D. R. — *Management*, 1995, Prentice Hall.
 - Доп.: HBR, FT, The Economist, McKinsey, Forbes, MIT Sloan Management Review.
 

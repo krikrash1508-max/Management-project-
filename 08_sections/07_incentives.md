@@ -4,7 +4,7 @@
 
 ## 7. Incentive system
 
-In the course, **motivation** is a psychological force that drives people towards goals — a willingness to act — and **motivating** is the process of influencing people. Motivating is one of the seven functions of human resources management, next to diagnosing, recruiting, dismissing, planning and monitoring careers and developing people's potential. It improves performance, keeps talent in the company and encourages innovation. The key challenge is that different people are motivated by different things (Koźmiński et al., 2026). For Forkcast this is critical: our competitive advantage depends on a few specialists with knowledge that is hard to replace — the textbook calls them **key human resources** — and each of them can easily find a job elsewhere. A small start-up cannot win on salary alone, so our incentive system combines fair basic conditions with strong reasons to stay and grow.
+In the course, **motivation** is a psychological force that drives people towards goals — a willingness to act — and **motivating** is the process of influencing people. Motivating is one of the seven functions of human resources management, next to diagnosing, recruiting, dismissing, planning and monitoring careers and developing people's potential. It improves performance, keeps talent in the company and encourages innovation. The key challenge is that different people are motivated by different things (Koźmiński et al., 2025). For Forkcast this is critical: our competitive advantage depends on a few specialists with knowledge that is hard to replace — the textbook calls them **key human resources** — and each of them can easily find a job elsewhere. A small start-up cannot win on salary alone, so our incentive system combines fair basic conditions with strong reasons to stay and grow.
 
 ### 7.1 Who will be our employees?
 
@@ -77,7 +77,7 @@ We set aside an **option pool of 10% of the company's shares**, written in the f
 
 **Evaluation.** Every employee agrees quarterly goals with their boss (6.3). At the end of each quarter they discuss the results together: what went well, what to improve and what training would help. The textbook stresses that evaluation should be a dialogue that helps people see their weaknesses and plan their career. Founders talk with people informally every day — the textbook calls this **"management by wandering around"** — so that they learn about problems early and not from reports.
 
-**Rewards and punishments.** People repeat behaviours that bring positive results and avoid those that bring negative ones (Koźmiński et al., 2026). We therefore reward quickly and clearly: praise at the Monday meeting, commission, development budget, new responsibility. Punishment is used rarely and, as stated in 6.5, only for negligence, hiding a problem or repeating the same mistake — not for an honest mistake, which is a chance to learn.
+**Rewards and punishments.** People repeat behaviours that bring positive results and avoid those that bring negative ones (Koźmiński et al., 2025). We therefore reward quickly and clearly: praise at the Monday meeting, commission, development budget, new responsibility. Punishment is used rarely and, as stated in 6.5, only for negligence, hiding a problem or repeating the same mistake — not for an honest mistake, which is a chance to learn.
 
 **Does a happy person work better?** Not always: the textbook notes that higher satisfaction does not automatically mean better work. This is why our rewards are linked to behaviours that serve the mission — clients who save food and stay with us — and not only to good mood.
 
@@ -85,14 +85,14 @@ We set aside an **option pool of 10% of the company's shares**, written in the f
 
 The course asks whether remote and hybrid work can motivate. Our answer: it depends on the person. For developers who need deep work, it gives autonomy and is close to a motivator. For a person who values the team, like a customer success specialist, too much remote work causes isolation. For most people it is a **hygiene factor**: today it is expected, and taking it away would cause dissatisfaction. Our policy is therefore hybrid: **Tuesday and Thursday are team days** in the Warsaw coworking office, other days are flexible, and core hours for meetings are 10:00–15:00 (6.5).
 
-**Work–life balance** means a company culture whose policies let employees do their job and also meet their family obligations; people who only work are at risk of burnout (Koźmiński et al., 2026). Our risk is the March reporting peak, when all clients need their legal reports. We plan it in advance: in February and March the founders help with client support, there are no other projects for the customer success and compliance team during this time, and extra days off in April.
+**Work–life balance** means a company culture whose policies let employees do their job and also meet their family obligations; people who only work are at risk of burnout (Koźmiński et al., 2025). Our risk is the March reporting peak, when all clients need their legal reports. We plan it in advance: in February and March the founders help with client support, there are no other projects for the customer success and compliance team during this time, and extra days off in April.
 
 ### Sources
 - Alderfer, C. P. (1972). *Existence, relatedness, and growth: Human needs in organizational settings.* Free Press.
 - Bass, B. M. (1985). *Leadership and performance beyond expectations.* Free Press.
 - Burns, J. M. (1978). *Leadership.* Harper & Row.
 - Herzberg, F. (1966). *Work and the nature of man.* World Publishing.
-- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 - Maslow, A. H. (1943). A theory of human motivation. *Psychological Review, 50*(4), 370–396.
 - Mayo, E. (1933). *The human problems of an industrial civilization.* Macmillan.
 - McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.

@@ -9,7 +9,7 @@ const {
 } = require("docx");
 
 const ROOT = path.resolve(__dirname, "..");
-const OUT = path.join(ROOT, "Luc_Milachowski_Kogay_Oles_Forkcast.docx");
+const OUT = path.join(__dirname, "Łuć_Miłachowski_Kogay_Oles_Forkcast.docx"); // промежуточный файл; сдаём .doc и .pdf
 const FONT = "Times New Roman";
 const PAGE_W = 11906, MARGIN = 1418;            // A4, поля 2,5 см
 const TEXT_W = PAGE_W - 2 * MARGIN;
@@ -55,7 +55,7 @@ function makeTable(lines, small) {
   let w = avg.map((a, i) => Math.max(a * 0.7 + len[i] * 0.3, 6));
   const sum = w.reduce((a, b) => a + b, 0);
   // минимальная ширина: самое длинное слово колонки не должно переноситься
-  const charW = small ? 100 : 110;
+  const charW = 125;
   const minW = Array(n).fill(0);
   rows.forEach(r => r.forEach((c, i) => {
     const longest = Math.max(...c.replace(/\*/g, "").split(/\s+/).map(x => x.length));
@@ -66,7 +66,7 @@ function makeTable(lines, small) {
   if (over > 0) { const big = widths.indexOf(Math.max(...widths)); widths[big] -= over; }
   const diff = TEXT_W - widths.reduce((a, b) => a + b, 0);
   widths[widths.indexOf(Math.max(...widths))] += diff;
-  const size = small ? 19 : 21;                    // 9,5 / 10,5 pt
+  const size = 24;                                 // 12 pt, как требует задание
   return new Table({
     width: { size: TEXT_W, type: WidthType.DXA },
     columnWidths: widths,
@@ -75,11 +75,11 @@ function makeTable(lines, small) {
       cantSplit: true,
       children: r.map((c, ci) => new TableCell({
         borders, width: { size: widths[ci], type: WidthType.DXA },
-        margins: { top: 50, bottom: 50, left: 90, right: 90 },
+        margins: { top: 20, bottom: 20, left: 80, right: 80 },
         verticalAlign: VerticalAlign.TOP,
         shading: ri === 0 ? { fill: "DCE3EE", type: ShadingType.CLEAR, color: "auto" } : undefined,
         children: [new Paragraph({
-          spacing: { line: 240, before: 0, after: 0 },
+          spacing: { line: LINE_15, before: 0, after: 0 },
           children: runs(c, { size, ...(ri === 0 ? { bold: true } : {}) }),
         })],
       })),
@@ -109,7 +109,7 @@ function titlePage() {
   team.forEach(([n, id]) => out.push(c(`${n}, ${id}`, { size: 24, bold: false, after: 60 })));
   out.push(
     c("", { after: 200 }),
-    c("Submission Date – 24-01-2027", { size: 24, bold: false, after: 60 }),
+    c("Submission Date – 20-01-2027", { size: 24, bold: false, after: 60 }),
     c("Academic Year 2026/2027", { size: 24, bold: false, after: 60 }),
     c("Semester: Winter", { size: 24, bold: false, after: 360 }),
     new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 },
@@ -135,8 +135,8 @@ function references() {
   const refs = fs.readFileSync(path.join(ROOT, "references.md"), "utf8").split("\n").filter(Boolean)
     .sort((a, b) => refSortKey(a).localeCompare(refSortKey(b)));
   return refs.map(r => new Paragraph({
-    children: runs(r, { size: 22 }), alignment: AlignmentType.LEFT,
-    indent: { left: 567, hanging: 567 }, spacing: { line: 276, after: 100 },
+    children: runs(r), alignment: AlignmentType.LEFT,
+    indent: { left: 567, hanging: 567 }, spacing: { line: LINE_15, after: 0 },
   }));
 }
 

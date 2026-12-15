@@ -35,7 +35,21 @@
 | ☐ | XYZ (2025) | Foodsi — польское приложение для продажи излишков | App. B | https://xyz.pl/foodsi-chce-podwoic-przychody-wyjsc-poza-polske-i-przegonic-globalnego-konkurenta/ |
 
 ## Не ссылки, но тоже проверить
-- ☐ **Баллы Hofstede для Польши** в 8.4 (93 / 68 / 60 / 64 / 38 / 29). Сверить на сайте со слайда PC_MAN_7: https://www.theculturefactor.com/country-comparison-tool?countries=poland
-- ☐ **Год издания учебника** Koźmiński et al.: в нашей копии стоит © 2025, в рапорте указан 2026. Посмотреть на странице издательства или в каталоге библиотеки и исправить, если нужно.
 
-Если что-то не совпадает, напишите Claude: что за источник и что на самом деле на странице. Claude исправит текст и пересоберёт .docx и .pdf.
+### Инфляция за ноябрь 2026 (строка Eska (2026) выше, PESTEL E1 в Appendix A)
+1. Открыть stat.gov.pl → «Obszary tematyczne» → «Ceny. Handel» → «Ceny» → «Wskaźniki cen towarów i usług konsumpcyjnych».
+2. Найти публикацию «Wskaźniki cen towarów i usług konsumpcyjnych w listopadzie 2026 r.» — это окончательные данные (вышли 15.12.2026). «Szybki szacunek…» — это предварительная оценка, она не нужна.
+3. В первой таблице или в первом абзаце найти рост цен «w porównaniu z analogicznym miesiącem ubiegłego roku» (год к году).
+4. Если там 3,1% — ✅. Если другая цифра — прислать её и ссылку на эту страницу GUS: я заменю цифру и источник (GUS надёжнее, чем Eska).
+
+### Баллы Hofstede для Польши (раздел 8.4)
+1. Открыть https://www.theculturefactor.com/country-comparison-tool?countries=poland (сайт со слайда PC_MAN_7).
+2. Выбрать Poland, если не выбрана. Появятся 6 столбиков с цифрами.
+3. После сокращения в рапорте остались только три цифры — сверить их:
+   - Power Distance — у нас **68**
+   - Uncertainty Avoidance — у нас **93**
+   - Long Term Orientation — у нас **38**
+4. Если какая-то цифра другая — прислать её, я исправлю текст.
+
+### Год учебника — ✅ исправлено
+- Koźmiński et al.: по вашей копии (© 2025) везде стоит **2025**.

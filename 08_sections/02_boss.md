@@ -49,7 +49,7 @@ The first six months are a trial period with clear goals: at least 10 paying cli
 - Burns, J. M. (1978). *Leadership.* Harper & Row.
 - Fayol, H. (1949). *General and industrial management* (C. Storrs, Trans.). Pitman. (Original work published 1916)
 - Heifetz, R. A. (1994). *Leadership without easy answers.* Harvard University Press.
-- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 - McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.
 - Mintzberg, H. (1973). *The nature of managerial work.* Harper & Row.
 - Vroom, V. H., & Yetton, P. W. (1973). *Leadership and decision-making.* University of Pittsburgh Press.

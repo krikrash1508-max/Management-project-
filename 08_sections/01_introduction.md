@@ -8,7 +8,7 @@ Forkcast is a Warsaw-based B2B software company (SaaS) that helps restaurants an
 
 Many tools on the market measure waste *after* it is thrown away. We focus on the earlier decision — how much to buy and cook — because food that is never over-ordered never becomes waste.
 
-In the terms of the course, Forkcast is a **commercial organisation**: a group of people using technology to fulfil a mission and achieve goals, which aims at an economic surplus (Koźmiński et al., 2026). Its profit, however, comes directly from reducing food waste, so the economic and the environmental goal point in the same direction.
+In the terms of the course, Forkcast is a **commercial organisation**: a group of people using technology to fulfil a mission and achieve goals, which aims at an economic surplus (Koźmiński et al., 2025). Its profit, however, comes directly from reducing food waste, so the economic and the environmental goal point in the same direction.
 
 ## 1.2 The problem in Poland
 
@@ -31,7 +31,7 @@ Similar products exist abroad, but they serve a different client. Winnow sells a
 
 ## 1.5 Conditions, constraints and specifics of the business
 
-- **Resources.** The business runs mainly on intangible resources (Koźmiński et al., 2026): forecasting models, data, software and the knowledge of a small team of data scientists and food-sector specialists. Physical assets are limited to an office and cloud services. Using the course's types of processes, Forkcast runs **information** and **knowledge creation processes**: it turns sales data into forecasts that help clients understand and predict demand.
+- **Resources.** The business runs mainly on intangible resources (Koźmiński et al., 2025): forecasting models, data, software and the knowledge of a small team of data scientists and food-sector specialists. Physical assets are limited to an office and cloud services. Using the course's types of processes, Forkcast runs **information** and **knowledge creation processes**: it turns sales data into forecasts that help clients understand and predict demand.
 - **Data and technology.** Forecast quality depends on data. A new client has little history (the *cold-start* problem), so at the beginning we use patterns from similar venues. The platform depends on POS integrations and outside data providers, so at launch we will integrate only with the POS systems most common among our first clients.
 - **Regulation.** The Act on Counteracting Food Waste applies to shops of more than 250 m² where food makes up at least 50% of revenue. They must have a donation agreement with an NGO, run educational campaigns for consumers together with it, submit an annual report by 31 March and pay PLN 0.10 for each kilogram of wasted food by 30 April; the fee is not paid if it would not exceed PLN 300 (Ustawa, 2019). Our software also processes business data, so it must comply with the GDPR (Regulation (EU) 2016/679).
 - **Market specifics.** Polish small businesses are still catching up digitally: in 2024, 69% of Polish SMEs reached at least a basic level of digital intensity, compared with 72.9% in the EU (European Commission, 2025b). We also assume that small restaurants are price-sensitive. Our offer must therefore be cheap, simple and show savings quickly. Demand in food service is seasonal and changes fast, which is exactly where forecasting adds value, but it also means our models must be updated constantly.
@@ -51,7 +51,7 @@ Similar products exist abroad, but they serve a different client. Winnow sells a
 - European Commission. (2025a). *Food waste reduction targets.* https://food.ec.europa.eu/food-safety/food-waste/eu-food-waste-relevant-legislation/food-waste-reduction-targets_en
 - European Commission. (2025b). *Poland 2025 Digital Decade country report.* https://digital-strategy.ec.europa.eu/en/factpages/poland-2025-digital-decade-country-report
 - Hospitality Net. (2026). *Winnow announces Winnow Foresight, a mobile-first AI-powered forecasting tool designed to predict kitchen demand and prevent food waste, developed with Hilton chefs.* https://www.hospitalitynet.org/news/4134632/winnow-announces-winnow-foresight-a-mobile-first-ai-powered-forecasting-tool-designed-to-predict-kitchen-demand-and-prevent-food-waste-developed-with-hilton-chefs
-- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 - Pacific Coast Food Waste Commitment. (2022). *Using artificial intelligence to reduce food waste in grocery retail* [Case study]. https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf
 - Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (General Data Protection Regulation). https://eur-lex.europa.eu/eli/reg/2016/679/oj
 - Supermarket News. (2024). *Albertsons wraps up chainwide deployment of fresh food management platform.* https://supermarketnews.com/independents-regional-grocers/albertsons-wraps-up-chainwide-deployment-of-fresh-food-management-platform
@@ -71,7 +71,7 @@ Similar products exist abroad, but they serve a different client. Winnow sells a
 | Afresh: >2000 магазинов Albertsons | Supermarket News (2024) |
 | Цифровизация МСП: Польша 69% vs ЕС 72,9% | European Commission (2025b) |
 | GDPR | Regulation (EU) 2016/679 |
-| Intangible resources | Koźmiński et al. (2026) |
+| Intangible resources | Koźmiński et al. (2025) |
 | Цена, целевой результат, чувствительность к цене | Наши допущения (так и написано в тексте) |
 
 ## Что изменено по сравнению с черновиком команды

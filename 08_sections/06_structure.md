@@ -4,7 +4,7 @@
 
 ## 6. Structure
 
-In the course, structure is one of the company's intangible resources: the capacity to generate behaviours that help the organisation carry out its mission and tasks. It defines the rules for dividing tasks, authority, responsibility and information, and answers four questions: who is responsible for what, who reports to whom, who works with whom, and who knows what (Koźmiński et al., 2026). Following Chandler (1962), we design the structure *after* the strategy: Forkcast is a young start-up following a niche strategy, and it must learn fast, sell in Warsaw first and spend little money (sections 3 and 5). The structure therefore has to be small, flat and flexible, but with clear responsibility for the areas where mistakes are expensive: client data, legal reports and cash.
+In the course, structure is one of the company's intangible resources: the capacity to generate behaviours that help the organisation carry out its mission and tasks. It defines the rules for dividing tasks, authority, responsibility and information, and answers four questions: who is responsible for what, who reports to whom, who works with whom, and who knows what (Koźmiński et al., 2025). Following Chandler (1962), we design the structure *after* the strategy: Forkcast is a young start-up following a niche strategy, and it must learn fast, sell in Warsaw first and spend little money (sections 3 and 5). The structure therefore has to be small, flat and flexible, but with clear responsibility for the areas where mistakes are expensive: client data, legal reports and cash.
 
 ### 6.1 Type of structure
 
@@ -87,7 +87,7 @@ Some decisions are too important for one person. They are made by the **founders
 
 ### 6.4 Critical resources and who is responsible for them
 
-The course task asks whether the company can allocate the resources it needs and who is responsible for them. Using the division into tangible and intangible resources (Koźmiński et al., 2026), our critical resources are:
+The course task asks whether the company can allocate the resources it needs and who is responsible for them. Using the division into tangible and intangible resources (Koźmiński et al., 2025), our critical resources are:
 
 | Resource | Type | Responsible |
 |---|---|---|
@@ -103,7 +103,7 @@ Each resource has one owner, which follows Weber's rule above. As the course str
 
 ### 6.5 Formalization: what we regulate more and less
 
-Formalization means the principles, rules and norms that are binding and regulate how the organisation works; it answers the need for standardisation, repeatability and predictability. Too much of it leads to *red tape*, and too little leads to chaos (Koźmiński et al., 2026). Formalization has two dimensions: **scope** — how many matters are regulated by formal rules — and **rigor** — how closely the rules are controlled and how strict the penalties are. We follow the course's advice: we formalize only where spontaneous behaviour could harm the mission, and less where the goals of the company and its people are the same. Because all founders own shares and employees receive options (section 7), we expect goals to be shared, so the general level of formalization is **low**. It is **high only in four risky areas**. In the table, "High / medium" means scope / rigor:
+Formalization means the principles, rules and norms that are binding and regulate how the organisation works; it answers the need for standardisation, repeatability and predictability. Too much of it leads to *red tape*, and too little leads to chaos (Koźmiński et al., 2025). Formalization has two dimensions: **scope** — how many matters are regulated by formal rules — and **rigor** — how closely the rules are controlled and how strict the penalties are. We follow the course's advice: we formalize only where spontaneous behaviour could harm the mission, and less where the goals of the company and its people are the same. Because all founders own shares and employees receive options (section 7), we expect goals to be shared, so the general level of formalization is **low**. It is **high only in four risky areas**. In the table, "High / medium" means scope / rigor:
 
 | Area | Level (scope / rigor) | Why | How |
 |---|---|---|---|
@@ -126,9 +126,9 @@ The course names four areas that every organisation must formalize. At Forkcast 
 | Circulation of documents and information | Shared CRM and knowledge base; Monday meeting; monthly report to investors |
 | Procedures | Data-incident, report-checking, code-review and onboarding procedures (table above) |
 
-From Weber's ideal bureaucracy we take clear responsibilities and promotion based on skills and results, not on connections, but not its many levels and rules. We also accept that a small team will have an **informal structure** — friendships and lunch groups — which the human relations school sees as a source of motivation (Koźmiński et al., 2026); we do not try to replace it with rules.
+From Weber's ideal bureaucracy we take clear responsibilities and promotion based on skills and results, not on connections, but not its many levels and rules. We also accept that a small team will have an **informal structure** — friendships and lunch groups — which the human relations school sees as a source of motivation (Koźmiński et al., 2025); we do not try to replace it with rules.
 
-**Seven practical tips.** The textbook treats formalization as a "necessary evil", to be used only where it is really needed and with strict moderation, and gives seven practical tips to avoid its pitfalls (Koźmiński et al., 2026, pp. 205–206). This is how Forkcast follows them:
+**Seven practical tips.** The textbook treats formalization as a "necessary evil", to be used only where it is really needed and with strict moderation, and gives seven practical tips to avoid its pitfalls (Koźmiński et al., 2025, pp. 205–206). This is how Forkcast follows them:
 
 | Tip from the textbook | At Forkcast |
 |---|---|
@@ -155,7 +155,7 @@ The main risk of a simple structure is that it depends on a few people: as Mintz
 ### Sources
 - Chandler, A. D. (1962). *Strategy and structure: Chapters in the history of the American industrial enterprise.* MIT Press.
 - Fayol, H. (1949). *General and industrial management* (C. Storrs, Trans.). Pitman. (Original work published 1916)
-- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 - Mintzberg, H. (1983). *Structure in fives: Designing effective organizations.* Prentice-Hall.
 - Weber, M. (1978). *Economy and society* (G. Roth & C. Wittich, Eds.). University of California Press. (Original work published 1922)
 

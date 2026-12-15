@@ -4,7 +4,7 @@
 
 ## 8. Organisational culture
 
-The course describes organisational culture as "the soul of the organisation": the shared set of values, beliefs and behaviours that defines a company's work environment and guides how people work, make decisions and communicate. It can be shaped on purpose by leaders or grow by itself (Koźmiński et al., 2026). Culture is one of a company's **intangible resources** (PC_MAN_6). For a young company it is also the cheapest one: with ten people we cannot write a rule for every situation, and we do not want to (section 6.5). The textbook adds that culture is shaped mostly by the founders and managers, so it can be influenced consciously. This is our chance: the four founders decide now what Forkcast's culture will be, before it forms by itself.
+The course describes organisational culture as "the soul of the organisation": the shared set of values, beliefs and behaviours that defines a company's work environment and guides how people work, make decisions and communicate. It can be shaped on purpose by leaders or grow by itself (Koźmiński et al., 2025). Culture is one of a company's **intangible resources** (PC_MAN_6). For a young company it is also the cheapest one: with ten people we cannot write a rule for every situation, and we do not want to (section 6.5). The textbook adds that culture is shaped mostly by the founders and managers, so it can be influenced consciously. This is our chance: the four founders decide now what Forkcast's culture will be, before it forms by itself.
 
 We describe the culture with **Schein's (1985) model**, which the course shows as an iceberg. Above the surface are **artefacts** — what we see, do and hear. Below it are **espoused values** — what the community considers right and valuable — and at the bottom are **basic underlying assumptions**, the beliefs that people take for granted. We start from the bottom, because artefacts only make sense when they come from real values.
 
@@ -83,7 +83,7 @@ The textbook stresses that every organisation is influenced by the national and 
 
 **Founders as role models.** The textbook notes that top management must show the culture in its own actions — like hotel chain leaders who sometimes work on the front line. Our founders take part in kitchen days, tell their own mistakes at "fail and learn" and follow the same rules on data and the law.
 
-**Subcultures.** Developers, sales and compliance have different professional cultures — for example, a lawyer and an IT specialist may find it hard to understand each other (Koźmiński et al., 2026). We connect them through mixed launch teams (6.1) and direct contact between teams (Fayol's bridge, 6.3).
+**Subcultures.** Developers, sales and compliance have different professional cultures — for example, a lawyer and an IT specialist may find it hard to understand each other (Koźmiński et al., 2025). We connect them through mixed launch teams (6.1) and direct contact between teams (Fayol's bridge, 6.3).
 
 **Culture instead of rules.** One function of culture is to make behaviour predictable, which reduces the need for formalization. This is why we can keep formalization low (6.5, tip 3). The course also asks about an "eco-friendly culture": ours is eco-friendly by mission, and because we measure the food saved, it is not only a marketing slogan.
 
@@ -93,7 +93,7 @@ The textbook stresses that every organisation is influenced by the national and 
 - Hall, E. T. (1976). *Beyond culture.* Anchor Press.
 - Hofstede, G. (1991). *Cultures and organizations: Software of the mind.* McGraw-Hill.
 - Hofstede, G., Hofstede, G. J., & Minkov, M. (2010). *Cultures and organizations: Software of the mind* (3rd ed.). McGraw-Hill.
-- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2026). *Management: A European perspective.* Routledge.
+- Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 - McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.
 - Schein, E. H. (1985). *Organizational culture and leadership.* Jossey-Bass.
 

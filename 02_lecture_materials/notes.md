@@ -1,10 +1,10 @@
 # Конспект материалов уроков → к каким разделам рапорта применять
 
 Файлы: L_MAN_1–4 (лекции, Prof. Svetlana Gudkova), PC_MAN_1–8 (практика, Ewa Listopadzka).
-Основной учебник: Koźmiński et al., *Management. A European Perspective*, Routledge, 2026.
+Основной учебник: Koźmiński et al., *Management. A European Perspective*, Routledge, 2025.
 
 ## L_MAN_1 — Organization and management
-- **Management** (Koźmiński et al., 2026): создание условий, при которых организация выполняет миссию, достигает целей и сохраняет единство, необходимое для выживания и развития.
+- **Management** (Koźmiński et al., 2025): создание условий, при которых организация выполняет миссию, достигает целей и сохраняет единство, необходимое для выживания и развития.
 - **Organization**: группа людей + технологии/оборудование ради миссии и целей. Типы: commercial / non-commercial / mixed.
 - **Mission statement** отвечает на 3 вопроса: *Key market* (кто клиент), *Contribution* (что даём), *Distinction* (чем уникальны).
 - Примеры миссий: Kozminski University, McDonald's, Ford, Microsoft («A computer on every desk…» → «Empower every person…»).
@@ -39,7 +39,7 @@
 
 ## L_MAN_4 — Strategy of organization
 - **Изменения**: continuous / discontinuous, predictable / unpredictable; weak signals.
-- **Strategy** (Koźmiński et al., 2026): «framework for guiding the organisation's long-term development and progress».
+- **Strategy** (Koźmiński et al., 2025): «framework for guiding the organisation's long-term development and progress».
 - **Модель стратегического управления (Obłój)**: Vision → Mission → Strategic domain → Competitive advantage → Strategic goals → Policies & plans.
 - **Mission statement**: короткая, запоминающаяся, конкретная, связана с реальной деятельностью, вдохновляет.
 - **Strategic domain**: где/на каком рынке, кто клиент, какая технология и как доставляем продукт.
