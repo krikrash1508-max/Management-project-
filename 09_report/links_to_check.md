@@ -26,8 +26,8 @@
 | ✅ | Federacja Polskich Banków Żywności (2025) | −670 т (около 4%), 16 545 т в 2024; 274 ресторана | PESTEL S3 | https://bankizywnosci.pl/wp-content/uploads/2025/10/Sprawozdanie-merytoryczne-za-rok-2024.pdf |
 | ✅ | UpMenu (2026) | Облачные POS; UpMenu POS и POSBistro в списке | 4.1; PESTEL T2 | https://www.upmenu.com/pl/blog/system-pos |
 | ✅ | UNEP (2024) | 8–10% мировых выбросов — найдено в PDF отчёта (сверено вручную 15.12.2026) | PESTEL En1 | https://www.unep.org/resources/publication/food-waste-index-report-2024 |
-| 👤 | European Parliament (2026) | Блокирует (403). Digital Omnibus перенёс обязательства high-risk AI на декабрь 2027 | PESTEL L2 | https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai |
-| 👤 | Ministerstwo Finansów (n.d.) | Не проверялся (сайт не добавлен в среду). KSeF обязателен с 1.02 / 1.04.2026 | PESTEL L3 | https://ksef.podatki.gov.pl/media/zulhc35z/ksef-szkolenia-dla-branzy-uslugi-gastronomiczne-ias-szczecin.pdf |
+| ✅ | European Parliament (2026) | Digital Omnibus перенёс обязательства high-risk AI на декабрь 2027 — сверено вручную 15.12.2026 | PESTEL L2 | https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai |
+| ✅ | Ministerstwo Finansów (n.d.) | KSeF обязателен с 1.02 / 1.04.2026; чеки с кассы не входят — сверено вручную 15.12.2026 | PESTEL L3 | https://ksef.podatki.gov.pl/media/zulhc35z/ksef-szkolenia-dla-branzy-uslugi-gastronomiczne-ias-szczecin.pdf |
 | 👤 | EIT Food (n.d.) | Не проверялся. Delicious Data: прогноз с погодой и календарём | App. B | https://www.eitfood.eu/impact-stories/delicious-data-serving-data-driven-solutions-to-food-waste |
 | 👤 | CORDIS (n.d.) | Не проверялся. Prognolite: прогноз продаж для ресторанов | App. B | https://cordis.europa.eu/project/id/867163 |
 | 👤 | Capterra (n.d.-b) | Не проверялся. Tenzo: около 50 USD за модуль | 4.4; App. B | https://www.capterra.co.uk/software/177965/tenzo |
