@@ -1,6 +1,6 @@
 <!-- Итоговый текст рапорта Forkcast. Из этого файла скрипт build/build_report.js собирает .docx, затем .doc и .pdf.
      Разметка: # — заголовок раздела, ## — подраздел, ### — малый заголовок; | — таблица; - — список; 1. — нумерованный список;
-     [[PAGEBREAK]] — новая страница; [[ORGCHART]] — картинка оргсхемы.
+     [[PAGEBREAK]] — новая страница; [[ORGCHART]], [[PORTER]] — картинки; [[PESTEL]] — следующая таблица в стиле Excel-шаблона урока; [[LANDSCAPE]] — дальше альбомные страницы.
      Оформление по заданию: Times New Roman 12 pt, интервал 1,5 везде, включая таблицы. Всего не больше 20 страниц. -->
 
 This report describes **Forkcast**, the company our team created for the project "My firm", following the eight points of the project description. The full PESTEL table and the competitor comparison are in the Appendices.
@@ -104,37 +104,29 @@ Our future depends most on **clients** and **investors** (managed by the CEO) an
 
 ## 4.2 PESTEL analysis
 
-For each of 18 factors we scored relevance and probability (1–10); their product is the expected value (EV). The full table is in **Appendix A**; the most important factors are:
-
-| Factor | Impact on Forkcast | EV |
-|---|---|---|
-| **L1** Polish food-waste Act (Ustawa, 2019) | Direct need for Compliance Autopilot (+) | **90** |
-| **P1** EU target −30% by 2030 (European Commission, 2025a) | More pressure, more demand (+) | **81** |
-| **T1** AI forecasting proven (Pacific Coast Food Waste Commitment, 2022) | Our core technology works (+) | **81** |
-| **T2** Cloud POS spreading (UpMenu, 2026) | Data without hardware (+) | **72** |
-| **L3** Mandatory e-invoicing, KSeF (Ministerstwo Finansów, n.d.) | Purchase data imported automatically (+) | **70** |
-| **S2** Low digital intensity of SMEs (European Commission, 2025b) | Slower adoption (–) | 64 |
-| **T3** Large competitors move into forecasting (Hospitality Net, 2026) | Stronger competition (–) | 48 |
-
-The strongest factors are opportunities: law pushes the market towards our solution (L1, P1) and technology makes it possible (T1, T2, L3). The main threats are low digital intensity (S2), rising wages (E2) and large foreign competitors (T3); our response is a very simple product, cost control and fast growth in the Polish niche.
+For each of 18 factors (three per category) we described, as in the course template, its impact, time horizon, character and trend, and scored relevance and probability (1–10); their product is the expected value (EV); the full table is in **Appendix B**. The strongest factors are opportunities: the Polish food-waste Act (L1, EV 90), the EU 2030 target (P1, 81) and proven AI forecasting (T1, 81). The main threats are low digital intensity of SMEs (S2, 64) and rising wages (E2, 63); our answer is a very simple product, cost control and fast growth in the Polish niche.
 
 ## 4.3 Porter's five forces
 
-The industry is demand-forecasting and food-waste software for small and mid-sized food businesses in Poland (Porter, 1979).
+The industry is demand-forecasting and food-waste software for small and mid-sized food businesses in Poland (Porter, 1979). For each force we chose three factors and rated it low, medium or high (Figure 1).
 
-| Force | Level | Main determinants |
-|---|---|---|
-| **Rivalry** | Medium | Few tools for small Polish venues; surplus apps compete for the same budget; growing market of about 32,500 restaurants (BOŚ Bank, 2026) |
-| **New entrants** | Medium–High | Low capital needs; POS providers could add a simple forecast; our barriers: data learning curve and the legal module |
-| **Suppliers** | Medium | POS providers control sales data, so we partner with several; data scientists are scarce |
-| **Buyers** | Medium–High | Many small clients, but low switching costs; restaurants are price-sensitive |
-| **Substitutes** | High | Experience, Excel and POS reports are free; large chains build their own systems (Eska, 2026a) |
+[[PORTER]]
 
-Substitutes and buyers are the biggest pressures, so we must prove savings in złoty in every pilot, make the morning list part of the daily routine and keep forecast history and compliance records in our system.
+**Threat of new entrants.** The threat of new entrants can be considered **medium to high**. Software needs little capital, and POS providers, who control the channel to clients, could add a simple forecast to their systems. However, newcomers lack our data, POS integrations and legal module, which take time to copy.
+
+**Bargaining power of suppliers.** The bargaining power of suppliers can be considered **medium**. POS providers own the sales data we need, so we partner with several of them. Cloud and weather data have many suppliers (low power), but data scientists are scarce and wages are rising (E2).
+
+**Bargaining power of buyers.** Bargaining power of buyers is **medium to high**. Thousands of small clients have little leverage alone, but they can cancel a monthly plan at any time. Restaurants with low margins are price-sensitive; shops covered by the Act need compliance and care less about price.
+
+**Threat of substitute products.** The general need of our clients is to prepare the right amount of food. The manager's experience, Excel and POS reports are free, surplus apps deal with waste only after over-production, and large chains build their own systems (Eska, 2026a). The threat of substitutes can be considered **high**.
+
+**Rivalry among existing competitors.** Few companies offer forecasting for small Polish venues; foreign players serve chains, canteens or other markets (section 4.4), and the market of about 32,500 restaurants is growing (BOŚ Bank, 2026). Taken altogether, rivalry can be considered **medium**.
+
+**Conclusions.** Substitutes and buyers are the biggest pressures, so every pilot must prove savings in złoty, the morning list must become a daily routine, and forecast history and compliance records stay in our system. Against new entrants we build speed: POS partnerships and a data advantage in Poland.
 
 ## 4.4 Competitor analysis
 
-The comparison of nine competitors is in **Appendix B**. Foreign forecasting tools are built either for chains (Winnow, Afresh, Apicbase) or for other markets (Delicious Data, Prognolite, Tenzo), and no competitor combines (1) forecasting for **small and mid-sized** businesses without hardware, (2) **Polish** conditions and (3) **legal compliance** with donation routing. Our price (about EUR 47–117) is below Apicbase (Capterra, n.d.-a) and close to Tenzo (Capterra, n.d.-b). Surplus apps such as Too Good To Go and Foodsi are also partners: we reduce over-production first and send what is left to them.
+The comparison of nine competitors is in **Appendix A**. Foreign forecasting tools are built either for chains (Winnow, Afresh, Apicbase) or for other markets (Delicious Data, Prognolite, Tenzo), and no competitor combines (1) forecasting for **small and mid-sized** businesses without hardware, (2) **Polish** conditions and (3) **legal compliance** with donation routing. Our price (about EUR 47–117) is below Apicbase (Capterra, n.d.-a) and close to Tenzo (Capterra, n.d.-b). Surplus apps such as Too Good To Go and Foodsi are also partners: we reduce over-production first and send what is left to them.
 
 # 5. SWOT analysis
 
@@ -283,32 +275,7 @@ In line with the Kozminski University guide to the responsible use of generative
 
 # Appendices
 
-## Appendix A. PESTEL analysis — full table
-
-R — relevance, P — probability (1–10, scored by the team); EV = R × P.
-
-| Factor | Impact on Forkcast | +/– | R | P | EV |
-|---|---|---|---|---|---|
-| **P1** EU −30% food-waste target by 2030 (European Commission, 2025a) | More demand | + | 9 | 9 | **81** |
-| **P2** Donation duty may cover more businesses | Larger market | + | 8 | 4 | 32 |
-| **P3** Public money for green and digital start-ups | Easier funding | + | 6 | 6 | 36 |
-| **E1** Inflation 3.1% in November 2026 (Eska, 2026b) | Owners seek savings but cut spending | +/– | 7 | 8 | 56 |
-| **E2** Average wage PLN 9,405, +6.1% y/y (TVP Info, 2026) | Clients seek efficiency; our costs rise | +/– | 7 | 9 | 63 |
-| **E3** About 32,500 restaurants, 27,500 bars (BOŚ Bank, 2026) | Larger market | + | 8 | 7 | 56 |
-| **S1** Surplus-food apps are spreading: Żabka rolled out Too Good To Go to all franchise stores (Spider's Web, 2026) | Anti-waste is becoming normal | + | 7 | 8 | 56 |
-| **S2** SME digital intensity 69%, below the EU average (European Commission, 2025b) | Slower adoption | – | 8 | 8 | 64 |
-| **S3** Retail donations fell 4% in 2024 (Federacja Polskich Banków Żywności, 2025) | Partnerships with NGOs | + | 6 | 8 | 48 |
-| **T1** AI forecasting: −14.8% waste per store (Pacific Coast Food Waste Commitment, 2022) | Core technology works | + | 9 | 9 | **81** |
-| **T2** Cloud POS in Polish food service (UpMenu, 2026) | Data without hardware | + | 9 | 8 | **72** |
-| **T3** Winnow Foresight launched in 2026 (Hospitality Net, 2026) | Stronger competition | – | 8 | 6 | 48 |
-| **En1** Food waste: 8–10% of global emissions (UNEP, 2024) | Climate argument | + | 6 | 9 | 54 |
-| **En2** 4.8 million tonnes of food wasted in Poland per year (Eska, 2026a) | Large potential impact | + | 7 | 9 | 63 |
-| **En3** More extreme weather | Forecasting harder but more valuable | +/– | 6 | 7 | 42 |
-| **L1** Act on Counteracting Food Waste (Ustawa, 2019) | Need for Compliance Autopilot | + | 9 | 10 | **90** |
-| **L2** EU AI Act, obligations moved to 2027 (European Parliament, 2026) | Transparency rules | – | 5 | 9 | 45 |
-| **L3** KSeF e-invoicing from 2026 (Ministerstwo Finansów, n.d.) | Automatic purchase data | + | 7 | 10 | **70** |
-
-## Appendix B. Competitor analysis
+## Appendix A. Competitor analysis
 
 | Competitor | Offer and clients | Price | Weakness vs our niche |
 |---|---|---|---|
@@ -321,3 +288,31 @@ R — relevance, P — probability (1–10, scored by the team); EV = R × P.
 | **Too Good To Go** (DK) | Surplus-food app | Commission | Acts after over-production; partner |
 | **Foodsi** (PL) | Polish surplus-food app (XYZ, 2025) | Commission | Same; potential partner |
 | **In-house systems** (e.g., Lidl) | Ordering from sales data (Eska, 2026a) | — | Only for the owner chain |
+
+[[LANDSCAPE]]
+
+## Appendix B. PESTEL analysis — full table
+
+Course template (PESTEL in an Excel sheet); relevance and probability scored by the team (1–10); expected value = relevance × probability.
+
+[[PESTEL]]
+| Group of factor | Factor | Potential impact on Forkcast | Time horizon | Positive or negative | Trend | Relevance | Probability | Expected value |
+|---|---|---|---|---|---|---|---|---|
+| Political | **P1** EU −30% food-waste target by 2030 (European Commission, 2025a) | More demand for our tools | Long | Positive | Growing | 9 | 9 | **81** |
+|  | **P2** Donation duty may cover more businesses | Larger market for compliance | Medium | Positive | Stable | 8 | 4 | 32 |
+|  | **P3** Public money for green and digital start-ups | Easier funding | Short–medium | Positive | Stable | 6 | 6 | 36 |
+| Economic | **E1** Inflation 3.1% in November 2026 (Eska, 2026b) | Owners save, but spend less | Short | Both | Declining | 7 | 8 | 56 |
+|  | **E2** Average wage PLN 9,405, +6.1% y/y (TVP Info, 2026) | Efficiency matters; our costs rise | Short–medium | Both | Growing | 7 | 9 | 63 |
+|  | **E3** About 32,500 restaurants, 27,500 bars (BOŚ Bank, 2026) | Larger market | Medium | Positive | Growing | 8 | 7 | 56 |
+| Social | **S1** Żabka rolled out Too Good To Go to all its stores (Spider's Web, 2026) | Anti-waste is becoming normal | Medium | Positive | Growing | 7 | 8 | 56 |
+|  | **S2** Digital intensity of SMEs only 69% (European Commission, 2025b) | Slower adoption | Medium | Negative | Growing | 8 | 8 | 64 |
+|  | **S3** Retail donations −4% in 2024 (Federacja Polskich Banków Żywności, 2025) | Partnerships with NGOs | Medium | Positive | Declining | 6 | 8 | 48 |
+| Technological | **T1** AI ordering cut waste by 14.8% (Pacific Coast Food Waste Commitment, 2022) | Core technology works | Long | Positive | Growing | 9 | 9 | **81** |
+|  | **T2** Cloud POS in Polish food service (UpMenu, 2026) | Data without hardware | Medium | Positive | Growing | 9 | 8 | **72** |
+|  | **T3** Winnow Foresight launched in 2026 (Hospitality Net, 2026) | Stronger competition | Medium | Negative | Growing | 8 | 6 | 48 |
+| Environmental | **En1** Food waste: 8–10% of global emissions (UNEP, 2024) | Climate argument | Long | Positive | Growing | 6 | 9 | 54 |
+|  | **En2** 4.8 million t of food wasted in Poland a year (Eska, 2026a) | Large potential impact | Long | Positive | Stable | 7 | 9 | 63 |
+|  | **En3** More extreme weather | Forecasts harder but more valuable | Long | Both | Growing | 6 | 7 | 42 |
+| Legal | **L1** Act on Counteracting Food Waste (Ustawa, 2019) | Demand for our compliance module | Ongoing | Positive | Stable | 9 | 10 | **90** |
+|  | **L2** EU AI Act, obligations from 2027 (European Parliament, 2026) | Transparency rules | Medium | Negative | Growing | 5 | 9 | 45 |
+|  | **L3** KSeF e-invoicing from 2026 (Ministerstwo Finansów, n.d.) | Automatic purchase data | Short | Positive | Growing | 7 | 10 | **70** |

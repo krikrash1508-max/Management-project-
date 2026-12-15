@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+/* Схема пяти сил Портера в стиле слайда PC_MAN_6: в центре — Rivalry, четыре тёмно-синих блока, списки факторов по углам.
+   Холст 760×486 (пропорции как в рапорте), шрифты крупные, чтобы в Word было не меньше ~8 pt. */
+body{margin:0;font-family:"Times New Roman",serif;background:#fff;color:#000}
+.wrap{width:760px;height:486px;position:relative}
+.box{position:absolute;width:196px;background:#1f3864;color:#fff;text-align:center;padding:5px 4px;font-weight:bold;font-size:17px;line-height:1.1}
+.lvl{display:block;margin:4px auto 0;font-size:15px;font-weight:bold;background:#fff;color:#1f3864;padding:1px 6px;border-radius:3px;width:max-content}
+.circle{position:absolute;left:290px;top:153px;width:180px;height:180px;border-radius:50%;border:12px solid #a6a6a6;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:bold;font-size:16px;line-height:1.1;color:#1f3864}
+.circle .lvl{background:#1f3864;color:#fff}
+.list{position:absolute;font-size:15.5px;line-height:1.12;width:228px}
+.list b{display:block;font-size:14.5px;margin-bottom:1px}
+.list ul{margin:0;padding-left:14px}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div class="wrap">
+<svg width="760" height="486">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="13" refY="8" orient="auto"><path d="M0,0 L16,8 L0,16 z" fill="#1f3864"/></marker></defs>
+<line x1="380" y1="76" x2="380" y2="148" stroke="#1f3864" stroke-width="5" marker-end="url(#a)"/>
+<line x1="380" y1="410" x2="380" y2="338" stroke="#1f3864" stroke-width="5" marker-end="url(#a)"/>
+<line x1="214" y1="243" x2="285" y2="243" stroke="#1f3864" stroke-width="5" marker-end="url(#a)"/>
+<line x1="546" y1="243" x2="475" y2="243" stroke="#1f3864" stroke-width="5" marker-end="url(#a)"/>
+</svg>
+
+<div class="box" style="left:282px;top:4px">THREAT OF NEW ENTRANTS<span class="lvl">MEDIUM–HIGH</span></div>
+<div class="box" style="left:282px;top:414px">THREAT OF SUBSTITUTES<span class="lvl">HIGH</span></div>
+<div class="box" style="left:12px;top:208px">BARGAINING POWER OF SUPPLIERS<span class="lvl">MEDIUM</span></div>
+<div class="box" style="left:552px;top:208px">BARGAINING POWER OF BUYERS<span class="lvl">MEDIUM–HIGH</span></div>
+<div class="circle">RIVALRY AMONG<br>EXISTING<br>COMPETITORS<span class="lvl">MEDIUM</span></div>
+
+<div class="list" style="left:8px;top:4px;width:262px"><b>RIVALRY AMONG COMPETITORS:</b><ul>
+<li>Few competitors for small Polish venues</li><li>Clear product differences</li><li>Industry growth (more venues)</li></ul></div>
+<div class="list" style="left:490px;top:4px;width:268px"><b>THREAT OF NEW ENTRANTS:</b><ul>
+<li>Low capital requirements</li><li>POS providers control distribution</li><li>Barriers: data learning curve, legal module</li></ul></div>
+<div class="list" style="left:8px;top:292px;width:262px"><b>POWER OF SUPPLIERS:</b><ul>
+<li>POS providers own the sales data</li><li>Many cloud and weather-data suppliers</li><li>Scarce data scientists, rising wages</li></ul></div>
+<div class="list" style="left:500px;top:292px;width:258px"><b>POWER OF BUYERS:</b><ul>
+<li>Many small buyers, none dominant</li><li>Low switching costs (monthly plan)</li><li>Price-sensitive restaurants</li></ul></div>
+<div class="list" style="left:8px;top:388px;width:262px"><b>THREAT OF SUBSTITUTES:</b><ul>
+<li>Experience, Excel, POS reports are free</li><li>Surplus apps act after over-production</li><li>Chains build their own systems</li></ul></div>
+</div></body></html>

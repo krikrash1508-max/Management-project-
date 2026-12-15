@@ -5,7 +5,7 @@ const path = require("path");
 const {
   Document, Packer, Paragraph, TextRun, ImageRun, Table, TableRow, TableCell,
   AlignmentType, WidthType, BorderStyle, ShadingType, Footer, PageNumber,
-  LevelFormat, PageBreak, HeadingLevel, VerticalAlign,
+  LevelFormat, PageBreak, HeadingLevel, VerticalAlign, PageOrientation,
 } = require("docx");
 
 const ROOT = path.resolve(__dirname, "..");
@@ -13,6 +13,7 @@ const OUT = path.join(__dirname, "Łuć_Miłachowski_Kogay_Oles_Forkcast.docx");
 const FONT = "Times New Roman";
 const PAGE_W = 11906, MARGIN = 1418;            // A4, поля 2,5 см
 const TEXT_W = PAGE_W - 2 * MARGIN;
+const PAGE_H = 16838, MARGIN_L = 1134, TEXT_W_L = PAGE_H - 2 * MARGIN_L;  // альбомная страница для PESTEL, поля 2 см
 const LINE_15 = 360;                              // межстрочный 1,5
 
 // ---------- inline: **bold**, *italic* ----------
@@ -87,6 +88,55 @@ function makeTable(lines, small) {
   });
 }
 
+// Таблица PESTEL в стиле Excel-шаблона урока (PC_MAN_6): тёмно-синяя шапка с белым текстом,
+// первая колонка «Group of factor» объединяется по группам, числа по центру.
+function makePestelTable(lines, width) {
+  const rows = lines.filter(l => !/^\|\s*-/.test(l)).map(splitRow);
+  const n = rows[0].length;
+  const full = n === 9;
+  // ширины в DXA: «Technological», «Relevance», «Probability» не должны переноситься
+  const rel = full ? [1740, 3940, 2100, 960, 1200, 1060, 1170, 1250, 1150] : [5.2, 3.8, 0.9];
+  const tot = rel.reduce((a, b) => a + b, 0);
+  const widths = rel.map(r => Math.round(r / tot * width));
+  widths[1] += width - widths.reduce((a, b) => a + b, 0);
+  const numCol = ci => (full ? ci >= 6 : ci === n - 1);
+  const size = 24;
+  const tableRows = [];
+  rows.forEach((r, ri) => {
+    const cells = [];
+    r.forEach((c, ci) => {
+      if (full && ci === 0 && ri > 0) {
+        // группа «объединена» визуально: название только в первой строке, без внутренних границ,
+        // чтобы таблица могла переходить на следующую страницу между любыми строками
+        const first = !!c, last = ri + 1 >= rows.length || !!rows[ri + 1][0];
+        const none = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
+        cells.push(new TableCell({ width: { size: widths[0], type: WidthType.DXA },
+          borders: { left: border, right: border, top: first ? border : none, bottom: last ? border : none },
+          margins: { top: 0, bottom: 0, left: 50, right: 50 }, verticalAlign: VerticalAlign.TOP,
+          shading: { fill: "D9D9D9", type: ShadingType.CLEAR, color: "auto" },
+          children: [new Paragraph({ alignment: AlignmentType.CENTER, spacing: { line: LINE_15, before: 0, after: 0 },
+            children: [new TextRun({ text: c, bold: true, italics: true, size })] })] }));
+        return;
+      }
+      const head = ri === 0;
+      cells.push(new TableCell({
+        borders, width: { size: widths[ci], type: WidthType.DXA },
+        margins: { top: 0, bottom: 0, left: 50, right: 50 },
+        verticalAlign: head ? VerticalAlign.CENTER : VerticalAlign.TOP,
+        shading: head ? { fill: "1F3864", type: ShadingType.CLEAR, color: "auto" }
+                      : { fill: "F2F2F2", type: ShadingType.CLEAR, color: "auto" },
+        children: [new Paragraph({
+          alignment: head || numCol(ci) || (full && ci >= 3) ? AlignmentType.CENTER : AlignmentType.LEFT,
+          spacing: { line: LINE_15, before: 0, after: 0 },
+          children: runs(c, { size, ...(head ? { bold: true, color: "FFFFFF" } : {}) }),
+        })],
+      }));
+    });
+    tableRows.push(new TableRow({ tableHeader: ri === 0, cantSplit: true, children: cells }));
+  });
+  return new Table({ width: { size: width, type: WidthType.DXA }, columnWidths: widths, rows: tableRows });
+}
+
 // ---------- title page ----------
 function titlePage() {
   const c = (text, o = {}) => new Paragraph({
@@ -145,12 +195,23 @@ function parse() {
   let md = fs.readFileSync(path.join(ROOT, "report.md"), "utf8").replace(/<!--[\s\S]*?-->/g, "");
   const lines = md.split("\n");
   const out = [];
-  let i = 0, small = false, breakNext = false;
+  let i = 0, small = false, breakNext = false, pestel = false, landscape = false;
   while (i < lines.length) {
     const l = lines[i];
     if (!l.trim()) { i++; continue; }
     if (l.trim() === "[[PAGEBREAK]]") { breakNext = true; i++; continue; }
     if (l.trim() === "[[SMALL]]") { small = true; i++; continue; }
+    if (l.trim() === "[[PESTEL]]") { pestel = true; i++; continue; }
+    if (l.trim() === "[[LANDSCAPE]]") { out.push("LANDSCAPE"); landscape = true; i++; continue; }
+    if (l.trim() === "[[PORTER]]") {
+      const img = fs.readFileSync(path.join(__dirname, "porter.png"));
+      const wPx = 420, hPx = Math.round(420 * 486 / 760);
+      out.push(new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 120, after: 60 },
+        children: [new ImageRun({ type: "png", data: img, transformation: { width: wPx, height: hPx } })] }));
+      out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 },
+        children: [new TextRun({ text: "Figure 1. Porter's five forces in Forkcast's industry", italics: true, size: 20 })] }));
+      i++; continue;
+    }
     if (l.trim() === "[[REFERENCES]]") { out.push(...references()); i++; continue; }
     if (l.trim() === "[[ORGCHART]]") {
       const img = fs.readFileSync(path.join(__dirname, "orgchart.png"));
@@ -158,7 +219,7 @@ function parse() {
       out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 120, after: 60 },
         children: [new ImageRun({ type: "png", data: img, transformation: { width: wPx, height: hPx } })] }));
       out.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 },
-        children: [new TextRun({ text: "Figure 1. Organisational chart of Forkcast in year 1", italics: true, size: 20 })] }));
+        children: [new TextRun({ text: "Figure 2. Organisational chart of Forkcast in year 1", italics: true, size: 20 })] }));
       i++; continue;
     }
     let m;
@@ -172,9 +233,9 @@ function parse() {
     if (l.startsWith("|")) {
       const block = [];
       while (i < lines.length && lines[i].startsWith("|")) block.push(lines[i++]);
-      out.push(makeTable(block, small));
+      out.push(pestel ? makePestelTable(block, landscape ? TEXT_W_L : TEXT_W) : makeTable(block, small));
       out.push(new Paragraph({ spacing: { after: 80 }, children: [] }));
-      small = false; continue;
+      small = false; pestel = false; continue;
     }
     if (/^- /.test(l)) {
       while (i < lines.length && /^- /.test(lines[i])) {
@@ -187,9 +248,12 @@ function parse() {
     if (/^\d+\. /.test(l)) {
       const ref = "num" + i;
       numRefs.push(ref);
+      // номер — обычным текстом с висячим отступом: автонумерация Word в .doc сбивается (1, 1, 2, 3…)
       while (i < lines.length && /^\d+\. /.test(lines[i])) {
-        out.push(new Paragraph({ numbering: { reference: ref, level: 0 }, alignment: AlignmentType.JUSTIFIED,
-          spacing: { line: LINE_15, after: 60 }, children: runs(lines[i].replace(/^\d+\. /, "")) }));
+        const num = lines[i].match(/^(\d+)\. /)[1];
+        out.push(new Paragraph({ alignment: AlignmentType.JUSTIFIED, indent: { left: 567, hanging: 340 },
+          tabStops: [{ type: "left", position: 567 }],
+          spacing: { line: LINE_15, after: 60 }, children: [new TextRun(num + ".\t"), ...runs(lines[i].replace(/^\d+\. /, ""))] }));
         i++;
       }
       continue;
@@ -206,6 +270,13 @@ function parse() {
 
 const numRefs = [];
 const content = parse();
+const cut = content.indexOf("LANDSCAPE");
+const portrait = cut < 0 ? content : content.slice(0, cut);
+const landscapePart = cut < 0 ? [] : content.slice(cut + 1);
+// пустой абзац после последней таблицы не должен уходить на отдельную страницу
+if (landscapePart.length) landscapePart[landscapePart.length - 1] = new Paragraph({ spacing: { before: 0, after: 0, line: 20 }, children: [new TextRun({ text: "", size: 2 })] });
+const pageFooter = () => new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,
+  children: [new TextRun({ children: [PageNumber.CURRENT], size: 22 })] })] });
 const numbering = {
   config: [
     { reference: "bullets", levels: [{ level: 0, format: LevelFormat.BULLET, text: "•", alignment: AlignmentType.LEFT,
@@ -233,18 +304,15 @@ const doc = new Document({
     ],
   },
   numbering,
-  sections: [{
-    properties: {
-      titlePage: true,
-      page: { size: { width: PAGE_W, height: 16838 }, margin: { top: MARGIN, bottom: MARGIN, left: MARGIN, right: MARGIN } },
-    },
-    footers: {
-      default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,
-        children: [new TextRun({ children: [PageNumber.CURRENT], size: 22 })] })] }),
-      first: new Footer({ children: [new Paragraph({ children: [] })] }),
-    },
-    children: [...titlePage(), ...content],
-  }],
+  sections: [
+    { properties: { titlePage: true, page: { size: { width: PAGE_W, height: PAGE_H },
+        margin: { top: MARGIN, bottom: MARGIN, left: MARGIN, right: MARGIN } } },
+      footers: { default: pageFooter(), first: new Footer({ children: [new Paragraph({ children: [] })] }) },
+      children: [...titlePage(), ...portrait] },
+    ...(landscapePart.length ? [{ properties: { page: { size: { width: PAGE_W, height: PAGE_H, orientation: PageOrientation.LANDSCAPE },
+        margin: { top: MARGIN_L, bottom: MARGIN_L, left: MARGIN_L, right: MARGIN_L } } },
+      footers: { default: pageFooter() }, children: landscapePart }] : []),
+  ],
 });
 
 Packer.toBuffer(doc).then(buf => { fs.writeFileSync(OUT, buf); console.log("written", OUT); });
