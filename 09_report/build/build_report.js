@@ -253,7 +253,10 @@ function parse() {
     const para = [l];
     i++;
     while (i < lines.length && lines[i].trim() && !/^(#|\||- |\d+\. |\[\[)/.test(lines[i])) para.push(lines[i++]);
-    if (para.length === 1) out.push(body(para[0]));
+    // абзац прямо перед таблицей «держится» за таблицу (keepNext), чтобы не оставаться внизу страницы один
+    let j = i; while (j < lines.length && !lines[j].trim()) j++;
+    const beforeTable = j < lines.length && (lines[j].startsWith("|") || lines[j].trim() === "[[PESTEL]]");
+    if (para.length === 1) out.push(body(para[0], beforeTable ? { keepNext: true } : {}));
     else para.forEach((p, k) => out.push(body(p, { spacing: { line: LINE_15, after: k === para.length - 1 ? 120 : 0 } })));
   }
   return out;

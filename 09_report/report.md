@@ -106,7 +106,6 @@ Our future depends most on **clients** and **investors** (managed by the CEO) an
 
 For each of 18 factors (three per category) we described, as in the course template, its impact, time horizon, character and trend, and scored relevance and probability (1–10); their product is the expected value (EV); the full table is in **Appendix B**. The strongest factors are opportunities: the Polish food-waste Act (L1, EV 90), the EU 2030 target (P1, 81) and proven AI forecasting (T1, 81). The main threats are low digital intensity of SMEs (S2, 64) and rising wages (E2, 63); our answer is a very simple product, cost control and fast growth in the Polish niche.
 
-[[PAGEBREAK]]
 ## 4.3 Porter's five forces
 
 The industry is demand-forecasting and food-waste software for small and mid-sized food businesses in Poland (Porter, 1979).
