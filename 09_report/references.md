@@ -22,7 +22,6 @@ Hall, E. T. (1976). *Beyond culture.* Anchor Press.
 Heifetz, R. A. (1994). *Leadership without easy answers.* Harvard University Press.
 Herzberg, F. (1966). *Work and the nature of man.* World Publishing.
 Hofstede, G. (1991). *Cultures and organizations: Software of the mind.* McGraw-Hill.
-Hofstede, G., Hofstede, G. J., & Minkov, M. (2010). *Cultures and organizations: Software of the mind* (3rd ed.). McGraw-Hill.
 Hospitality Net. (2026). *Winnow announces Winnow Foresight, a mobile-first AI-powered forecasting tool designed to predict kitchen demand and prevent food waste, developed with Hilton chefs.* https://www.hospitalitynet.org/news/4134632/winnow-announces-winnow-foresight-a-mobile-first-ai-powered-forecasting-tool-designed-to-predict-kitchen-demand-and-prevent-food-waste-developed-with-hilton-chefs
 Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 Maslow, A. H. (1943). A theory of human motivation. *Psychological Review, 50*(4), 370–396.
@@ -49,3 +48,4 @@ Vroom, V. H., & Yetton, P. W. (1973). *Leadership and decision-making.* Universi
 Wageningen University & Research. (n.d.). *How to make sustainable food systems with AI.* https://www.wur.nl/en/article/how-to-make-sustainable-food-systems-with-ai.htm
 Weber, M. (1978). *Economy and society* (G. Roth & C. Wittich, Eds.). University of California Press. (Original work published 1922)
 XYZ. (2025). *Foodsi chce podwoić przychody, wyjść poza Polskę i przegonić globalnego konkurenta.* https://xyz.pl/foodsi-chce-podwoic-przychody-wyjsc-poza-polske-i-przegonic-globalnego-konkurenta/
+The Culture Factor. (n.d.). *Country comparison tool: Poland.* Retrieved December 15, 2026, from https://www.theculturefactor.com/country-comparison-tool?countries=poland

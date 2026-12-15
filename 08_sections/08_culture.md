@@ -64,15 +64,15 @@ From the three levels of Schein's model we take five principles. They are short,
 
 ### 8.5 Influence of national culture: Hofstede and Hall
 
-The textbook stresses that every organisation is influenced by the national and local culture around it. Forkcast works in Poland, with Polish employees and clients. Using **Hofstede's** dimensions from the course (Hofstede, 1991; scores from Hofstede et al., 2010):
+The textbook stresses that every organisation is influenced by the national and local culture around it. Forkcast works in Poland, with Polish employees and clients. Using **Hofstede's** dimensions from the course (Hofstede, 1991; scores from The Culture Factor, n.d.):
 
 | Dimension (Poland) | What it means for Forkcast |
 |---|---|
 | **Uncertainty avoidance — very high (93)** | Clients dislike uncertainty and value clear rules. This helps us: Compliance Autopilot removes uncertainty about the food-waste law, and a measured pilot removes uncertainty about savings. Inside the company we reduce uncertainty with open numbers (7.3) |
 | **Power distance — fairly high (68)** | Many employees are used to a clear hierarchy, and restaurant owners expect to talk to "the boss". Our culture is consciously flatter (first names, no private offices), so we explain this to new people during onboarding; with clients, a founder joins the first important meeting |
-| **Individualism — fairly high (60)** | People want personal recognition and their own area; we give both (7.4) and balance them with team goals and launch teams (6.1) |
-| **Masculinity — fairly high (64)** | A focus on achievement and competition; we keep the drive for results but reward cooperation, not internal rivalry |
-| **Long-term orientation — low (38)** | Clients want quick results; this is why our pilot must show savings in złoty within 30 days |
+| **Individualism — intermediate (47)** | People value both personal recognition and belonging to a group; we give recognition (7.4) and balance it with team goals and launch teams (6.1) |
+| **Motivation towards achievement and success (formerly masculinity) — fairly high (64)** | A focus on achievement and competition; we keep the drive for results but reward cooperation, not internal rivalry |
+| **Long-term orientation — intermediate (49)** | Owners accept a long-term subscription but want proof first; this is why our pilot must show savings in złoty within 30 days |
 | **Indulgence — low (29)** | People may not expect fun at work; small rituals like Report Day and team lunches make work more enjoyable |
 
 **Hall's** model distinguishes **high-context** cultures, where communication is implicit and relationships come before business, and **low-context** cultures, where communication is direct and written. Inside Forkcast we choose **low-context** communication: direct talk, decisions written in the knowledge base (6.3), clear goals. This fits a technical team and protects us when someone leaves (weakness W4). With small restaurant owners we act in a more **high-context** way: personal visits, time to build trust and the industry experience of our sales representative (7.1), because many owners first buy from people they trust and only then look at the contract.
@@ -92,7 +92,7 @@ The textbook stresses that every organisation is influenced by the national and 
 ### Sources
 - Hall, E. T. (1976). *Beyond culture.* Anchor Press.
 - Hofstede, G. (1991). *Cultures and organizations: Software of the mind.* McGraw-Hill.
-- Hofstede, G., Hofstede, G. J., & Minkov, M. (2010). *Cultures and organizations: Software of the mind* (3rd ed.). McGraw-Hill.
+- The Culture Factor. (n.d.). *Country comparison tool: Poland.* Retrieved December 15, 2026, from https://www.theculturefactor.com/country-comparison-tool?countries=poland
 - Koźmiński, A. K., Jemielniak, D., Latusek-Jurczak, D., & Pikos, A. (2025). *Management: A European perspective.* Routledge.
 - McGregor, D. (1960). *The human side of enterprise.* McGraw-Hill.
 - Schein, E. H. (1985). *Organizational culture and leadership.* Jossey-Bass.
@@ -121,5 +121,5 @@ The textbook stresses that every organisation is influenced by the national and 
 **Связи с другими разделами:** Theory Y — из разделов 2 и 7; остановка релиза — 6.3; ошибки и наказания — 6.5 и 7.7; понедельничная встреча, признание, командные дни — 6.3, 7.4, 7.8; Too Good To Go — 4.4; W4 — 5.1; рост в новые города — 6.6.
 
 ## Заметки
-- ⚠️ **Баллы Hofstede для Польши** (93, 68, 60, 64, 38, 29) взяты из книги Hofstede et al. (2010). Сайт со слайда (theculturefactor.com) из нашей рабочей среды не открылся. Перед сдачей открыть его и сверить цифры: если они изменились, исправить таблицу 8.5 и ссылку.
+- ✅ **Баллы Hofstede для Польши** сверены с theculturefactor.com 15.12.2026: 68 / 47 / 64 / 93 / 49 / 29. Individualism (было 60) и Long-term orientation (было 38) исправлены; источник — The Culture Factor (n.d.).
 - Объём около 3 страниц. При сборке таблицу артефактов 8.3 можно частично перенести в Appendices.
