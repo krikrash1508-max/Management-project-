@@ -22,7 +22,7 @@
 | ✅ | Eska (2026a) | Статья от 15.10.2026 (раньше ошибочно стоял 2025 — исправлено). 4,8 млн т еды в год; Lidl — «AutoDispo»; Biedronka использует ИИ | 1.2; 4.3; PESTEL En2; App. B | https://www.eska.pl/news/biznes/biedronka-i-lidl-walcza-z-marnowaniem-jedzenia-wkracza-sztuczna-inteligencja-aa-oeN4-SbR7-MyS9.html |
 | ✅ | BOŚ Bank (2026) | Около 32 500 ресторанов и 27 500 баров | 4.3; PESTEL E3 | https://www.bosbank.pl/__data/assets/pdf_file/0024/76902/BOSBank_Restauracje_2026.07.pdf | 
 | ✖ | Too Good To Go (n.d.) | Цифра 8 200 партнёров на странице не найдена (проверено вручную 15.12.2026) — цифра и источник убраны из рапорта | — | https://www.toogoodtogo.com/pl/press |
-| ✅ | Spider's Web (2026) | 02.12.2026: после пилота Too Good To Go расширил сотрудничество на всех франчайзи Żabki (формулировка в рапорте исправлена) | PESTEL S1 | https://spidersweb.pl/2026/12/zabka-too-good-to-go-marnowanie-zywnosci.html |
+| ✅ | Spider's Web (2026) | 02.12.2026: после пилота Too Good To Go расширил сотрудничество на всех франчайзи Żabki (формулировка в рапорте исправлена); сверено вручную 15.12.2026 | PESTEL S1 | https://spidersweb.pl/2026/12/zabka-too-good-to-go-marnowanie-zywnosci.html |
 | ✅ | Federacja Polskich Banków Żywności (2025) | −670 т (около 4%), 16 545 т в 2024; 274 ресторана | PESTEL S3 | https://bankizywnosci.pl/wp-content/uploads/2025/10/Sprawozdanie-merytoryczne-za-rok-2024.pdf |
 | ✅ | UpMenu (2026) | Облачные POS; UpMenu POS и POSBistro в списке | 4.1; PESTEL T2 | https://www.upmenu.com/pl/blog/system-pos |
 | ✅ | UNEP (2024) | 8–10% мировых выбросов — найдено в PDF отчёта (сверено вручную 15.12.2026) | PESTEL En1 | https://www.unep.org/resources/publication/food-waste-index-report-2024 |
