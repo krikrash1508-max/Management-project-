@@ -36,7 +36,7 @@ Porter, M. E. (1985). *Competitive advantage: Creating and sustaining superior p
 Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (General Data Protection Regulation). https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679
 Schein, E. H. (1985). *Organizational culture and leadership.* Jossey-Bass.
 Spider's Web. (2026, December). *Do Żabki pójdziesz po tanie jedzenie. Jest haczyk, ale niegłupi.* https://spidersweb.pl/2026/12/zabka-too-good-to-go-marnowanie-zywnosci.html
-Supermarket News. (2024). *Albertsons wraps up chainwide deployment of fresh food management platform.* https://supermarketnews.com/independents-regional-grocers/albertsons-wraps-up-chainwide-deployment-of-fresh-food-management-platform
+Supermarket News. (2023). *Albertsons wraps up chainwide deployment of fresh food management platform.* https://supermarketnews.com/independents-regional-grocers/albertsons-wraps-up-chainwide-deployment-of-fresh-food-management-platform
 Thompson, A. A., & Strickland, A. J. (1987). *Strategic management: Concepts and cases* (4th ed.). Business Publications.
 TVP Info. (2026). *GUS: średnie wynagrodzenie w październiku 2026 wyniosło 9405,19 zł.* https://www.tvp.info/96634359/gus-srednie-wynagrodzenie-w-pazdzierniku-2026-wynioslo-940519-zl
 UNEP. (2024). *Food Waste Index Report 2024.* United Nations Environment Programme. https://www.unep.org/resources/publication/food-waste-index-report-2024

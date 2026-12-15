@@ -17,7 +17,7 @@ About 4.8 million tonnes of food are wasted in Poland every year (Eska, 2026a). 
 
 ## 1.3 Uniqueness
 
-Similar products serve a different client: Winnow measures waste with a camera and scale in hotel chains such as Marriott and Hilton (Business Traveller, 2024; Hospitality Net, 2026), and Afresh serves large supermarket chains (Supermarket News, 2024). An independent restaurant in Mokotów or a 300 m² neighbourhood supermarket needs something cheaper and simpler. Forkcast is built for them:
+Similar products serve a different client: Winnow measures waste with a camera and scale in hotel chains such as Marriott and Hilton (Business Traveller, 2024; Hospitality Net, 2026), and Afresh serves large supermarket chains (Supermarket News, 2023). An independent restaurant in Mokotów or a 300 m² neighbourhood supermarket needs something cheaper and simpler. Forkcast is built for them:
 
 1. **No hardware** — only a connection to the POS system the client already uses.
 2. **Built for Poland** — Polish holidays, *majówka*, school breaks, Warsaw events and the Polish language.
